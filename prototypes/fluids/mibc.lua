@@ -18,7 +18,7 @@ RECIPE {
 }:add_unlock("mibc")
 
 if mods.pyrawores then
-    RECIPE("mibc").category = "mixer"
+    RECIPE("mibc"):replace_category("chemistry", "mixer")
 end
 
 if mods.pyhightech then

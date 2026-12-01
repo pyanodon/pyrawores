@@ -42,7 +42,7 @@ RECIPE {
 }:add_unlock("salts")
 
 if mods.pyrawores then
-    RECIPE("sodium-bisulfate").category = "mixer"
+    RECIPE("sodium-bisulfate"):replace_category("chemistry", "mixer")
 end
 
 RECIPE {

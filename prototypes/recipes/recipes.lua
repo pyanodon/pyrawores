@@ -293,7 +293,7 @@ RECIPE {
 }:add_unlock("salts")
 
 if mods.pyhightech then
-    RECIPE("ammonium-chloride"):replace_ingredient_unsafe("water", {type = "fluid", name = "ammonia", amount = 100}).category = "fbreactor"
+    RECIPE("ammonium-chloride"):replace_ingredient_unsafe("water", {type = "fluid", name = "ammonia", amount = 100}):replace_category("rectisol", "fbreactor")
 end
 
 RECIPE {
