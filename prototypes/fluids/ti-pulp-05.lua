@@ -1,7 +1,7 @@
 RECIPE {
     type = "recipe",
     name = "ti-pulp-05",
-    categories = {"chemistry"}, --pyfe hydrocyclone
+    categories = {"hydrocyclone"}, --pyfe hydrocyclone
     enabled = false,
     energy_required = 3,
     ingredients = {

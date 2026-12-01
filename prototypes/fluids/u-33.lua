@@ -1,7 +1,7 @@
 RECIPE {
     type = "recipe",
     name = "u-33",
-    categories = {"chemistry"}, --thickener
+    categories = {"thickener"}, --thickener
     enabled = false,
     energy_required = 3,
     ingredients = {

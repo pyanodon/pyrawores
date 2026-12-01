@@ -1,7 +1,7 @@
 RECIPE {
     type = "recipe",
     name = "u-rich-pulp",
-    categories = {"chemistry"}, --agitator
+    categories = {"agitator"}, --agitator
     enabled = false,
     energy_required = 4,
     ingredients = {

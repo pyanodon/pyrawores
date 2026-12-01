@@ -41,13 +41,8 @@ ENTITY {
     collision_box = {{-5.3, -5.3}, {5.3, 5.3}},
     selection_box = {{-5.5, -5.5}, {5.5, 5.5}},
     module_slots = 5,
-    allowed_effects = {"consumption", "speed", "productivity"},
+    allowed_effects = {"speed", "productivity"},
     mining_speed = 10,
-    effect_receiver = {
-        -- makes green modules 9x less effective in order to not trivalize the fluid fuel challenge.
-        -- 20% consumption is still possible with green beacons later on.
-        base_effect = {consumption = 9}
-    },
     energy_source = {
         type = "fluid",
         effectivity = 1,
