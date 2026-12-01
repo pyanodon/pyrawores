@@ -1,7 +1,7 @@
 RECIPE {
     type = "recipe",
     name = "nickel-pulp-01",
-    category = "agitator", --pyfe agitator
+    categories = {"agitator"}, --pyfe agitator
     enabled = false,
     energy_required = 3,
     ingredients = {

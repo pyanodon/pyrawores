@@ -1,7 +1,7 @@
 RECIPE {
     type = "recipe",
     name = "chromite-pulp-01",
-    category = "agitator", --pyFE agitator
+    categories = {"agitator"}, --pyFE agitator
     enabled = false,
     energy_required = 3,
     ingredients = {

@@ -1,7 +1,7 @@
 RECIPE {
     type = "recipe",
     name = "nexelit-pulp-01",
-    category = "pan", --pyfe pan
+    categories = {"pan"}, --pyfe pan
     enabled = false,
     energy_required = 20,
     ingredients = {

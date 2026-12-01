@@ -1,7 +1,7 @@
 RECIPE {
     type = "recipe",
     name = "zinc-overflow",
-    category = "jig", --pyfe jig
+    categories = {"jig"}, --pyfe jig
     enabled = false,
     energy_required = 3,
     ingredients = {

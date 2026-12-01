@@ -1,7 +1,7 @@
 RECIPE {
     type = "recipe",
     name = "prepared-quartz",
-    category = "pan", --pyFE pan
+    categories = {"pan"}, --pyFE pan
     enabled = false,
     energy_required = 3,
     ingredients = {

@@ -1,7 +1,7 @@
 RECIPE {
     type = "recipe",
     name = "prepared-nickel-pulp",
-    category = "hydrocyclone", --pyfe hydrocyclone
+    categories = {"hydrocyclone"}, --pyfe hydrocyclone
     enabled = false,
     energy_required = 3,
     ingredients = {

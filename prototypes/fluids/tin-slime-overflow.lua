@@ -1,7 +1,7 @@
 RECIPE {
     type = "recipe",
     name = "tin-slime-overflow",
-    category = "thickener", --pyfe thickener
+    categories = {"thickener"}, --pyfe thickener
     enabled = false,
     energy_required = 3,
     ingredients = {

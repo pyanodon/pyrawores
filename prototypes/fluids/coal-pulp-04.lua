@@ -1,7 +1,7 @@
 RECIPE {
     type = "recipe",
     name = "coal-pulp-04",
-    category = "jig", --pyfe Jig
+    categories = {"jig"}, --pyfe Jig
     enabled = false,
     energy_required = 3,
     ingredients = {

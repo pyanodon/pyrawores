@@ -1,7 +1,7 @@
 RECIPE {
     type = "recipe",
     name = "distilled-raw-coal",
-    category = "distilator",
+    categories = {"distilator"},
     enabled = true,
     energy_required = 2,
     ingredients = {
@@ -10,7 +10,7 @@ RECIPE {
     results = {
         {type = "fluid", name = "coal-gas",   amount = 60},
         {type = "fluid", name = "tar",        amount = 30},
-        {type = "item",  name = "iron-oxide", amount = 1, probability = 0.2},
+        {type = "item",  name = "iron-oxide", amount = 1, independent_probability = 0.2},
         {type = "item",  name = "coal",       amount = 3}
     },
     main_product = "coal",
@@ -25,7 +25,7 @@ RECIPE {
 RECIPE {
     type = "recipe",
     name = "crushed-coal",
-    category = "secondary-crusher",
+    categories = {"secondary-crusher"},
     enabled = false,
     energy_required = 3,
     ingredients = {
@@ -34,7 +34,7 @@ RECIPE {
     results = {
         {type = "item", name = "crushed-coal", amount = 1},
         {type = "item", name = "coal",         amount = 2},
-        {type = "item", name = "coal-dust",    amount = 1, probability = 0.3}
+        {type = "item", name = "coal-dust",    amount = 1, independent_probability = 0.3}
     },
     main_product = "crushed-coal",
     icon = "__pyraworesgraphics__/graphics/icons/recrush-coal.png",
@@ -45,7 +45,7 @@ RECIPE {
 RECIPE {
     type = "recipe",
     name = "coarse-coal-to-coal",
-    category = "secondary-crusher",
+    categories = {"secondary-crusher"},
     enabled = false,
     energy_required = 3,
     ingredients = {
@@ -62,7 +62,7 @@ RECIPE {
 RECIPE {
     type = "recipe",
     name = "coarse-coal",
-    category = "screener",
+    categories = {"screener"},
     enabled = false,
     energy_required = 2,
     ingredients = {
@@ -71,7 +71,7 @@ RECIPE {
     results = {
         {type = "item", name = "coarse-coal", amount = 1},
         {type = "item", name = "coal",        amount = 4},
-        {type = "item", name = "coal-dust",   amount = 1, probability = 0.3}
+        {type = "item", name = "coal-dust",   amount = 1, independent_probability = 0.3}
     },
     main_product = "coarse-coal",
     subgroup = "py-rawores-coal",
@@ -80,7 +80,7 @@ RECIPE {
 RECIPE {
     type = "recipe",
     name = "coarse-to-coal",
-    category = "evaporator",
+    categories = {"evaporator"},
     enabled = false,
     energy_required = 4,
     ingredients = {
@@ -97,7 +97,7 @@ RECIPE {
 RECIPE {
     type = "recipe",
     name = "filter-coal-pulp-01",
-    category = "carbonfilter",
+    categories = {"carbonfilter"},
     enabled = false,
     energy_required = 3,
     ingredients = {
@@ -116,7 +116,7 @@ RECIPE {
 RECIPE {
     type = "recipe",
     name = "coal-pulp-02",
-    category = "flotation",
+    categories = {"flotation"},
     enabled = false,
     energy_required = 3,
     ingredients = {
@@ -129,7 +129,7 @@ RECIPE {
         {type = "fluid", name = "high-ash-fines",    amount = 30},
         {type = "fluid", name = "conditioned-fines", amount = 50},
         {type = "fluid", name = "tailings",          amount = 100},
-        {type = "item",  name = "pyrite",            amount = 1,  probability = 0.4},
+        {type = "item",  name = "pyrite",            amount = 1,  independent_probability = 0.4},
     },
     main_product = "conditioned-fines",
     subgroup = "py-rawores-coal",
@@ -141,7 +141,7 @@ RECIPE {
 RECIPE {
     type = "recipe",
     name = "high-ash-fines-reclamation",
-    category = "hydroclassifier",
+    categories = {"hydroclassifier"},
     enabled = false,
     energy_required = 3,
     ingredients = {
@@ -158,7 +158,7 @@ RECIPE {
 RECIPE {
     type = "recipe",
     name = "coal-slime-overflow",
-    category = "thickener", --pyfe thickener
+    categories = {"thickener"}, --pyfe thickener
     enabled = false,
     energy_required = 3,
     ingredients = {
@@ -177,7 +177,7 @@ RECIPE {
 RECIPE {
     type = "recipe",
     name = "coal-pulp-05-refining",
-    category = "flotation",
+    categories = {"flotation"},
     enabled = false,
     energy_required = 3,
     ingredients = {

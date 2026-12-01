@@ -1,7 +1,7 @@
 RECIPE {
     type = "recipe",
     name = "zinc-pulp-04",
-    category = "agitator", --pyfe agitator
+    categories = {"agitator"}, --pyfe agitator
     enabled = false,
     energy_required = 12,
     ingredients = {
@@ -21,7 +21,7 @@ RECIPE {
 RECIPE {
     type = "recipe",
     name = "zinc-pulp-04-2",
-    category = "thickener", --pyfe thickener
+    categories = {"thickener"}, --pyfe thickener
     enabled = false,
     energy_required = 4,
     ingredients = {

@@ -1,7 +1,7 @@
 RECIPE {
     type = "recipe",
     name = "ti-pulp-02",
-    category = "grease", --pyfe grease table
+    categories = {"grease"}, --pyfe grease table
     enabled = false,
     energy_required = 3,
     ingredients = {

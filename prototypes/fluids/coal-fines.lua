@@ -1,7 +1,7 @@
 RECIPE {
     type = "recipe",
     name = "coal-fines",
-    category = "jig",
+    categories = {"jig"},
     enabled = false,
     energy_required = 2,
     ingredients = {

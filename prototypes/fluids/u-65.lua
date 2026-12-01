@@ -1,7 +1,7 @@
 RECIPE {
     type = "recipe",
     name = "u-65",
-    category = "hydrocyclone", --hydrocyclone
+    categories = {"hydrocyclone"}, --hydrocyclone
     enabled = false,
     energy_required = 3,
     ingredients = {

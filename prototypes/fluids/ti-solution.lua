@@ -1,7 +1,7 @@
 RECIPE {
     type = "recipe",
     name = "ti-solution",
-    category = "agitator", --pyfe agitator
+    categories = {"agitator"}, --pyfe agitator
     enabled = false,
     energy_required = 5,
     ingredients = {

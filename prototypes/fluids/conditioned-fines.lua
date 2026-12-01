@@ -1,7 +1,7 @@
 RECIPE {
     type = "recipe",
     name = "conditioned-fines",
-    category = "pan",
+    categories = {"pan"},
     enabled = false,
     energy_required = 3,
     ingredients = {
