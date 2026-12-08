@@ -4,6 +4,7 @@ Date: ???
   Changes:
     - Made bots tall
     - Ignored productivity on crystallographic substrate in nucleosynthesis recipes
+    - Added allow_reducing_frames to applicable machine animations (thanks, Dice-Sensei!)
 ---------------------------------------------------------------------------------------------------
 Version: 3.1.4
 Date: 2026-09-22
