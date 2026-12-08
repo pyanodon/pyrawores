@@ -93,7 +93,8 @@ ENTITY {
                     line_length = 64,
                     frame_count = 200,
                     animation_speed = 0.2,
-                    shift = util.by_pixel(-224, 0)
+                    shift = util.by_pixel(-224, 0),
+                    allow_reducing_frames = true
                 },
                 {
                     filename = "__pyraworesgraphics__/graphics/entity/big-mines/titanium-mine/2.png",
@@ -102,7 +103,8 @@ ENTITY {
                     line_length = 64,
                     frame_count = 200,
                     animation_speed = 0.2,
-                    shift = util.by_pixel(-192, 0)
+                    shift = util.by_pixel(-192, 0),
+                    allow_reducing_frames = true
                 },
                 {
                     filename = "__pyraworesgraphics__/graphics/entity/big-mines/titanium-mine/3.png",
@@ -111,7 +113,8 @@ ENTITY {
                     line_length = 64,
                     frame_count = 200,
                     animation_speed = 0.2,
-                    shift = util.by_pixel(-160, 0)
+                    shift = util.by_pixel(-160, 0),
+                    allow_reducing_frames = true
                 },
                 {
                     filename = "__pyraworesgraphics__/graphics/entity/big-mines/titanium-mine/4.png",
@@ -120,7 +123,8 @@ ENTITY {
                     line_length = 64,
                     frame_count = 200,
                     animation_speed = 0.2,
-                    shift = util.by_pixel(-128, 0)
+                    shift = util.by_pixel(-128, 0),
+                    allow_reducing_frames = true
                 },
                 {
                     filename = "__pyraworesgraphics__/graphics/entity/big-mines/titanium-mine/5.png",
@@ -129,7 +133,8 @@ ENTITY {
                     line_length = 64,
                     frame_count = 200,
                     animation_speed = 0.2,
-                    shift = util.by_pixel(-96, 0)
+                    shift = util.by_pixel(-96, 0),
+                    allow_reducing_frames = true
                 },
                 {
                     filename = "__pyraworesgraphics__/graphics/entity/big-mines/titanium-mine/6.png",
@@ -138,7 +143,8 @@ ENTITY {
                     line_length = 64,
                     frame_count = 200,
                     animation_speed = 0.2,
-                    shift = util.by_pixel(-64, 0)
+                    shift = util.by_pixel(-64, 0),
+                    allow_reducing_frames = true
                 },
                 {
                     filename = "__pyraworesgraphics__/graphics/entity/big-mines/titanium-mine/7.png",
@@ -147,7 +153,8 @@ ENTITY {
                     line_length = 64,
                     frame_count = 200,
                     animation_speed = 0.2,
-                    shift = util.by_pixel(-32, 0)
+                    shift = util.by_pixel(-32, 0),
+                    allow_reducing_frames = true
                 },
                 {
                     filename = "__pyraworesgraphics__/graphics/entity/big-mines/titanium-mine/8.png",
@@ -156,7 +163,8 @@ ENTITY {
                     line_length = 64,
                     frame_count = 200,
                     animation_speed = 0.2,
-                    shift = util.by_pixel(0, 0)
+                    shift = util.by_pixel(0, 0),
+                    allow_reducing_frames = true
                 },
                 {
                     filename = "__pyraworesgraphics__/graphics/entity/big-mines/titanium-mine/9.png",
@@ -165,7 +173,8 @@ ENTITY {
                     line_length = 64,
                     frame_count = 200,
                     animation_speed = 0.2,
-                    shift = util.by_pixel(32, 0)
+                    shift = util.by_pixel(32, 0),
+                    allow_reducing_frames = true
                 },
                 {
                     filename = "__pyraworesgraphics__/graphics/entity/big-mines/titanium-mine/10.png",
@@ -174,7 +183,8 @@ ENTITY {
                     line_length = 64,
                     frame_count = 200,
                     animation_speed = 0.2,
-                    shift = util.by_pixel(64, 0)
+                    shift = util.by_pixel(64, 0),
+                    allow_reducing_frames = true
                 },
                 {
                     filename = "__pyraworesgraphics__/graphics/entity/big-mines/titanium-mine/11.png",
@@ -183,7 +193,8 @@ ENTITY {
                     line_length = 64,
                     frame_count = 200,
                     animation_speed = 0.2,
-                    shift = util.by_pixel(96, 0)
+                    shift = util.by_pixel(96, 0),
+                    allow_reducing_frames = true
                 },
                 {
                     filename = "__pyraworesgraphics__/graphics/entity/big-mines/titanium-mine/12.png",
@@ -192,7 +203,8 @@ ENTITY {
                     line_length = 64,
                     frame_count = 200,
                     animation_speed = 0.2,
-                    shift = util.by_pixel(128, 0)
+                    shift = util.by_pixel(128, 0),
+                    allow_reducing_frames = true
                 },
                 {
                     filename = "__pyraworesgraphics__/graphics/entity/big-mines/titanium-mine/13.png",
@@ -201,7 +213,8 @@ ENTITY {
                     line_length = 64,
                     frame_count = 200,
                     animation_speed = 0.2,
-                    shift = util.by_pixel(160, 0)
+                    shift = util.by_pixel(160, 0),
+                    allow_reducing_frames = true
                 },
                 {
                     filename = "__pyraworesgraphics__/graphics/entity/big-mines/titanium-mine/14.png",
@@ -210,7 +223,8 @@ ENTITY {
                     line_length = 64,
                     frame_count = 200,
                     animation_speed = 0.2,
-                    shift = util.by_pixel(192, 0)
+                    shift = util.by_pixel(192, 0),
+                    allow_reducing_frames = true
                 },
                 {
                     filename = "__pyraworesgraphics__/graphics/entity/big-mines/titanium-mine/15.png",
@@ -219,7 +233,8 @@ ENTITY {
                     line_length = 64,
                     frame_count = 200,
                     animation_speed = 0.2,
-                    shift = util.by_pixel(224, 0)
+                    shift = util.by_pixel(224, 0),
+                    allow_reducing_frames = true
                 },
                 {
                     filename = "__pyraworesgraphics__/graphics/entity/big-mines/titanium-mine/16.png",
@@ -228,7 +243,8 @@ ENTITY {
                     line_length = 64,
                     frame_count = 200,
                     animation_speed = 0.2,
-                    shift = util.by_pixel(256, 0)
+                    shift = util.by_pixel(256, 0),
+                    allow_reducing_frames = true
                 },
                 {
                     filename = "__pyraworesgraphics__/graphics/entity/big-mines/titanium-mine/17.png",
@@ -237,7 +253,8 @@ ENTITY {
                     line_length = 64,
                     frame_count = 200,
                     animation_speed = 0.2,
-                    shift = util.by_pixel(288, 0)
+                    shift = util.by_pixel(288, 0),
+                    allow_reducing_frames = true
                 },
             }
         },

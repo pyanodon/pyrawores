@@ -83,7 +83,8 @@ ENTITY {
                     line_length = 16,
                     frame_count = 200,
                     animation_speed = 0.2,
-                    shift = util.by_pixel(-144, 112)
+                    shift = util.by_pixel(-144, 112),
+                    allow_reducing_frames = true
                 },
                 {
                     filename = "__pyraworesgraphics__/graphics/entity/big-mines/iron-mine/botmid.png",
@@ -92,7 +93,8 @@ ENTITY {
                     line_length = 16,
                     frame_count = 200,
                     animation_speed = 0.2,
-                    shift = util.by_pixel(-16, 112)
+                    shift = util.by_pixel(-16, 112),
+                    allow_reducing_frames = true
                 },
                 {
                     filename = "__pyraworesgraphics__/graphics/entity/big-mines/iron-mine/botright.png",
@@ -101,7 +103,8 @@ ENTITY {
                     line_length = 16,
                     frame_count = 200,
                     animation_speed = 0.2,
-                    shift = util.by_pixel(112, 112)
+                    shift = util.by_pixel(112, 112),
+                    allow_reducing_frames = true
                 },
                 {
                     filename = "__pyraworesgraphics__/graphics/entity/big-mines/iron-mine/midleft.png",
@@ -110,7 +113,8 @@ ENTITY {
                     line_length = 16,
                     frame_count = 200,
                     animation_speed = 0.2,
-                    shift = util.by_pixel(-144, -16)
+                    shift = util.by_pixel(-144, -16),
+                    allow_reducing_frames = true
                 },
                 {
                     filename = "__pyraworesgraphics__/graphics/entity/big-mines/iron-mine/midmid.png",
@@ -119,7 +123,8 @@ ENTITY {
                     line_length = 16,
                     frame_count = 200,
                     animation_speed = 0.2,
-                    shift = util.by_pixel(-16, -16)
+                    shift = util.by_pixel(-16, -16),
+                    allow_reducing_frames = true
                 },
                 {
                     filename = "__pyraworesgraphics__/graphics/entity/big-mines/iron-mine/midright.png",
@@ -128,7 +133,8 @@ ENTITY {
                     line_length = 16,
                     frame_count = 200,
                     animation_speed = 0.2,
-                    shift = util.by_pixel(112, -16)
+                    shift = util.by_pixel(112, -16),
+                    allow_reducing_frames = true
                 },
                 {
                     filename = "__pyraworesgraphics__/graphics/entity/big-mines/iron-mine/topleft.png",
@@ -137,7 +143,8 @@ ENTITY {
                     line_length = 16,
                     frame_count = 200,
                     animation_speed = 0.2,
-                    shift = util.by_pixel(-144, -144)
+                    shift = util.by_pixel(-144, -144),
+                    allow_reducing_frames = true
                 },
                 {
                     filename = "__pyraworesgraphics__/graphics/entity/big-mines/iron-mine/topmid.png",
@@ -146,7 +153,8 @@ ENTITY {
                     line_length = 16,
                     frame_count = 200,
                     animation_speed = 0.2,
-                    shift = util.by_pixel(-16, -144)
+                    shift = util.by_pixel(-16, -144),
+                    allow_reducing_frames = true
                 },
                 {
                     filename = "__pyraworesgraphics__/graphics/entity/big-mines/iron-mine/topright.png",
@@ -155,7 +163,8 @@ ENTITY {
                     line_length = 16,
                     frame_count = 200,
                     animation_speed = 0.2,
-                    shift = util.by_pixel(112, -144)
+                    shift = util.by_pixel(112, -144),
+                    allow_reducing_frames = true
                 },
                 {
                     filename = "__pyraworesgraphics__/graphics/entity/big-mines/iron-mine/botline.png",
@@ -164,7 +173,8 @@ ENTITY {
                     line_length = 4,
                     frame_count = 200,
                     animation_speed = 0.2,
-                    shift = util.by_pixel(0, 192)
+                    shift = util.by_pixel(0, 192),
+                    allow_reducing_frames = true
                 },
                 {
                     filename = "__pyraworesgraphics__/graphics/entity/big-mines/iron-mine/rightline.png",
@@ -173,7 +183,8 @@ ENTITY {
                     line_length = 64,
                     frame_count = 200,
                     animation_speed = 0.2,
-                    shift = util.by_pixel(192, 0)
+                    shift = util.by_pixel(192, 0),
+                    allow_reducing_frames = true
                 },
             }
         },

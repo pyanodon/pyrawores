@@ -127,7 +127,8 @@ for i = 1, 4 do
                         line_length = 10,
                         width = 160,
                         height = 160,
-                        animation_speed = 1.5
+                        animation_speed = 1.5,
+                        allow_reducing_frames = true
                     }
                 },
             },

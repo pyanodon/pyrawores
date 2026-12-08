@@ -131,7 +131,8 @@ for i = 1, 4 do
                                 line_length = 6,
                                 width = 237,
                                 height = 234,
-                                animation_speed = 0.5
+                                animation_speed = 0.5,
+                                allow_reducing_frames = true
                             },
                             {
                                 filename = "__pyraworesgraphics__/graphics/entity/casting-unit/on-mask.png",
@@ -141,6 +142,7 @@ for i = 1, 4 do
                                 width = 237,
                                 height = 234,
                                 animation_speed = 0.5,
+                                allow_reducing_frames = true,
                                 tint = py.tints[i]
                             },
                         }

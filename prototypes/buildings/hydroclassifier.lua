@@ -120,7 +120,8 @@ for i = 1, 4 do
                         line_length = 21,
                         frame_count = 150,
                         animation_speed = 1,
-                        shift = util.by_pixel(-63, -2)
+                        shift = util.by_pixel(-63, -2),
+                        allow_reducing_frames = true
                     },
                     {
                         filename = "__pyraworesgraphics__/graphics/entity/hydroclassifier/h2.png",
@@ -129,7 +130,8 @@ for i = 1, 4 do
                         line_length = 21,
                         frame_count = 150,
                         animation_speed = 1,
-                        shift = util.by_pixel(31, -2)
+                        shift = util.by_pixel(31, -2),
+                        allow_reducing_frames = true
                     },
                     {
                         filename = "__pyraworesgraphics__/graphics/entity/hydroclassifier/h3.png",
@@ -138,7 +140,8 @@ for i = 1, 4 do
                         line_length = 21,
                         frame_count = 150,
                         animation_speed = 1,
-                        shift = util.by_pixel(95, -2)
+                        shift = util.by_pixel(95, -2),
+                        allow_reducing_frames = true
                     },
                     {
                         filename = "__pyraworesgraphics__/graphics/entity/hydroclassifier/h1-mask.png",
@@ -148,6 +151,7 @@ for i = 1, 4 do
                         frame_count = 150,
                         animation_speed = 1,
                         shift = util.by_pixel(-63, -2),
+                        allow_reducing_frames = true,
                         tint = py.tints[i],
                         draw_as_glow = true,
                     },
@@ -159,6 +163,7 @@ for i = 1, 4 do
                         frame_count = 150,
                         animation_speed = 1,
                         shift = util.by_pixel(31, -2),
+                        allow_reducing_frames = true,
                         tint = py.tints[i],
                         draw_as_glow = true,
                     },
@@ -170,6 +175,7 @@ for i = 1, 4 do
                         frame_count = 150,
                         animation_speed = 1,
                         shift = util.by_pixel(95, -2),
+                        allow_reducing_frames = true,
                         tint = py.tints[i],
                         draw_as_glow = true,
                     },
@@ -181,7 +187,8 @@ for i = 1, 4 do
                         frame_count = 150,
                         animation_speed = 1,
                         draw_as_shadow = true,
-                        shift = util.by_pixel(79, -2)
+                        shift = util.by_pixel(79, -2),
+                        allow_reducing_frames = true
                     }
                 }
             },
