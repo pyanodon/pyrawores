@@ -62,7 +62,8 @@ ENTITY {
                     line_length = 12,
                     frame_count = 144,
                     animation_speed = 0.5,
-                    shift = util.by_pixel(0, 0)
+                    shift = util.by_pixel(0, 0),
+                    allow_reducing_frames = true
                 },
                 {
                     filename = "__pyraworesgraphics__/graphics/entity/drp/up.png",
@@ -71,7 +72,8 @@ ENTITY {
                     line_length = 12,
                     frame_count = 144,
                     animation_speed = 0.5,
-                    shift = util.by_pixel(0, -160)
+                    shift = util.by_pixel(0, -160),
+                    allow_reducing_frames = true
                 },
                 {
                     filename = "__pyraworesgraphics__/graphics/entity/drp/sh.png",
@@ -81,7 +83,8 @@ ENTITY {
                     frame_count = 144,
                     animation_speed = 0.5,
                     draw_as_shadow = true,
-                    shift = util.by_pixel(20, 10)
+                    shift = util.by_pixel(20, 10),
+                    allow_reducing_frames = true
                 },
             }
         },
