@@ -70,7 +70,7 @@ RECIPE("richdust-separation"):add_unlock("fluid-separation")
 
 -- RECIPE CHANGES
 RECIPE("richdust-separation"):replace_result("chromite-sand", "chromite-sand", 3)
-RECIPE("coal-fawogae"):replace_result("coal", "raw-coal", 3)
+RECIPE("coal-fawogae"):replace_result("coal", "raw-coal", 3):set_fields({icons=py.composite_icon("raw-coal", nil, nil, nil, "fawogae")})
 RECIPE("oleochemicals-distilation"):replace_result("coal", "raw-coal", 4)
 RECIPE("boric-acid"):replace_category("gasifier", "electrolyzer")
 RECIPE("copper-coating"):replace_category("chemistry", "electrolyzer")
