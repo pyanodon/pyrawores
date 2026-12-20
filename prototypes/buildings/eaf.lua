@@ -129,7 +129,8 @@ for i = 1, 4 do
                                 line_length = 10,
                                 width = 128,
                                 height = 128,
-                                animation_speed = 3
+                                animation_speed = 3,
+                                allow_reducing_frames = true
                             },
                             {
                                 filename = "__pyraworesgraphics__/graphics/entity/eaf/on-mask.png",
@@ -139,6 +140,7 @@ for i = 1, 4 do
                                 width = 128,
                                 height = 128,
                                 animation_speed = 3,
+                                allow_reducing_frames = true,
                                 tint = py.tints[i]
                             },
                         }

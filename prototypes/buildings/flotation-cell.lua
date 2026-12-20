@@ -130,7 +130,8 @@ for i = 1, 4 do
                                 line_length = 10,
                                 width = 192,
                                 height = 160,
-                                animation_speed = 1
+                                animation_speed = 1,
+                                allow_reducing_frames = true
                             },
                             {
                                 filename = "__pyraworesgraphics__/graphics/entity/flotation-cell/flotation-cell-mask.png",
@@ -139,6 +140,7 @@ for i = 1, 4 do
                                 width = 192,
                                 height = 160,
                                 animation_speed = 1,
+                                allow_reducing_frames = true,
                                 tint = py.tints[i]
                             },
                         }

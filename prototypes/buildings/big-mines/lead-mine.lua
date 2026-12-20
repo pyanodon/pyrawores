@@ -82,7 +82,8 @@ ENTITY {
                     line_length = 16,
                     frame_count = 70,
                     animation_speed = 0.2,
-                    shift = util.by_pixel(-112, -10)
+                    shift = util.by_pixel(-112, -10),
+                    allow_reducing_frames = true
                 },
                 {
                     filename = "__pyraworesgraphics__/graphics/entity/big-mines/lead-mine/h2.png",
@@ -91,7 +92,8 @@ ENTITY {
                     line_length = 16,
                     frame_count = 70,
                     animation_speed = 0.2,
-                    shift = util.by_pixel(16, -10)
+                    shift = util.by_pixel(16, -10),
+                    allow_reducing_frames = true
                 },
                 {
                     filename = "__pyraworesgraphics__/graphics/entity/big-mines/lead-mine/h3.png",
@@ -100,7 +102,8 @@ ENTITY {
                     line_length = 16,
                     frame_count = 70,
                     animation_speed = 0.2,
-                    shift = util.by_pixel(130, -10)
+                    shift = util.by_pixel(130, -10),
+                    allow_reducing_frames = true
                 },
             }
         },

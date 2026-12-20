@@ -83,7 +83,8 @@ ENTITY {
                     line_length = 21,
                     frame_count = 100,
                     animation_speed = 0.2,
-                    shift = util.by_pixel(-128, 0)
+                    shift = util.by_pixel(-128, 0),
+                    allow_reducing_frames = true
                 },
                 {
                     filename = "__pyraworesgraphics__/graphics/entity/big-mines/zinc-mine/i2.png",
@@ -92,7 +93,8 @@ ENTITY {
                     line_length = 21,
                     frame_count = 100,
                     animation_speed = 0.2,
-                    shift = util.by_pixel(-32, 0)
+                    shift = util.by_pixel(-32, 0),
+                    allow_reducing_frames = true
                 },
                 {
                     filename = "__pyraworesgraphics__/graphics/entity/big-mines/zinc-mine/i3.png",
@@ -101,7 +103,8 @@ ENTITY {
                     line_length = 21,
                     frame_count = 100,
                     animation_speed = 0.2,
-                    shift = util.by_pixel(64, 0)
+                    shift = util.by_pixel(64, 0),
+                    allow_reducing_frames = true
                 },
                 {
                     filename = "__pyraworesgraphics__/graphics/entity/big-mines/zinc-mine/i4.png",
@@ -110,7 +113,8 @@ ENTITY {
                     line_length = 21,
                     frame_count = 100,
                     animation_speed = 0.2,
-                    shift = util.by_pixel(146, 0)
+                    shift = util.by_pixel(146, 0),
+                    allow_reducing_frames = true
                 },
             }
         },

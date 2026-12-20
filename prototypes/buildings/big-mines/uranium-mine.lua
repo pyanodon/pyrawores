@@ -91,7 +91,8 @@ ENTITY {
                     line_length = 10,
                     frame_count = 50,
                     animation_speed = 0.2,
-                    shift = util.by_pixel(-80, -22)
+                    shift = util.by_pixel(-80, -22),
+                    allow_reducing_frames = true
                 },
                 {
                     filename = "__pyraworesgraphics__/graphics/entity/big-mines/uranium-mine/right.png",
@@ -100,7 +101,8 @@ ENTITY {
                     line_length = 10,
                     frame_count = 50,
                     animation_speed = 0.2,
-                    shift = util.by_pixel(96, -22)
+                    shift = util.by_pixel(96, -22),
+                    allow_reducing_frames = true
                 },
                 --SHADOWS
                 {
@@ -111,7 +113,8 @@ ENTITY {
                     frame_count = 50,
                     animation_speed = 0.2,
                     draw_as_shadow = true,
-                    shift = util.by_pixel(-80, -4)
+                    shift = util.by_pixel(-80, -4),
+                    allow_reducing_frames = true
                 },
                 {
                     filename = "__pyraworesgraphics__/graphics/entity/big-mines/uranium-mine/shadow-right.png",
@@ -121,7 +124,8 @@ ENTITY {
                     frame_count = 50,
                     animation_speed = 0.2,
                     draw_as_shadow = true,
-                    shift = util.by_pixel(112, -4)
+                    shift = util.by_pixel(112, -4),
+                    allow_reducing_frames = true
                 },
             }
         },
