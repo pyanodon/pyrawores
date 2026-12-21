@@ -7,6 +7,7 @@ RECIPE{
     ingredients = {
         {type = "fluid", name = "ti-solution-02", amount = 300},
         {type = "fluid", name = "alamac",         amount = 50},
+        {type = "fluid", name = "pressured-air",  amount = 350},
     },
     results = {
         {type = "fluid", name = "ti-overflow-waste", amount = 300},

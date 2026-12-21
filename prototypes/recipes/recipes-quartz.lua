@@ -39,7 +39,7 @@ RECIPE{
 RECIPE{
     type = "recipe",
     name = "purified-quartz",
-    categories = {"leaching"}, --pyFE pan
+    categories = {"pan"}, --pyFE pan
     enabled = false,
     energy_required = 3,
     ingredients = {

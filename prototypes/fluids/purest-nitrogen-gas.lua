@@ -4,7 +4,9 @@ RECIPE{
     categories = {"distilator"},
     enabled = false,
     energy_required = 5,
-    ingredients = {},
+    ingredients = {
+        {name = "pressured-air", type = "fluid", amount = 100},
+    },
     results = {
         {type = "fluid", name = "purest-nitrogen-gas", amount = 60},
         {type = "fluid", name = "nitrogen",            amount = 20},

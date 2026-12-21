@@ -7,6 +7,7 @@ RECIPE{
     ingredients = {
         {type = "fluid", name = "iron-pulp-05",  amount = 100},
         {type = "fluid", name = "sulfuric-acid", amount = 50},
+        {type = "fluid", name = "pressured-air", amount = 150},
     },
     results = {
         {type = "fluid", name = "iron-pulp-06", amount = 100},

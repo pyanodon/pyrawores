@@ -1,7 +1,7 @@
 RECIPE{
     type = "recipe",
     name = "iron-slime",
-    categories = {"chemistry"}, --pyfe mixer
+    categories = {"mixer"}, --pyfe mixer
     enabled = false,
     energy_required = 3,
     ingredients = {

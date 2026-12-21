@@ -1,7 +1,7 @@
 RECIPE{
     type = "recipe",
     name = "ti-pulp-06",
-    categories = {"chemistry"}, --pyfe pan
+    categories = {"pan"}, --pyfe pan
     enabled = false,
     energy_required = 3,
     ingredients = {

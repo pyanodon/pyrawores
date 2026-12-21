@@ -1,4 +1,5 @@
-RECIPE{
+--DEPRECIATED see commit for more details--
+--[[RECIPE {
     type = "recipe",
     name = "hydrogen-chloride-2",
     categories = {"mixer"}, --pyfe mixer
@@ -544,5 +545,6 @@ RECIPE{
     },
     main_product = "ht-pipes-to-ground",
     subgroup = "py-rawores-casting",
-    order = "ou",
-}:add_unlock("casting-mk04")
+    order = "ou"
+}:add_unlock("casting-mk04")]]
+                               --

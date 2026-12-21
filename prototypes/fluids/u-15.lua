@@ -20,7 +20,7 @@ RECIPE{
 RECIPE{
     type = "recipe",
     name = "u-15-2",
-    categories = {"chemistry"}, --thickener
+    categories = {not mods.pyalternativeenergy and "thickener" or "chemistry"}, --thickener
     enabled = false,
     energy_required = 3,
     ingredients = {

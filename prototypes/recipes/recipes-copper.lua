@@ -8,7 +8,7 @@ RECIPE("copper-plate"):set("icons", py.composite_icon("copper-plate", "copper-or
 RECIPE{
     type = "recipe",
     name = "grade-2-copper",
-    categories = {"solid-separator"}, --pyfe screener
+    categories = {"screener"}, --pyfe screener
     enabled = false,
     energy_required = 3,
     ingredients = {
@@ -44,7 +44,7 @@ RECIPE{
 RECIPE{
     type = "recipe",
     name = "grade-3-copper",
-    categories = {"solid-separator"}, --pyfe screener
+    categories = {"screener"}, --pyfe screener
     enabled = false,
     energy_required = 2.5,
     ingredients = {
@@ -80,7 +80,7 @@ RECIPE{
 RECIPE{
     type = "recipe",
     name = "grade-4-copper",
-    categories = {"solid-separator"}, --pyfe screener
+    categories = {"screener"}, --pyfe screener
     enabled = false,
     energy_required = 2.5,
     ingredients = {
@@ -138,7 +138,7 @@ RECIPE{
 RECIPE{
     type = "recipe",
     name = "high-grade-copper",
-    categories = {"chemistry"}, --pyfe agitador
+    categories = {"agitator"}, --pyfe agitador
     enabled = false,
     energy_required = 3,
     ingredients = {
@@ -164,6 +164,7 @@ RECIPE{
         {type = "item",  name = "high-grade-copper", amount = 1},
         {type = "item",  name = "sodium-sulfate",    amount = 2},
         {type = "fluid", name = "diesel",            amount = 50},
+        {type = "fluid", name = "pressured-air",     amount = 100},
         --pyfe pressured air
     },
     results = {
@@ -183,6 +184,7 @@ RECIPE{
         {type = "item",  name = "reduced-copper", amount = 1},
         {type = "item",  name = "lime",           amount = 3},
         {type = "fluid", name = "syngas",         amount = 100},
+        {type = "fluid", name = "pressured-air",  amount = 100},
         --pyfe pressured air
     },
     results = {

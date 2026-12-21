@@ -7,6 +7,7 @@ RECIPE{
     ingredients = {
         {type = "fluid", name = "nexelit-pulp-03", amount = 100},
         {type = "fluid", name = "armac-12",        amount = 75},
+        {type = "fluid", name = "pressured-air",   amount = 75},
         --ptfe pressured air
     },
     results = {

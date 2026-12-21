@@ -7,6 +7,7 @@ RECIPE{
     ingredients = {
         {type = "fluid", name = "copper-solution", amount = 10},
         {type = "fluid", name = "acid-solvent",    amount = 10},
+        {type = "fluid", name = "grease",          amount = 10},
     },
     results = {
         {type = "fluid", name = "copper-pulp-01",           amount = 100},

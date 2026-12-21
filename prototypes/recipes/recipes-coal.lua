@@ -25,7 +25,7 @@ RECIPE{
 RECIPE{
     type = "recipe",
     name = "crushed-coal",
-    categories = {"crusher"},
+    categories = {"secondary-crusher"},
     enabled = false,
     energy_required = 3,
     ingredients = {
@@ -45,7 +45,7 @@ RECIPE{
 RECIPE{
     type = "recipe",
     name = "coarse-coal-to-coal",
-    categories = {"crusher"},
+    categories = {"secondary-crusher"},
     enabled = false,
     energy_required = 3,
     ingredients = {
@@ -62,7 +62,7 @@ RECIPE{
 RECIPE{
     type = "recipe",
     name = "coarse-coal",
-    categories = {"solid-separator"},
+    categories = {"screener"},
     enabled = false,
     energy_required = 2,
     ingredients = {
@@ -120,8 +120,9 @@ RECIPE{
     enabled = false,
     energy_required = 3,
     ingredients = {
-        {type = "fluid", name = "coal-pulp-02", amount = 100},
-        {type = "fluid", name = "slacked-lime", amount = 100},
+        {type = "fluid", name = "coal-pulp-02",  amount = 100},
+        {type = "fluid", name = "slacked-lime",  amount = 100},
+        {type = "fluid", name = "pressured-air", amount = 150},
         --pyFE air
     },
     results = {
@@ -157,12 +158,12 @@ RECIPE{
 RECIPE{
     type = "recipe",
     name = "coal-slime-overflow",
-    categories = {"chemistry"}, --pyfe thickener
+    categories = {"thickener"}, --pyfe thickener
     enabled = false,
     energy_required = 3,
     ingredients = {
         {type = "fluid", name = "coal-slime-overflow", amount = 100},
-        {type = "fluid", name = "organic-solvent",     amount = 50}, --pyfe industrial solvent
+        {type = "fluid", name = "industrial-solvent",  amount = 50}, --pyfe industrial solvent
     },
     results = {
         {type = "fluid", name = "refsyngas", amount = 300},
@@ -180,8 +181,9 @@ RECIPE{
     enabled = false,
     energy_required = 3,
     ingredients = {
-        {type = "fluid", name = "coal-pulp-05", amount = 100},
-        {type = "fluid", name = "tar",          amount = 100},
+        {type = "fluid", name = "coal-pulp-05",  amount = 100},
+        {type = "fluid", name = "tar",           amount = 100},
+        {type = "fluid", name = "pressured-air", amount = 150},
         --pyfe pressured air
     },
     results = {

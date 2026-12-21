@@ -7,6 +7,7 @@ RECIPE{
     ingredients = {
         {type = "fluid", name = "ti-solution",   amount = 100},
         {type = "fluid", name = "sulfuric-acid", amount = 100},
+        {type = "fluid", name = "pressured-air", amount = 150},
     },
     results = {
         {type = "fluid", name = "ti-solution-02", amount = 100},

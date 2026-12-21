@@ -7,6 +7,7 @@ RECIPE{
     ingredients = {
         {type = "fluid", name = "conditioned-fines", amount = 100},
         {type = "fluid", name = "xylenol",           amount = 100},
+        {type = "fluid", name = "pressured-air",     amount = 150},
         --pyFE air
     },
     results = {

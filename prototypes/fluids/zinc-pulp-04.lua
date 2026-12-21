@@ -1,13 +1,14 @@
 RECIPE{
     type = "recipe",
     name = "zinc-pulp-04",
-    categories = {"chemistry"}, --pyfe agitator
+    categories = {"agitator"}, --pyfe agitator
     enabled = false,
     energy_required = 12,
     ingredients = {
         {type = "item",  name = "concentrated-zinc", amount = 5},
         {type = "item",  name = "lime",              amount = 17},
         {type = "fluid", name = "water",             amount = 100},
+        {type = "fluid", name = "soda-ash",          amount = 300},
     },
     results = {
         {type = "fluid", name = "zinc-pulp-04", amount = 250},
@@ -20,7 +21,7 @@ RECIPE{
 RECIPE{
     type = "recipe",
     name = "zinc-pulp-04-2",
-    categories = {"chemistry"}, --pyfe thickener
+    categories = {"thickener"}, --pyfe thickener
     enabled = false,
     energy_required = 4,
     ingredients = {
