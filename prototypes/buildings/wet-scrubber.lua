@@ -1,4 +1,4 @@
-RECIPE {
+RECIPE{
     type = "recipe",
     name = "wet-scrubber-mk01",
     energy_required = 2,
@@ -11,11 +11,11 @@ RECIPE {
         {type = "item", name = "electronic-circuit", amount = 5},
     },
     results = {
-        {type = "item", name = "wet-scrubber-mk01", amount = 1}
-    }
+        {type = "item", name = "wet-scrubber-mk01", amount = 1},
+    },
 }:add_unlock("machines-mk02")
 
-RECIPE {
+RECIPE{
     type = "recipe",
     name = "wet-scrubber-mk02",
     energy_required = 2,
@@ -29,11 +29,11 @@ RECIPE {
         {type = "item", name = "advanced-circuit",  amount = 10},
     },
     results = {
-        {type = "item", name = "wet-scrubber-mk02", amount = 1}
-    }
+        {type = "item", name = "wet-scrubber-mk02", amount = 1},
+    },
 }:add_unlock("machines-mk03")
 
-RECIPE {
+RECIPE{
     type = "recipe",
     name = "wet-scrubber-mk03",
     energy_required = 2,
@@ -45,14 +45,14 @@ RECIPE {
         {type = "item", name = "stainless-steel",      amount = 20},
         {type = "item", name = "tin-plate",            amount = 20},
         {type = "item", name = "electric-engine-unit", amount = 4},
-        {type = "item", name = "processing-unit",      amount = 10}
+        {type = "item", name = "processing-unit",      amount = 10},
     },
     results = {
-        {type = "item", name = "wet-scrubber-mk03", amount = 1}
-    }
+        {type = "item", name = "wet-scrubber-mk03", amount = 1},
+    },
 }:add_unlock("machines-mk04")
 
-RECIPE {
+RECIPE{
     type = "recipe",
     name = "wet-scrubber-mk04",
     energy_required = 2,
@@ -65,8 +65,8 @@ RECIPE {
         {type = "item", name = "nbfe-alloy",            amount = 20},
     },
     results = {
-        {type = "item", name = "wet-scrubber-mk04", amount = 1}
-    }
+        {type = "item", name = "wet-scrubber-mk04", amount = 1},
+    },
 }:add_unlock("machines-mk05")
 
 for i = 1, 4 do
@@ -74,7 +74,7 @@ for i = 1, 4 do
     local icon = "__pyraworesgraphics__/graphics/icons/" .. name .. ".png"
     local icon_size = 32
 
-    ITEM {
+    ITEM{
         type = "item",
         name = name,
         icon = icon,
@@ -83,10 +83,10 @@ for i = 1, 4 do
         subgroup = "py-rawores-buildings-mk0" .. i,
         order = "g",
         place_result = name,
-        stack_size = 10
+        stack_size = 10,
     }
 
-    ENTITY {
+    ENTITY{
         type = "assembling-machine",
         name = name,
         icon = icon,
@@ -108,7 +108,7 @@ for i = 1, 4 do
             type = "electric",
             usage_priority = "secondary-input",
             emissions_per_minute = {
-                pollution = 0.06 * i
+                pollution = 0.06 * i,
             },
         },
         energy_usage = (200 * i) .. "kW",
@@ -126,8 +126,8 @@ for i = 1, 4 do
                         frame_count = 2,
                         width = 192,
                         height = 128,
-                        animation_speed = 0.2
-                    }
+                        animation_speed = 0.2,
+                    },
                 },
             },
             animation = {
@@ -137,14 +137,14 @@ for i = 1, 4 do
                         width = 192,
                         height = 224,
                         frame_count = 1,
-                        shift = util.by_pixel(0, -17)
+                        shift = util.by_pixel(0, -17),
                     },
                     {
                         filename = "__pyraworesgraphics__/graphics/entity/wet-scrubber/top-off-mk0" .. i .. ".png",
                         width = 192,
                         height = 128,
                         frame_count = 1,
-                        shift = util.by_pixel(0, -190)
+                        shift = util.by_pixel(0, -190),
                     },
                     {
                         filename = "__pyraworesgraphics__/graphics/entity/wet-scrubber/shadow.png",
@@ -152,9 +152,9 @@ for i = 1, 4 do
                         height = 192,
                         frame_count = 1,
                         draw_as_shadow = true,
-                        shift = util.by_pixel(32, 0)
-                    }
-                }
+                        shift = util.by_pixel(32, 0),
+                    },
+                },
             },
         },
         fluid_boxes_off_when_no_fluid_recipe = true,
@@ -165,48 +165,48 @@ for i = 1, 4 do
                 pipe_picture = py.pipe_pictures("assembling-machine-2", nil, {0.0, -0.75}, nil, nil),
                 pipe_covers = py.pipe_covers(false, true, true, true),
                 volume = 100,
-                pipe_connections = {{flow_direction = "input", position = {-2.5, -2.5}, direction = defines.direction.north}}
+                pipe_connections = {{flow_direction = "input", position = {-2.5, -2.5}, direction = defines.direction.north}},
             },
             {
                 production_type = "input",
                 pipe_picture = py.pipe_pictures("assembling-machine-2", nil, {0.0, -0.75}, nil, nil),
                 pipe_covers = py.pipe_covers(false, true, true, true),
                 volume = 100,
-                pipe_connections = {{flow_direction = "input", position = {-0.5, -2.5}, direction = defines.direction.north}}
+                pipe_connections = {{flow_direction = "input", position = {-0.5, -2.5}, direction = defines.direction.north}},
             },
             {
                 production_type = "input",
                 pipe_picture = py.pipe_pictures("assembling-machine-2", nil, {0.0, -0.75}, nil, nil),
                 pipe_covers = py.pipe_covers(false, true, true, true),
                 volume = 100,
-                pipe_connections = {{flow_direction = "input", position = {1.5, -2.5}, direction = defines.direction.north}}
+                pipe_connections = {{flow_direction = "input", position = {1.5, -2.5}, direction = defines.direction.north}},
             },
             {
                 production_type = "output",
                 pipe_picture = py.pipe_pictures("assembling-machine-2", nil, {0.0, -0.75}, nil, nil),
                 pipe_covers = py.pipe_covers(false, true, true, true),
                 volume = 100,
-                pipe_connections = {{flow_direction = "output", position = {-0.5, 2.5}, direction = defines.direction.south}}
+                pipe_connections = {{flow_direction = "output", position = {-0.5, 2.5}, direction = defines.direction.south}},
             },
             {
                 production_type = "output",
                 pipe_picture = py.pipe_pictures("assembling-machine-2", nil, {0.0, -0.75}, nil, nil),
                 pipe_covers = py.pipe_covers(false, true, true, true),
                 volume = 100,
-                pipe_connections = {{flow_direction = "output", position = {-2.5, 2.5}, direction = defines.direction.south}}
+                pipe_connections = {{flow_direction = "output", position = {-2.5, 2.5}, direction = defines.direction.south}},
             },
             {
                 production_type = "output",
                 pipe_picture = py.pipe_pictures("assembling-machine-2", nil, {0.0, -0.75}, nil, nil),
                 pipe_covers = py.pipe_covers(false, true, true, true),
                 volume = 100,
-                pipe_connections = {{flow_direction = "output", position = {1.5, 2.5}, direction = defines.direction.south}}
+                pipe_connections = {{flow_direction = "output", position = {1.5, 2.5}, direction = defines.direction.south}},
             },
         },
         impact_category = "metal",
         working_sound = {
             sound = {filename = "__pyraworesgraphics__/sounds/wet-scrubber.ogg", volume = 1.4},
             idle_sound = {filename = "__pyraworesgraphics__/sounds/wet-scrubber.ogg", volume = 0.3},
-        }
+        },
     }
 end

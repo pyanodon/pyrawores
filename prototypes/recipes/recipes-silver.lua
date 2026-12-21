@@ -1,6 +1,6 @@
 --SINTER and DRP IMPROVEMENTS
 
-RECIPE {
+RECIPE{
     type = "recipe",
     name = "reduction-silver",
     categories = {"drp"},
@@ -19,7 +19,7 @@ RECIPE {
     subgroup = "py-rawores-silver",
 }:add_unlock("silver-mk04")
 
-RECIPE {
+RECIPE{
     type = "recipe",
     name = "sinter-silver-2",
     categories = {"sinter"},
@@ -41,7 +41,7 @@ RECIPE {
 --MOLTEN VERSION
 
 
-RECIPE {
+RECIPE{
     type = "recipe",
     name = "molten-silver-01",
     categories = {"bof"},
@@ -58,10 +58,10 @@ RECIPE {
     main_product = "molten-silver",
     icons = py.composite_icon("molten-silver", "lead-refined-dust-03"),
     subgroup = "py-rawores-silver",
-    order = "bad"
+    order = "bad",
 }:add_unlock("silver-mk02")
 
-RECIPE {
+RECIPE{
     type = "recipe",
     name = "molten-silver-02",
     categories = {"bof"},
@@ -78,10 +78,10 @@ RECIPE {
     main_product = "molten-silver",
     icons = py.composite_icon("molten-silver", "high-grade-silver"),
     subgroup = "py-rawores-silver",
-    order = "bac"
+    order = "bac",
 }:add_unlock("silver-mk03")
 
-RECIPE {
+RECIPE{
     type = "recipe",
     name = "molten-silver-03",
     categories = {"bof"},
@@ -98,10 +98,10 @@ RECIPE {
     main_product = "molten-silver",
     icons = py.composite_icon("molten-silver", "reduced-silver"),
     subgroup = "py-rawores-silver",
-    order = "bab"
+    order = "bab",
 }:add_unlock("silver-mk04")
 
-RECIPE {
+RECIPE{
     type = "recipe",
     name = "molten-silver-04",
     categories = {"bof"},
@@ -118,14 +118,14 @@ RECIPE {
     main_product = "molten-silver",
     icons = py.composite_icon("molten-silver", "sintered-silver"),
     subgroup = "py-rawores-silver",
-    order = "baa"
+    order = "baa",
 }:add_unlock("silver-mk05")
 
 
 --CASTINGS
 
 
-RECIPE {
+RECIPE{
     type = "recipe",
     name = "silver-plate-3",
     categories = {"casting"},
@@ -136,38 +136,38 @@ RECIPE {
         {type = "item",  name = "sand-casting",  amount = 1},
     },
     results = {
-        {type = "item", name = "silver-plate", amount = 10}
+        {type = "item", name = "silver-plate", amount = 10},
     },
     main_product = "silver-plate",
     icons = py.composite_icon("silver-plate", "molten-silver"),
     subgroup = "py-rawores-silver",
-    order = "aaa"
+    order = "aaa",
 }:add_unlock("silver-mk02")
 
 
 --INITIAL PLATE
 
 
-RECIPE {
+RECIPE{
     type = "recipe",
     name = "silver-plate-1",
     categories = {"smelting"},
     enabled = false,
     energy_required = 45,
     ingredients = {
-        {type = "item", name = "lead-dust", amount = 27}
+        {type = "item", name = "lead-dust", amount = 27},
     },
     results = {
-        {type = "item", name = "silver-plate", amount = 9}
+        {type = "item", name = "silver-plate", amount = 9},
     },
     subgroup = "py-rawores-silver",
     icons = py.composite_icon("silver-plate", "lead-dust"),
-    order = "aac"
+    order = "aac",
 }:add_unlock("silver-mk01")
 
 --PLATES
 
-RECIPE {
+RECIPE{
     type = "recipe",
     name = "silver-plate-2",
     categories = {"advanced-foundry"},
@@ -180,9 +180,9 @@ RECIPE {
         {type = "item",  name = "borax",        amount = 3},
     },
     results = {
-        {type = "item", name = "silver-plate", amount = 4}
+        {type = "item", name = "silver-plate", amount = 4},
     },
     subgroup = "py-rawores-silver",
     icons = py.composite_icon("silver-plate", "sl-01"),
-    order = "aab"
+    order = "aab",
 }:add_unlock("silver-mk02")

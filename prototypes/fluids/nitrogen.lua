@@ -1,4 +1,4 @@
-RECIPE {
+RECIPE{
     type = "recipe",
     name = "nitrogen",
     categories = {"carbonfilter"},
@@ -6,17 +6,17 @@ RECIPE {
     energy_required = 4,
     ingredients = {
         {type = "fluid", name = "purest-nitrogen-gas", amount = 100},
-        {type = "item",  name = "filtration-media",    amount = 1}
+        {type = "item",  name = "filtration-media",    amount = 1},
     },
     results = {
-        {type = "fluid", name = "nitrogen", amount = 200}
+        {type = "fluid", name = "nitrogen", amount = 200},
     },
     main_product = "nitrogen",
     subgroup = "py-rawores-fluids",
-    order = "daa"
+    order = "daa",
 }:add_unlock("nitrogen-mk02").allow_productivity = true
 
-FLUID {
+FLUID{
     type = "fluid",
     name = "nitrogen",
     icon = "__pyraworesgraphics__/graphics/icons/nitrogen.png",
@@ -27,5 +27,5 @@ FLUID {
     max_temperature = 100,
     gas_temperature = 15,
     subgroup = "py-rawores-fluids",
-    order = "c"
+    order = "c",
 }

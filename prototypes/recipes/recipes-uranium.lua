@@ -1,11 +1,11 @@
-RECIPE {
+RECIPE{
     type = "recipe",
     name = "grade-1-u",
     categories = {"crusher"},
     enabled = false,
     energy_required = 4,
     ingredients = {
-        {type = "item", name = "uranium-ore", amount = 5}
+        {type = "item", name = "uranium-ore", amount = 5},
     },
     results = {
         {type = "item", name = "grade-1-u", amount = 1},
@@ -18,14 +18,14 @@ RECIPE {
     subgroup = "py-rawores-uranium",
 }:add_unlock("uranium-mk01")
 
-RECIPE {
+RECIPE{
     type = "recipe",
     name = "grade-1-u-recrush",
     categories = {"impact-crusher"},
     enabled = false,
     energy_required = 4,
     ingredients = {
-        {type = "item", name = "grade-1-u", amount = 1}
+        {type = "item", name = "grade-1-u", amount = 1},
     },
     results = {
         {type = "item", name = "grade-2-u", amount = 1},
@@ -35,14 +35,14 @@ RECIPE {
     subgroup = "py-rawores-uranium",
 }:add_unlock("uranium-mk01")
 
-RECIPE {
+RECIPE{
     type = "recipe",
     name = "grade-2-u-crush",
     categories = {"crusher"}, --pyfe secondary crusher
     enabled = false,
     energy_required = 4,
     ingredients = {
-        {type = "item", name = "grade-2-u", amount = 1}
+        {type = "item", name = "grade-2-u", amount = 1},
     },
     results = {
         {type = "item", name = "powdered-u", amount = 1},
@@ -54,19 +54,19 @@ RECIPE {
     subgroup = "py-rawores-uranium",
 }:add_unlock("uranium-mk01")
 
-RECIPE {
+RECIPE{
     type = "recipe",
     name = "20-u-powder",
     categories = {"evaporator"},
     enabled = false,
     energy_required = 4,
     ingredients = {
-        {type = "fluid", name = "u-pulp-01", amount = 100}
+        {type = "fluid", name = "u-pulp-01", amount = 100},
     },
     results = {
         {type = "item", name = "20-u-powder", amount = 1},
         {type = "item", name = "sand",        amount = 1, independent_probability = 0.3},
-        {type = "item", name = "uranium-238", amount = 7}
+        {type = "item", name = "uranium-238", amount = 7},
     },
     main_product = "20-u-powder",
     icon = "__pyraworesgraphics__/graphics/icons/powdered-u-screening.png",
@@ -74,41 +74,41 @@ RECIPE {
     subgroup = "py-rawores-uranium",
 }:add_unlock("uranium-mk01") --.categories = {'screener'} TODO: move to something with a fluid box
 
-RECIPE {
+RECIPE{
     type = "recipe",
     name = "40-u-powder",
     categories = {"evaporator"},
     enabled = false,
     energy_required = 4,
     ingredients = {
-        {type = "fluid", name = "u-rich-pulp", amount = 100}
+        {type = "fluid", name = "u-rich-pulp", amount = 100},
     },
     results = {
         {type = "item", name = "40-u-powder", amount = 1},
-        {type = "item", name = "uranium-238", amount = 5}
+        {type = "item", name = "uranium-238", amount = 5},
     },
     main_product = "40-u-powder",
     subgroup = "py-rawores-uranium",
 }:add_unlock("uranium-mk02")
 
-RECIPE {
+RECIPE{
     type = "recipe",
     name = "70-u-powder",
     categories = {"evaporator"},
     enabled = false,
     energy_required = 4,
     ingredients = {
-        {type = "fluid", name = "u-70", amount = 100}
+        {type = "fluid", name = "u-70", amount = 100},
     },
     results = {
         {type = "item", name = "70-u-powder", amount = 1},
-        {type = "item", name = "uranium-238", amount = 2}
+        {type = "item", name = "uranium-238", amount = 2},
     },
     main_product = "70-u-powder",
     subgroup = "py-rawores-uranium",
 }:add_unlock("uranium-mk03")
 
-RECIPE {
+RECIPE{
     type = "recipe",
     name = "yellow-cake",
     categories = {"carbonfilter"},
@@ -116,18 +116,18 @@ RECIPE {
     energy_required = 4,
     ingredients = {
         {type = "fluid", name = "u-83",    amount = 100},
-        {type = "item",  name = "biofilm", amount = 5}
+        {type = "item",  name = "biofilm", amount = 5},
     },
     results = {
-        {type = "item",  name = "yellow-cake",       amount = 1},
-        {type = "fluid", name = "tailings", amount = 50},
-        {type = "item",  name = "uranium-238",       amount = 7}
+        {type = "item",  name = "yellow-cake", amount = 1},
+        {type = "fluid", name = "tailings",    amount = 50},
+        {type = "item",  name = "uranium-238", amount = 7},
     },
     main_product = "yellow-cake",
     subgroup = "py-rawores-uranium",
 }:add_unlock("uranium-mk04")
 
-RECIPE {
+RECIPE{
     type = "recipe",
     name = "yellow-cake-u235",
     categories = {"hpf"},
@@ -135,16 +135,16 @@ RECIPE {
     energy_required = 7.5,
     ingredients = {
         {type = "item",  name = "yellow-cake", amount = 2},
-        {type = "fluid", name = "oxygen",      amount = 500}
+        {type = "fluid", name = "oxygen",      amount = 500},
     },
     results = {
-        {type = "item", name = "uranium-235", amount = 1}
+        {type = "item", name = "uranium-235", amount = 1},
     },
     main_product = "uranium-235",
     subgroup = "py-rawores-uranium",
 }:add_unlock("uranium-mk04")
 
-RECIPE {
+RECIPE{
     type = "recipe",
     name = "fuelrod-mk02",
     categories = {"crafting"},
@@ -162,7 +162,7 @@ RECIPE {
     subgroup = "py-rawores-uranium",
 }:add_unlock("uranium-mk01")
 
-RECIPE {
+RECIPE{
     type = "recipe",
     name = "fuelrod-mk03",
     categories = {"crafting"},
@@ -180,7 +180,7 @@ RECIPE {
     subgroup = "py-rawores-uranium",
 }:add_unlock("uranium-mk02")
 
-RECIPE {
+RECIPE{
     type = "recipe",
     name = "fuelrod-mk04",
     categories = {"crafting"},
@@ -198,7 +198,7 @@ RECIPE {
     subgroup = "py-rawores-uranium",
 }:add_unlock("uranium-mk03")
 
-RECIPE {
+RECIPE{
     type = "recipe",
     name = "fuelrod-mk05",
     categories = {"crafting"},
@@ -216,7 +216,7 @@ RECIPE {
     subgroup = "py-rawores-uranium",
 }:add_unlock("uranium-mk04")
 
-RECIPE {
+RECIPE{
     type = "recipe",
     name = "uranium-fuel-cell-mk02",
     categories = {"crafting"},
@@ -234,7 +234,7 @@ RECIPE {
     subgroup = "py-rawores-uranium",
 }:add_unlock("uranium-mk01")
 
-RECIPE {
+RECIPE{
     type = "recipe",
     name = "uranium-fuel-cell-mk03",
     categories = {"crafting"},
@@ -252,7 +252,7 @@ RECIPE {
     subgroup = "py-rawores-uranium",
 }:add_unlock("uranium-mk02")
 
-RECIPE {
+RECIPE{
     type = "recipe",
     name = "uranium-fuel-cell-mk04",
     categories = {"crafting"},
@@ -270,7 +270,7 @@ RECIPE {
     subgroup = "py-rawores-uranium",
 }:add_unlock("uranium-mk03")
 
-RECIPE {
+RECIPE{
     type = "recipe",
     name = "uranium-fuel-cell-mk05",
     categories = {"crafting"},
@@ -288,69 +288,69 @@ RECIPE {
     subgroup = "py-rawores-uranium",
 }:add_unlock("uranium-mk04")
 
-RECIPE {
+RECIPE{
     type = "recipe",
     name = "nuclear-fuel-reprocessing-mk02",
     categories = {"centrifuging"},
     enabled = false,
     energy_required = 60,
     ingredients = {
-        {type = "item", name = "used-up-uranium-fuel-cell-mk02", amount = 5}
+        {type = "item", name = "used-up-uranium-fuel-cell-mk02", amount = 5},
     },
     results = {
         {type = "item", name = "uranium-238", amount = 3},
-        {type = "item", name = "uranium-235", amount = 1}
+        {type = "item", name = "uranium-235", amount = 1},
     },
     main_product = "uranium-238",
     subgroup = "py-rawores-uranium",
 }:add_unlock("nuclear-fuel-reprocessing")
 
-RECIPE {
+RECIPE{
     type = "recipe",
     name = "nuclear-fuel-reprocessing-mk03",
     categories = {"centrifuging"},
     enabled = false,
     energy_required = 60,
     ingredients = {
-        {type = "item", name = "used-up-uranium-fuel-cell-mk03", amount = 5}
+        {type = "item", name = "used-up-uranium-fuel-cell-mk03", amount = 5},
     },
     results = {
         {type = "item", name = "uranium-238", amount = 7},
-        {type = "item", name = "uranium-235", amount = 4}
+        {type = "item", name = "uranium-235", amount = 4},
     },
     main_product = "uranium-238",
     subgroup = "py-rawores-uranium",
 }:add_unlock("nuclear-fuel-reprocessing")
 
-RECIPE {
+RECIPE{
     type = "recipe",
     name = "nuclear-fuel-reprocessing-mk04",
     categories = {"centrifuging"},
     enabled = false,
     energy_required = 60,
     ingredients = {
-        {type = "item", name = "used-up-uranium-fuel-cell-mk04", amount = 5}
+        {type = "item", name = "used-up-uranium-fuel-cell-mk04", amount = 5},
     },
     results = {
         {type = "item", name = "uranium-238", amount = 6},
-        {type = "item", name = "uranium-235", amount = 3}
+        {type = "item", name = "uranium-235", amount = 3},
     },
     main_product = "uranium-238",
     subgroup = "py-rawores-uranium",
 }:add_unlock("uranium-mk03")
 
-RECIPE {
+RECIPE{
     type = "recipe",
     name = "nuclear-fuel-reprocessing-mk05",
     categories = {"centrifuging"},
     enabled = false,
     energy_required = 60,
     ingredients = {
-        {type = "item", name = "used-up-uranium-fuel-cell-mk05", amount = 5}
+        {type = "item", name = "used-up-uranium-fuel-cell-mk05", amount = 5},
     },
     results = {
         {type = "item", name = "uranium-238", amount = 8},
-        {type = "item", name = "uranium-235", amount = 5}
+        {type = "item", name = "uranium-235", amount = 5},
     },
     main_product = "uranium-238",
     subgroup = "py-rawores-uranium",

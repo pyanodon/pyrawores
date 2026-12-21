@@ -1,4 +1,4 @@
-RECIPE {
+RECIPE{
     type = "recipe",
     name = "copper-solution",
     categories = {"chemistry"}, --pyfe mixer
@@ -7,17 +7,17 @@ RECIPE {
     ingredients = {
         {type = "fluid", name = "water",          amount = 400},
         {type = "item",  name = "grade-4-copper", amount = 3},
-        {type = "item",  name = "salt",           amount = 6}
+        {type = "item",  name = "salt",           amount = 6},
     },
     results = {
-        {type = "fluid", name = "copper-solution", amount = 47}
+        {type = "fluid", name = "copper-solution", amount = 47},
     },
     main_product = "copper-solution",
     subgroup = "py-rawores-copper",
-    order = "q-2"
+    order = "q-2",
 }:add_unlock("copper-mk03")
 
-FLUID {
+FLUID{
     type = "fluid",
     name = "copper-solution",
     icon = "__pyraworesgraphics__/graphics/icons/copper-solution.png",
@@ -28,5 +28,5 @@ FLUID {
     max_temperature = 100,
     gas_temperature = 15,
     subgroup = "py-rawores-copper",
-    order = "c"
+    order = "c",
 }

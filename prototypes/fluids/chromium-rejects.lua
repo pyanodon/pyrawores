@@ -1,4 +1,4 @@
-RECIPE {
+RECIPE{
     type = "recipe",
     name = "chromium-rejects",
     categories = {"casting"},
@@ -13,11 +13,11 @@ RECIPE {
     },
     main_product = "chromium-rejects",
     subgroup = "py-rawores-chromium",
-    order = "q-2"
+    order = "q-2",
 }:add_unlock("gold")
 
 
-FLUID {
+FLUID{
     type = "fluid",
     name = "chromium-rejects",
     icon = "__pyraworesgraphics__/graphics/icons/chromium-rejects.png",
@@ -28,5 +28,5 @@ FLUID {
     max_temperature = 100,
     gas_temperature = 15,
     subgroup = "py-rawores-chromium",
-    order = "c"
+    order = "c",
 }

@@ -1,4 +1,4 @@
-RECIPE {
+RECIPE{
     type = "recipe",
     name = "kerosene",
     categories = {"olefin"},
@@ -17,11 +17,11 @@ RECIPE {
     icon = "__pyraworesgraphics__/graphics/icons/kerosene.png",
     icon_size = 32,
     subgroup = "py-rawores-fluids",
-    order = "q-2"
+    order = "q-2",
 }:add_unlock("fuel-production-mk02")
 
 
-FLUID {
+FLUID{
     type = "fluid",
     name = "kerosene",
     icon = "__pyraworesgraphics__/graphics/icons/kerosene.png",
@@ -32,5 +32,5 @@ FLUID {
     max_temperature = 100,
     gas_temperature = 15,
     subgroup = "py-rawores-fluids",
-    order = "c"
+    order = "c",
 }

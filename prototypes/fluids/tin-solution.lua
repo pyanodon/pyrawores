@@ -1,4 +1,4 @@
-RECIPE {
+RECIPE{
     type = "recipe",
     name = "tin-solution",
     categories = {"hydroclassifier"},
@@ -14,11 +14,11 @@ RECIPE {
     },
     main_product = "tin-solution",
     subgroup = "py-rawores-tin",
-    order = "q-2"
+    order = "q-2",
 }:add_unlock("tin-mk03")
 
 
-FLUID {
+FLUID{
     type = "fluid",
     name = "tin-solution",
     icon = "__pyraworesgraphics__/graphics/icons/tin-solution.png",
@@ -29,5 +29,5 @@ FLUID {
     max_temperature = 100,
     gas_temperature = 15,
     subgroup = "py-rawores-tin",
-    order = "c"
+    order = "c",
 }

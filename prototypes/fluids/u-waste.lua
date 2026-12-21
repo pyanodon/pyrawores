@@ -1,4 +1,4 @@
-FLUID {
+FLUID{
     type = "fluid",
     name = "u-waste",
     icon = "__pyraworesgraphics__/graphics/icons/u-waste.png",
@@ -9,5 +9,5 @@ FLUID {
     max_temperature = 100,
     gas_temperature = 15,
     subgroup = "py-rawores-uranium",
-    order = "c"
+    order = "c",
 }

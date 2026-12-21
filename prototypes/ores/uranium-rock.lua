@@ -2,12 +2,12 @@
 data.raw.planet.nauvis.map_gen_settings.autoplace_controls["uranium-rock"] = {}
 data.raw.planet.nauvis.map_gen_settings.autoplace_settings.entity.settings["uranium-rock"] = {}
 
-data:extend {{
+data:extend{{
     type = "autoplace-control",
     category = "resource",
     name = "uranium-rock",
     richness = true,
-    order = "r-ur"
+    order = "r-ur",
 }}
 
 -- data:extend{{
@@ -15,19 +15,19 @@ data:extend {{
 --     name = "uranium-rock"
 -- }}
 
-data:extend {
+data:extend{
     {
         type = "noise-expression",
         name = "py_uranium_rock_starting_area",
         -- 0% chance of spawning in starting area (tier == 0)
         -- Using this is equivalent to has_starting_area_placement = false
-        expression = "clamp(var('tier_from_start'), 0, 1)"
+        expression = "clamp(var('tier_from_start'), 0, 1)",
     },
     {
         type = "noise-expression",
         name = "py_uranium_rock_desired_frequency",
         -- 1 in 48 chunks (each chunk is 64x64 tiles)
-        expression = "1 / (64 * 64^2)"
+        expression = "1 / (64 * 64^2)",
     },
     {
         -- We return the chance of spawning on any given tile here
@@ -36,17 +36,17 @@ data:extend {
         -- Our final chance, likely a very, very small decimal
         expression = [[
             py_uranium_rock_starting_area * py_uranium_rock_desired_frequency * var("control:uranium-rock:frequency")
-        ]]
+        ]],
     },
     {
         -- We return the richness here, which is just the quantity the resource tile yields
         type = "noise-expression",
         name = "py_uranium_rock_richness",
-        expression = "2^16 * var('distance') * var('control:uranium-rock:richness')"
-    }
+        expression = "2^16 * var('distance') * var('control:uranium-rock:richness')",
+    },
 }
 
-data:extend {{
+data:extend{{
     type = "resource",
     name = "uranium-rock",
     category = "uranium-rock",
@@ -61,10 +61,10 @@ data:extend {{
         -- mining_particle = "uranium-rock-particle",
         mining_time = 1,
         results = {
-            {type = "item", name = "uranium-ore", amount = 1}
+            {type = "item", name = "uranium-ore", amount = 1},
         },
         fluid_amount = 10,
-        required_fluid = (mods["pyfusionenergy"] and "gasoline" or "diesel")
+        required_fluid = (mods["pyfusionenergy"] and "gasoline" or "diesel"),
     },
     resource_patch_search_radius = 12,
     collision_box = {{-5.3, -5.3}, {5.3, 5.3}},
@@ -77,7 +77,7 @@ data:extend {{
         -- We return the chance of spawning on any given tile here
         probability_expression = "py_uranium_rock",
         -- We return the richness here, which is just the quantity the resource tile yields
-        richness_expression = "py_uranium_rock_richness"
+        richness_expression = "py_uranium_rock_richness",
     },
     stage_counts = {0},
     stages = {
@@ -88,7 +88,7 @@ data:extend {{
             height = 352,
             frame_count = 1,
             variation_count = 1,
-            shift = util.by_pixel(0, 0)
-        }
-    }
+            shift = util.by_pixel(0, 0),
+        },
+    },
 }}

@@ -1,4 +1,4 @@
-RECIPE {
+RECIPE{
     type = "recipe",
     name = "nickel-prepared-solution",
     categories = {"wet-scrubber"},
@@ -7,18 +7,18 @@ RECIPE {
     ingredients = {
         {type = "fluid", name = "nickel-pulp-04", amount = 100},
         {type = "fluid", name = "syngas",         amount = 200},
-        {type = "item",  name = "chromium",       amount = 4}
+        {type = "item",  name = "chromium",       amount = 4},
     },
     results = {
         {type = "fluid", name = "nickel-prepared-solution", amount = 100},
-        {type = "fluid", name = "tailings",        amount = 50}
+        {type = "fluid", name = "tailings",                 amount = 50},
     },
     main_product = "nickel-prepared-solution",
     subgroup = "py-rawores-nickel",
-    order = "q-2"
+    order = "q-2",
 }:add_unlock("nickel-mk03")
 
-FLUID {
+FLUID{
     type = "fluid",
     name = "nickel-prepared-solution",
     icon = "__pyraworesgraphics__/graphics/icons/nickel-prepared-solution.png",
@@ -29,5 +29,5 @@ FLUID {
     max_temperature = 100,
     gas_temperature = 15,
     subgroup = "py-rawores-nickel",
-    order = "c"
+    order = "c",
 }

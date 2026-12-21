@@ -1,4 +1,4 @@
-RECIPE {
+RECIPE{
     type = "recipe",
     name = "solder-0",
     enabled = false,
@@ -8,14 +8,14 @@ RECIPE {
         {type = "item", name = "lead-plate", amount = 4},
     },
     results = {
-        {type = "item", name = "solder", amount = 1}
+        {type = "item", name = "solder", amount = 1},
     },
     subgroup = "py-rawores-solder",
     icons = py.composite_icon("solder", "tin-plate", "lead-plate"),
-    order = "jab"
+    order = "jab",
 }:add_unlock("solder-mk01")
 
-RECIPE {
+RECIPE{
     type = "recipe",
     name = "solder",
     categories = {"casting"},
@@ -25,12 +25,12 @@ RECIPE {
         {type = "fluid", name = "molten-solder", amount = 50},
     },
     results = {
-        {type = "item", name = "solder", amount = 5}
+        {type = "item", name = "solder", amount = 5},
     },
     main_product = "solder",
     icons = py.composite_icon("solder", "molten-solder"),
     subgroup = "py-rawores-solder",
-    order = "jaa"
+    order = "jaa",
 }:add_unlock("solder-mk02")
 
 --[[
@@ -92,11 +92,12 @@ RECIPE {
     subgroup = "py-rawores-solder",
     order = "j"
 }:add_unlock("solder-mk03")
-]] --
+]]
+   --
 
 --SOLDER
 
-RECIPE {
+RECIPE{
     type = "recipe",
     name = "molten-solder-0",
     categories = {"bof"},
@@ -107,15 +108,15 @@ RECIPE {
         {type = "fluid", name = "molten-lead", amount = 20},
     },
     results = {
-        {type = "fluid", name = "molten-solder", amount = 20}
+        {type = "fluid", name = "molten-solder", amount = 20},
     },
     main_product = "molten-solder",
     icons = py.composite_icon("molten-solder", "molten-tin", "molten-lead"),
     subgroup = "py-rawores-solder",
-    order = "jbd"
+    order = "jbd",
 }:add_unlock("solder-mk02")
 
-RECIPE {
+RECIPE{
     type = "recipe",
     name = "molten-solder-1",
     categories = {"bof"},
@@ -127,15 +128,15 @@ RECIPE {
         {type = "fluid", name = "tar",         amount = 30},
     },
     results = {
-        {type = "fluid", name = "molten-solder", amount = 40}
+        {type = "fluid", name = "molten-solder", amount = 40},
     },
     main_product = "molten-solder",
     icons = py.composite_icon("molten-solder", "molten-tin", "tar"),
     subgroup = "py-rawores-solder",
-    order = "jbc"
+    order = "jbc",
 }:add_unlock("solder-mk02")
 
-RECIPE {
+RECIPE{
     type = "recipe",
     name = "molten-solder-2",
     categories = {"bof"},
@@ -148,15 +149,15 @@ RECIPE {
         {type = "fluid", name = "tar",           amount = 30},
     },
     results = {
-        {type = "fluid", name = "molten-solder", amount = 70}
+        {type = "fluid", name = "molten-solder", amount = 70},
     },
     main_product = "molten-solder",
     icons = py.composite_icon("molten-solder", "molten-copper", "molten-silver"),
     subgroup = "py-rawores-solder",
-    order = "jbb"
+    order = "jbb",
 }:add_unlock("solder-mk03")
 
-RECIPE {
+RECIPE{
     type = "recipe",
     name = "molten-solder-3",
     categories = {"bof"},
@@ -169,10 +170,10 @@ RECIPE {
         {type = "fluid", name = "tar",           amount = 50},
     },
     results = {
-        {type = "fluid", name = "molten-solder", amount = 140}
+        {type = "fluid", name = "molten-solder", amount = 140},
     },
     main_product = "molten-solder",
     icons = py.composite_icon("molten-solder", "molten-lead", "molten-silver"),
     subgroup = "py-rawores-solder",
-    order = "jba"
+    order = "jba",
 }:add_unlock("solder-mk04")

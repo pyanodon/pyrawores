@@ -1,4 +1,4 @@
-RECIPE {
+RECIPE{
     type = "recipe",
     name = "petroleum-sulfonates",
     categories = {"rectisol"},
@@ -17,11 +17,11 @@ RECIPE {
     icon = "__pyraworesgraphics__/graphics/icons/petroleum-sulfonates.png",
     icon_size = 32,
     subgroup = "py-rawores-fluids",
-    order = "q-1"
+    order = "q-1",
 }:add_unlock("additives")
 
 
-FLUID {
+FLUID{
     type = "fluid",
     name = "petroleum-sulfonates",
     icon = "__pyraworesgraphics__/graphics/icons/petroleum-sulfonates.png",
@@ -32,5 +32,5 @@ FLUID {
     max_temperature = 100,
     gas_temperature = 15,
     subgroup = "py-rawores-fluids",
-    order = "c"
+    order = "c",
 }

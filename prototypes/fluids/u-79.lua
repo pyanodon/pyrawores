@@ -1,4 +1,4 @@
-RECIPE {
+RECIPE{
     type = "recipe",
     name = "u-79",
     categories = {"scrubber"},
@@ -10,16 +10,16 @@ RECIPE {
         {type = "item",  name = "sand",            amount = 10},
     },
     results = {
-        {type = "fluid", name = "u-79",              amount = 100},
+        {type = "fluid", name = "u-79",     amount = 100},
         {type = "fluid", name = "tailings", amount = 100},
     },
     main_product = "u-79",
     subgroup = "py-rawores-uranium",
-    order = "q-2"
+    order = "q-2",
 }:add_unlock("uranium-mk04")
 
 
-FLUID {
+FLUID{
     type = "fluid",
     name = "u-79",
     icon = "__pyraworesgraphics__/graphics/icons/u-79.png",
@@ -30,5 +30,5 @@ FLUID {
     max_temperature = 100,
     gas_temperature = 15,
     subgroup = "py-rawores-uranium",
-    order = "c"
+    order = "c",
 }

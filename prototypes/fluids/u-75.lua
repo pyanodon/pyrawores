@@ -1,4 +1,4 @@
-RECIPE {
+RECIPE{
     type = "recipe",
     name = "u-75",
     categories = {"carbonfilter"},
@@ -6,18 +6,18 @@ RECIPE {
     energy_required = 3,
     ingredients = {
         {type = "fluid", name = "u-73",             amount = 100},
-        {type = "item",  name = "filtration-media", amount = 1}
+        {type = "item",  name = "filtration-media", amount = 1},
     },
     results = {
         {type = "fluid", name = "u-75",                  amount = 100},
-        {type = "item",  name = "iron-dust-concentrate", amount = 3}
+        {type = "item",  name = "iron-dust-concentrate", amount = 3},
     },
     main_product = "u-75",
     subgroup = "py-rawores-uranium",
-    order = "q-2"
+    order = "q-2",
 }:add_unlock("uranium-mk04")
 
-FLUID {
+FLUID{
     type = "fluid",
     name = "u-75",
     icon = "__pyraworesgraphics__/graphics/icons/u-75.png",
@@ -28,5 +28,5 @@ FLUID {
     max_temperature = 100,
     gas_temperature = 15,
     subgroup = "py-rawores-uranium",
-    order = "c"
+    order = "c",
 }

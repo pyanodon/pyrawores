@@ -1,232 +1,232 @@
-data:extend {
+data:extend{
     {
         type = "item-group",
         name = "py-rawores",
         order = "v",
         icon = "__pyraworesgraphics__/graphics/technology/item-group.png",
-        icon_size = 64
+        icon_size = 64,
     },
     {
         type = "item-subgroup",
         name = "py-rawores-buildings-mk01",
         group = "py-rawores",
-        order = "a-a"
+        order = "a-a",
     },
     {
         type = "item-subgroup",
         name = "py-rawores-buildings-mk02",
         group = "py-rawores",
-        order = "a-b"
+        order = "a-b",
     },
     {
         type = "item-subgroup",
         name = "py-rawores-buildings-mk03",
         group = "py-rawores",
-        order = "a-c"
+        order = "a-c",
     },
     {
         type = "item-subgroup",
         name = "py-rawores-buildings-mk04",
         group = "py-rawores",
-        order = "a-d"
+        order = "a-d",
     },
     {
         type = "item-subgroup",
         name = "py-rawores-buildings-others",
         group = "py-rawores",
-        order = "a-e"
+        order = "a-e",
     },
     -----------------------------MEGA MINES----------------
     {
         type = "item-subgroup",
         name = "py-rawores-mines",
         group = "py-rawores",
-        order = "a-f"
+        order = "a-f",
     },
     -----------------------------PLATES----------------
     {
         type = "item-subgroup",
         name = "py-rawores-plates",
         group = "py-rawores",
-        order = "b"
+        order = "b",
     },
     -----------------------------SPECIFIC METALS----------------
     {
         type = "item-subgroup",
         name = "py-rawores-aluminium",
         group = "py-rawores",
-        order = "ba"
+        order = "ba",
     },
     {
         type = "item-subgroup",
         name = "py-rawores-chromium",
         group = "py-rawores",
-        order = "bb"
+        order = "bb",
     },
     {
         type = "item-subgroup",
         name = "py-rawores-coal",
         group = "py-rawores",
-        order = "bc"
+        order = "bc",
     },
     {
         type = "item-subgroup",
         name = "py-rawores-coke",
         group = "py-rawores",
-        order = "bd"
+        order = "bd",
     },
     {
         type = "item-subgroup",
         name = "py-rawores-copper",
         group = "py-rawores",
-        order = "be"
+        order = "be",
     },
     {
         type = "item-subgroup",
         name = "py-rawores-iron",
         group = "py-rawores",
-        order = "bf"
+        order = "bf",
     },
     {
         type = "item-subgroup",
         name = "py-rawores-iron-alloys",
         group = "py-rawores",
-        order = "b"
+        order = "b",
     },
     {
         type = "item-subgroup",
         name = "py-rawores-lead",
         group = "py-rawores",
-        order = "bg"
+        order = "bg",
     },
     {
         type = "item-subgroup",
         name = "py-rawores-nexelit",
         group = "py-rawores",
-        order = "bh"
+        order = "bh",
     },
     {
         type = "item-subgroup",
         name = "py-rawores-nickel",
         group = "py-rawores",
-        order = "bi"
+        order = "bi",
     },
     {
         type = "item-subgroup",
         name = "py-rawores-quartz",
         group = "py-rawores",
-        order = "bj"
+        order = "bj",
     },
     {
         type = "item-subgroup",
         name = "py-rawores-tin",
         group = "py-rawores",
-        order = "bk"
+        order = "bk",
     },
     {
         type = "item-subgroup",
         name = "py-rawores-titanium",
         group = "py-rawores",
-        order = "bl"
+        order = "bl",
     },
     {
         type = "item-subgroup",
         name = "py-rawores-uranium",
         group = "py-rawores",
-        order = "bm"
+        order = "bm",
     },
     {
         type = "item-subgroup",
         name = "py-rawores-zinc",
         group = "py-rawores",
-        order = "bn"
+        order = "bn",
     },
     {
         type = "item-subgroup",
         name = "py-rawores-silver",
         group = "py-rawores",
-        order = "bo"
+        order = "bo",
     },
     {
         type = "item-subgroup",
         name = "py-rawores-gold",
         group = "py-rawores",
-        order = "bp"
+        order = "bp",
     },
     {
         type = "item-subgroup",
         name = "py-rawores-antimony",
         group = "py-rawores",
-        order = "bq"
+        order = "bq",
     },
     {
         type = "item-subgroup",
         name = "py-rawores-niobium",
         group = "py-rawores",
-        order = "bqq"
+        order = "bqq",
     },
     {
         type = "item-subgroup",
         name = "py-rawores-rare-earth",
         group = "py-rawores",
-        order = "bqqq"
+        order = "bqqq",
     },
     {
         type = "item-subgroup",
         name = "py-rawores-etc",
         group = "py-rawores",
-        order = "br"
+        order = "br",
     },
     {
         type = "item-subgroup",
         name = "py-rawores-solder",
         group = "py-rawores",
-        order = "bs"
+        order = "bs",
     },
     -----------------------------castings----------------
     {
         type = "item-subgroup",
         name = "py-rawores-casting",
         group = "py-rawores",
-        order = "c"
+        order = "c",
     },
     -----------------------------MOLTEN VERSIONS----------------
     {
         type = "item-subgroup",
         name = "py-rawores-molten",
         group = "py-rawores",
-        order = "f"
+        order = "f",
     },
     {
         type = "item-subgroup",
         name = "py-rawores-items",
         group = "py-rawores",
-        order = "x"
+        order = "x",
     },
     {
         type = "item-subgroup",
         name = "py-rawores-fluids",
         group = "py-rawores",
-        order = "xa"
+        order = "xa",
     },
     {
         type = "item-subgroup",
         name = "py-rawores-recipes",
         group = "py-rawores",
-        order = "xb"
+        order = "xb",
     },
     {
         type = "item-subgroup",
         name = "py-rawores-gases",
         group = "py-rawores",
-        order = "xc"
+        order = "xc",
     },
     {
         type = "item-subgroup",
         name = "py-rawores-ores",
         group = "py-rawores",
-        order = "xd"
-    }
+        order = "xd",
+    },
 }
 
 data.raw.item["iron-ore"].subgroup = "py-rawores-iron"

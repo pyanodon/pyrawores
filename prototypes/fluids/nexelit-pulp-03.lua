@@ -1,4 +1,4 @@
-RECIPE {
+RECIPE{
     type = "recipe",
     name = "nexelit-pulp-03",
     categories = {"leaching"},
@@ -13,11 +13,11 @@ RECIPE {
     },
     main_product = "nexelit-pulp-03",
     subgroup = "py-rawores-nexelit",
-    order = "q-2"
+    order = "q-2",
 }:add_unlock("nexelit-mk03")
 
 
-FLUID {
+FLUID{
     type = "fluid",
     name = "nexelit-pulp-03",
     icon = "__pyraworesgraphics__/graphics/icons/nexelit-pulp-03.png",
@@ -28,5 +28,5 @@ FLUID {
     max_temperature = 100,
     gas_temperature = 15,
     subgroup = "py-rawores-nexelit",
-    order = "c"
+    order = "c",
 }

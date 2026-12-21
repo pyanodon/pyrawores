@@ -1,4 +1,4 @@
-RECIPE {
+RECIPE{
     type = "recipe",
     name = "outlet-gas-02",
     categories = {"chemistry"}, --pyfe gasseparator -- pyht fbreactor
@@ -14,10 +14,10 @@ RECIPE {
     },
     main_product = "outlet-gas-02",
     subgroup = "py-rawores-coke",
-    order = "q-2"
+    order = "q-2",
 }:add_unlock("coke-mk02")
 
-FLUID {
+FLUID{
     type = "fluid",
     name = "outlet-gas-02",
     icon = "__pyraworesgraphics__/graphics/icons/outlet-gas-02.png",
@@ -28,5 +28,5 @@ FLUID {
     max_temperature = 100,
     gas_temperature = 15,
     subgroup = "py-rawores-coke",
-    order = "c"
+    order = "c",
 }

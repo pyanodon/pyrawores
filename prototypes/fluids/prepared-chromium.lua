@@ -1,4 +1,4 @@
-RECIPE {
+RECIPE{
     type = "recipe",
     name = "prepared-chromium",
     categories = {"wet-scrubber"},
@@ -13,11 +13,11 @@ RECIPE {
     },
     main_product = "prepared-chromium",
     subgroup = "py-rawores-chromium",
-    order = "q-2"
+    order = "q-2",
 }:add_unlock("gold")
 
 
-FLUID {
+FLUID{
     type = "fluid",
     name = "prepared-chromium",
     icon = "__pyraworesgraphics__/graphics/icons/prepared-chromium.png",
@@ -28,5 +28,5 @@ FLUID {
     max_temperature = 100,
     gas_temperature = 15,
     subgroup = "py-rawores-chromium",
-    order = "c"
+    order = "c",
 }

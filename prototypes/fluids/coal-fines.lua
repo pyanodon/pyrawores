@@ -1,4 +1,4 @@
-RECIPE {
+RECIPE{
     type = "recipe",
     name = "coal-fines",
     categories = {"chemistry"},
@@ -15,11 +15,11 @@ RECIPE {
     },
     main_product = "coal-fines",
     subgroup = "py-rawores-coal",
-    order = "q-2"
+    order = "q-2",
 }:add_unlock("coal-mk04")
 
 
-FLUID {
+FLUID{
     type = "fluid",
     name = "coal-fines",
     icon = "__pyraworesgraphics__/graphics/icons/coal-fines.png",
@@ -30,5 +30,5 @@ FLUID {
     max_temperature = 100,
     gas_temperature = 15,
     subgroup = "py-rawores-coal",
-    order = "c"
+    order = "c",
 }

@@ -1,4 +1,4 @@
-RECIPE {
+RECIPE{
     type = "recipe",
     name = "aluminium-mine",
     energy_required = 2,
@@ -10,14 +10,14 @@ RECIPE {
         {type = "item", name = "nexelit-plate",          amount = 50},
         {type = "item", name = "aramid",                 amount = 40},
         {type = "item", name = "aluminium-plate",        amount = 50},
-        {type = "item", name = "advanced-circuit",       amount = 30} --add mo plates, vanadium
+        {type = "item", name = "advanced-circuit",       amount = 30}, --add mo plates, vanadium
     },
     results = {
-        {type = "item", name = "aluminium-mine", amount = 1}
-    }
+        {type = "item", name = "aluminium-mine", amount = 1},
+    },
 }:add_unlock("big-mines")
 
-ITEM {
+ITEM{
     type = "item",
     name = "aluminium-mine",
     icon = "__pyraworesgraphics__/graphics/icons/mega-aluminium.png",
@@ -26,10 +26,10 @@ ITEM {
     subgroup = "py-rawores-mines",
     order = "a",
     place_result = "aluminium-mine",
-    stack_size = 10
+    stack_size = 10,
 }
 
-ENTITY {
+ENTITY{
     type = "mining-drill",
     name = "aluminium-mine",
     icon = "__pyraworesgraphics__/graphics/icons/mega-aluminium.png",
@@ -60,7 +60,7 @@ ENTITY {
         effectivity = 1,
         fuel_inventory_size = 1,
         emissions_per_minute = {
-            pollution = 0.06
+            pollution = 0.06,
         },
         smoke =
         {
@@ -73,7 +73,7 @@ ENTITY {
                 frequency = 40,
                 starting_vertical_speed = 0.1,
                 vertical_speed_slowdown = 1,
-                starting_frame_deviation = 60
+                starting_frame_deviation = 60,
             },
             {
                 name = "smoke", --chamine direita
@@ -84,7 +84,7 @@ ENTITY {
                 frequency = 90,
                 starting_vertical_speed = 0.15,
                 vertical_speed_slowdown = 1,
-                starting_frame_deviation = 60
+                starting_frame_deviation = 60,
             },
             {
                 name = "light-smoke", -- chamine esquerda topo
@@ -95,7 +95,7 @@ ENTITY {
                 frequency = 40,
                 starting_vertical_speed = 0.00,
                 vertical_speed_slowdown = 1,
-                starting_frame_deviation = 60
+                starting_frame_deviation = 60,
             },
             {
                 name = "light-smoke", --chamine esquerda bot
@@ -106,7 +106,7 @@ ENTITY {
                 frequency = 20,
                 starting_vertical_speed = 0.02,
                 vertical_speed_slowdown = 1,
-                starting_frame_deviation = 60
+                starting_frame_deviation = 60,
             },
         },
     },
@@ -116,7 +116,7 @@ ENTITY {
     radius_visualisation_picture = {
         filename = "__base__/graphics/entity/electric-mining-drill/electric-mining-drill-radius-visualization.png",
         width = 12,
-        height = 12
+        height = 12,
     },
     circuit_connector = circuit_connector_definitions["aluminium-mine"],
     circuit_wire_max_distance = _G.default_circuit_wire_max_distance,
@@ -131,7 +131,7 @@ ENTITY {
                     line_length = 1,
                     frame_count = 1,
                     animation_speed = 0.2,
-                    shift = util.by_pixel(-0, -128)
+                    shift = util.by_pixel(-0, -128),
                 },
                 {
                     filename = "__pyraworesgraphics__/graphics/entity/big-mines/aluminium-mine/ao.png",
@@ -141,7 +141,7 @@ ENTITY {
                     line_length = 1,
                     frame_count = 1,
                     animation_speed = 0.2,
-                    shift = util.by_pixel(-0, -128)
+                    shift = util.by_pixel(-0, -128),
                 },
                 {
                     filename = "__pyraworesgraphics__/graphics/entity/big-mines/aluminium-mine/sh.png",
@@ -152,7 +152,7 @@ ENTITY {
                     frame_count = 1,
                     draw_as_shadow = true,
                     animation_speed = 0.2,
-                    shift = util.by_pixel(45, 32)
+                    shift = util.by_pixel(45, 32),
                 },
                 {
                     filename = "__pyraworesgraphics__/graphics/entity/big-mines/aluminium-mine/r1.png",
@@ -162,7 +162,7 @@ ENTITY {
                     frame_count = 50,
                     animation_speed = 0.2,
                     shift = util.by_pixel(-240, 16),
-                    allow_reducing_frames = true
+                    allow_reducing_frames = true,
                 },
                 {
                     filename = "__pyraworesgraphics__/graphics/entity/big-mines/aluminium-mine/r2.png",
@@ -172,7 +172,7 @@ ENTITY {
                     frame_count = 50,
                     animation_speed = 0.2,
                     shift = util.by_pixel(-112, 16),
-                    allow_reducing_frames = true
+                    allow_reducing_frames = true,
                 },
                 {
                     filename = "__pyraworesgraphics__/graphics/entity/big-mines/aluminium-mine/r3.png",
@@ -182,7 +182,7 @@ ENTITY {
                     frame_count = 50,
                     animation_speed = 0.2,
                     shift = util.by_pixel(16, 16),
-                    allow_reducing_frames = true
+                    allow_reducing_frames = true,
                 },
                 {
                     filename = "__pyraworesgraphics__/graphics/entity/big-mines/aluminium-mine/r4.png",
@@ -192,7 +192,7 @@ ENTITY {
                     frame_count = 50,
                     animation_speed = 0.2,
                     shift = util.by_pixel(128, 16),
-                    allow_reducing_frames = true
+                    allow_reducing_frames = true,
                 },
                 {
                     filename = "__pyraworesgraphics__/graphics/entity/big-mines/aluminium-mine/a1.png",
@@ -202,7 +202,7 @@ ENTITY {
                     frame_count = 50,
                     animation_speed = 0.2,
                     shift = util.by_pixel(-240, 16),
-                    allow_reducing_frames = true
+                    allow_reducing_frames = true,
                 },
                 {
                     filename = "__pyraworesgraphics__/graphics/entity/big-mines/aluminium-mine/a2.png",
@@ -212,7 +212,7 @@ ENTITY {
                     frame_count = 50,
                     animation_speed = 0.2,
                     shift = util.by_pixel(-112, 16),
-                    allow_reducing_frames = true
+                    allow_reducing_frames = true,
                 },
                 {
                     filename = "__pyraworesgraphics__/graphics/entity/big-mines/aluminium-mine/a3.png",
@@ -222,7 +222,7 @@ ENTITY {
                     frame_count = 50,
                     animation_speed = 0.2,
                     shift = util.by_pixel(16, 16),
-                    allow_reducing_frames = true
+                    allow_reducing_frames = true,
                 },
                 {
                     filename = "__pyraworesgraphics__/graphics/entity/big-mines/aluminium-mine/a4.png",
@@ -232,7 +232,7 @@ ENTITY {
                     frame_count = 50,
                     animation_speed = 0.2,
                     shift = util.by_pixel(128, 16),
-                    allow_reducing_frames = true
+                    allow_reducing_frames = true,
                 },
                 {
                     filename = "__pyraworesgraphics__/graphics/entity/big-mines/aluminium-mine/smoke.png",
@@ -242,7 +242,7 @@ ENTITY {
                     frame_count = 50,
                     animation_speed = 0.2,
                     shift = util.by_pixel(-80, -96),
-                    allow_reducing_frames = true
+                    allow_reducing_frames = true,
                 },
                 {
                     filename = "__pyraworesgraphics__/graphics/entity/big-mines/aluminium-mine/sparkle.png",
@@ -252,7 +252,7 @@ ENTITY {
                     frame_count = 50,
                     animation_speed = 0.2,
                     shift = util.by_pixel(-160, 208),
-                    allow_reducing_frames = true
+                    allow_reducing_frames = true,
                 },
                 {
                     filename = "__pyraworesgraphics__/graphics/entity/big-mines/aluminium-mine/pof.png",
@@ -262,7 +262,7 @@ ENTITY {
                     frame_count = 50,
                     animation_speed = 0.2,
                     shift = util.by_pixel(128, -16),
-                    allow_reducing_frames = true
+                    allow_reducing_frames = true,
                 },
                 {
                     filename = "__pyraworesgraphics__/graphics/entity/big-mines/aluminium-mine/l1.png",
@@ -273,7 +273,7 @@ ENTITY {
                     frame_count = 1,
                     draw_as_glow = true,
                     animation_speed = 0.2,
-                    shift = util.by_pixel(272, -144)
+                    shift = util.by_pixel(272, -144),
                 },
                 {
                     filename = "__pyraworesgraphics__/graphics/entity/big-mines/aluminium-mine/l-bottom.png",
@@ -284,7 +284,7 @@ ENTITY {
                     frame_count = 1,
                     draw_as_glow = true,
                     animation_speed = 0.2,
-                    shift = util.by_pixel(-48, 208)
+                    shift = util.by_pixel(-48, 208),
                 },
                 {
                     filename = "__pyraworesgraphics__/graphics/entity/big-mines/aluminium-mine/l-top.png",
@@ -295,14 +295,14 @@ ENTITY {
                     frame_count = 1,
                     draw_as_glow = true,
                     animation_speed = 0.2,
-                    shift = util.by_pixel(32, -208)
+                    shift = util.by_pixel(32, -208),
                 },
-            }
+            },
         },
     },
     impact_category = "metal-large",
     working_sound = {
         sound = {filename = "__pyraworesgraphics__/sounds/aluminium-mine.ogg", volume = 1.0},
         idle_sound = {filename = "__pyraworesgraphics__/sounds/aluminium-mine.ogg", volume = 0.3},
-    }
+    },
 }

@@ -1,4 +1,4 @@
-RECIPE {
+RECIPE{
     type = "recipe",
     name = "ti-pulp-06",
     categories = {"chemistry"}, --pyfe pan
@@ -9,16 +9,16 @@ RECIPE {
         {type = "fluid", name = "ti-pulp-05", amount = 500},
     },
     results = {
-        {type = "fluid", name = "tailings", amount = 100},
-        {type = "fluid", name = "ti-pulp-06",        amount = 500},
+        {type = "fluid", name = "tailings",   amount = 100},
+        {type = "fluid", name = "ti-pulp-06", amount = 500},
     },
     main_product = "ti-pulp-06",
     subgroup = "py-rawores-titanium",
-    order = "q-2"
+    order = "q-2",
 }:add_unlock("titanium-mk03")
 
 
-FLUID {
+FLUID{
     type = "fluid",
     name = "ti-pulp-06",
     icon = "__pyraworesgraphics__/graphics/icons/ti-pulp-06.png",
@@ -29,5 +29,5 @@ FLUID {
     max_temperature = 100,
     gas_temperature = 15,
     subgroup = "py-rawores-titanium",
-    order = "c"
+    order = "c",
 }

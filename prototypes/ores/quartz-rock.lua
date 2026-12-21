@@ -2,12 +2,12 @@
 data.raw.planet.nauvis.map_gen_settings.autoplace_controls["quartz-rock"] = {}
 data.raw.planet.nauvis.map_gen_settings.autoplace_settings.entity.settings["quartz-rock"] = {}
 
-data:extend {{
+data:extend{{
     type = "autoplace-control",
     category = "resource",
     name = "quartz-rock",
     richness = true,
-    order = "r-qu"
+    order = "r-qu",
 }}
 
 -- data:extend{{
@@ -15,19 +15,19 @@ data:extend {{
 --     name = "quartz-rock"
 -- }}
 
-data:extend {
+data:extend{
     {
         type = "noise-expression",
         name = "py_quartz_rock_starting_area",
         -- 0% chance of spawning in starting area (tier == 0)
         -- Using this is equivalent to has_starting_area_placement = false
-        expression = "clamp(var('tier_from_start'), 0, 1)"
+        expression = "clamp(var('tier_from_start'), 0, 1)",
     },
     {
         type = "noise-expression",
         name = "py_quartz_rock_desired_frequency",
         -- 1 in 48 chunks (each chunk is 64x64 tiles)
-        expression = "1 / (64 * 64^2)"
+        expression = "1 / (64 * 64^2)",
     },
     {
         -- We return the chance of spawning on any given tile here
@@ -36,17 +36,17 @@ data:extend {
         -- Our final chance, likely a very, very small decimal
         expression = [[
             py_quartz_rock_starting_area * py_quartz_rock_desired_frequency * var("control:quartz-rock:frequency")
-        ]]
+        ]],
     },
     {
         -- We return the richness here, which is just the quantity the resource tile yields
         type = "noise-expression",
         name = "py_quartz_rock_richness",
-        expression = "2^16 * var('distance') * var('control:quartz-rock:richness')"
-    }
+        expression = "2^16 * var('distance') * var('control:quartz-rock:richness')",
+    },
 }
 
-data:extend {{
+data:extend{{
     type = "resource",
     name = "quartz-rock",
     category = "quartz-rock",
@@ -61,10 +61,10 @@ data:extend {{
         -- mining_particle = "quartz-rock-particle",
         mining_time = 1,
         results = {
-            {type = "item", name = "ore-quartz", amount = 1}
+            {type = "item", name = "ore-quartz", amount = 1},
         },
         fluid_amount = 30,
-        required_fluid = (mods["pyfusionenergy"] and "acetylene" or "diesel")
+        required_fluid = (mods["pyfusionenergy"] and "acetylene" or "diesel"),
     },
     resource_patch_search_radius = 12,
     collision_box = {{-6.3, -6.3}, {6.3, 6.3}},
@@ -77,7 +77,7 @@ data:extend {{
         -- We return the chance of spawning on any given tile here
         probability_expression = "py_quartz_rock",
         -- We return the richness here, which is just the quantity the resource tile yields
-        richness_expression = "py_quartz_rock_richness"
+        richness_expression = "py_quartz_rock_richness",
     },
     stage_counts = {0},
     stages = {
@@ -88,7 +88,7 @@ data:extend {{
             height = 446,
             frame_count = 1,
             variation_count = 1,
-            shift = util.by_pixel(3, -10)
-        }
-    }
+            shift = util.by_pixel(3, -10),
+        },
+    },
 }}

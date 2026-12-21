@@ -1,4 +1,4 @@
-RECIPE {
+RECIPE{
     type = "recipe",
     name = "casting-unit-mk01",
     energy_required = 2,
@@ -11,11 +11,11 @@ RECIPE {
         {type = "item", name = "lab",          amount = 1},
     },
     results = {
-        {type = "item", name = "casting-unit-mk01", amount = 1}
-    }
+        {type = "item", name = "casting-unit-mk01", amount = 1},
+    },
 }:add_unlock("casting-mk01")
 
-RECIPE {
+RECIPE{
     type = "recipe",
     name = "casting-unit-mk02",
     energy_required = 2,
@@ -29,11 +29,11 @@ RECIPE {
         {type = "item", name = "advanced-circuit",  amount = 10},
     },
     results = {
-        {type = "item", name = "casting-unit-mk02", amount = 1}
-    }
+        {type = "item", name = "casting-unit-mk02", amount = 1},
+    },
 }:add_unlock("casting-mk02")
 
-RECIPE {
+RECIPE{
     type = "recipe",
     name = "casting-unit-mk03",
     energy_required = 2,
@@ -45,14 +45,14 @@ RECIPE {
         {type = "item", name = "storage-tank",         amount = 1},
         {type = "item", name = "tin-plate",            amount = 20},
         {type = "item", name = "electric-engine-unit", amount = 10},
-        {type = "item", name = "processing-unit",      amount = 10}
+        {type = "item", name = "processing-unit",      amount = 10},
     },
     results = {
-        {type = "item", name = "casting-unit-mk03", amount = 1}
-    }
+        {type = "item", name = "casting-unit-mk03", amount = 1},
+    },
 }:add_unlock("casting-mk03")
 
-RECIPE {
+RECIPE{
     type = "recipe",
     name = "casting-unit-mk04",
     energy_required = 2,
@@ -66,8 +66,8 @@ RECIPE {
         {type = "item", name = "nbfe-alloy",            amount = 10},
     },
     results = {
-        {type = "item", name = "casting-unit-mk04", amount = 1}
-    }
+        {type = "item", name = "casting-unit-mk04", amount = 1},
+    },
 }:add_unlock("casting-mk04")
 
 for i = 1, 4 do
@@ -75,7 +75,7 @@ for i = 1, 4 do
     local icon = "__pyraworesgraphics__/graphics/icons/" .. name .. ".png"
     local icon_size = 32
 
-    ITEM {
+    ITEM{
         type = "item",
         name = name,
         icon = icon,
@@ -84,10 +84,10 @@ for i = 1, 4 do
         subgroup = "py-rawores-buildings-mk0" .. i,
         order = "b",
         place_result = name,
-        stack_size = 10
+        stack_size = 10,
     }
 
-    ENTITY {
+    ENTITY{
         type = "assembling-machine",
         name = name,
         icon = icon,
@@ -109,7 +109,7 @@ for i = 1, 4 do
             type = "electric",
             usage_priority = "secondary-input",
             emissions_per_minute = {
-                pollution = 0.06 * i
+                pollution = 0.06 * i,
             },
         },
         energy_usage = (350 * i) .. "kW",
@@ -132,7 +132,7 @@ for i = 1, 4 do
                                 width = 237,
                                 height = 234,
                                 animation_speed = 0.5,
-                                allow_reducing_frames = true
+                                allow_reducing_frames = true,
                             },
                             {
                                 filename = "__pyraworesgraphics__/graphics/entity/casting-unit/on-mask.png",
@@ -143,10 +143,10 @@ for i = 1, 4 do
                                 height = 234,
                                 animation_speed = 0.5,
                                 allow_reducing_frames = true,
-                                tint = py.tints[i]
+                                tint = py.tints[i],
                             },
-                        }
-                    }
+                        },
+                    },
                 },
             },
             animation = {
@@ -156,7 +156,7 @@ for i = 1, 4 do
                         width = 238,
                         height = 234,
                         frame_count = 1,
-                        shift = util.by_pixel(7, -5)
+                        shift = util.by_pixel(7, -5),
                     },
                     {
                         filename = "__pyraworesgraphics__/graphics/entity/casting-unit/off-mask.png",
@@ -164,9 +164,9 @@ for i = 1, 4 do
                         height = 234,
                         frame_count = 1,
                         shift = util.by_pixel(7, -5),
-                        tint = py.tints[i]
+                        tint = py.tints[i],
                     },
-                }
+                },
             },
         },
         fluid_boxes_off_when_no_fluid_recipe = true,
@@ -177,42 +177,42 @@ for i = 1, 4 do
                 pipe_picture = py.pipe_pictures("assembling-machine-2", nil, {0.0, -0.75}, nil, nil),
                 pipe_covers = py.pipe_covers(false, true, true, true),
                 volume = 100,
-                pipe_connections = {{flow_direction = "input", position = {0.0, -3.0}, direction = defines.direction.north}}
+                pipe_connections = {{flow_direction = "input", position = {0.0, -3.0}, direction = defines.direction.north}},
             },
             {
                 production_type = "input",
                 pipe_picture = py.pipe_pictures("assembling-machine-2", nil, {0.0, -0.75}, nil, nil),
                 pipe_covers = py.pipe_covers(false, true, true, true),
                 volume = 100,
-                pipe_connections = {{flow_direction = "input", position = {0.0, 3.0}, direction = defines.direction.south}}
+                pipe_connections = {{flow_direction = "input", position = {0.0, 3.0}, direction = defines.direction.south}},
             },
             {
                 production_type = "input",
                 pipe_picture = py.pipe_pictures("assembling-machine-2", nil, {0.0, -0.75}, nil, nil),
                 pipe_covers = py.pipe_covers(false, true, true, true),
                 volume = 100,
-                pipe_connections = {{flow_direction = "input", position = {3.0, 0.0}, direction = defines.direction.east}}
+                pipe_connections = {{flow_direction = "input", position = {3.0, 0.0}, direction = defines.direction.east}},
             },
             {
                 production_type = "input",
                 pipe_picture = py.pipe_pictures("assembling-machine-2", nil, {0.0, -0.75}, nil, nil),
                 pipe_covers = py.pipe_covers(false, true, true, true),
                 volume = 100,
-                pipe_connections = {{flow_direction = "input", position = {3.0, 2.0}, direction = defines.direction.east}}
+                pipe_connections = {{flow_direction = "input", position = {3.0, 2.0}, direction = defines.direction.east}},
             },
             {
                 production_type = "output",
                 pipe_picture = py.pipe_pictures("assembling-machine-2", nil, {0.0, -0.75}, nil, nil),
                 pipe_covers = py.pipe_covers(false, true, true, true),
                 volume = 100,
-                pipe_connections = {{flow_direction = "output", position = {-3.0, 0.0}, direction = defines.direction.west}}
+                pipe_connections = {{flow_direction = "output", position = {-3.0, 0.0}, direction = defines.direction.west}},
             },
         },
         impact_category = "metal",
         vector_to_place_result = {-3.8, -2.0},
         working_sound = {
             sound = {filename = "__pyraworesgraphics__/sounds/casting-unit.ogg", volume = 0.8},
-        }
+        },
     }
 
     -- https://github.com/pyanodon/pycoalprocessing/commit/cf03a35fa5dec4c74a464d847b4e266394317726
@@ -222,6 +222,6 @@ for i = 1, 4 do
         legacy.name = name .. "-legacy"
         legacy.hidden = true
         legacy.localised_name = {"", {"entity-name." .. name}, " (Legacy)"}
-        data:extend {legacy}
+        data:extend{legacy}
     end
 end

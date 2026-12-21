@@ -1,4 +1,4 @@
-RECIPE {
+RECIPE{
     type = "recipe",
     name = "nexelit-refined-pulp",
     categories = {"electrolyzer"},
@@ -7,18 +7,18 @@ RECIPE {
     ingredients = {
         {type = "fluid", name = "nexelit-pulp-04", amount = 100},
         {type = "item",  name = "iron-oxide",      amount = 10},
-        {type = "item",  name = "aluminium-plate", amount = 2}
+        {type = "item",  name = "aluminium-plate", amount = 2},
     },
     results = {
         {type = "fluid", name = "nexelit-refined-pulp", amount = 100},
-        {type = "fluid", name = "nexelit-slurry",       amount = 100}
+        {type = "fluid", name = "nexelit-slurry",       amount = 100},
     },
     main_product = "nexelit-refined-pulp",
     subgroup = "py-rawores-nexelit",
-    order = "q-2"
+    order = "q-2",
 }:add_unlock("nexelit-mk03")
 
-FLUID {
+FLUID{
     type = "fluid",
     name = "nexelit-refined-pulp",
     icon = "__pyraworesgraphics__/graphics/icons/nexelit-refined-pulp.png",
@@ -29,5 +29,5 @@ FLUID {
     max_temperature = 100,
     gas_temperature = 15,
     subgroup = "py-rawores-nexelit",
-    order = "c"
+    order = "c",
 }

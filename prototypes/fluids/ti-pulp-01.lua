@@ -1,4 +1,4 @@
-RECIPE {
+RECIPE{
     type = "recipe",
     name = "ti-pulp-01",
     categories = {"hydroclassifier"},
@@ -7,17 +7,17 @@ RECIPE {
     ingredients = {
         {type = "fluid", name = "water",            amount = 100},
         {type = "item",  name = "ti-enriched-dust", amount = 6},
-        {type = "item",  name = "sodium-carbonate", amount = 2} --pyfe sodium chlorate
+        {type = "item",  name = "sodium-carbonate", amount = 2}, --pyfe sodium chlorate
     },
     results = {
-        {type = "fluid", name = "ti-pulp-01", amount = 300}
+        {type = "fluid", name = "ti-pulp-01", amount = 300},
     },
     main_product = "ti-pulp-01",
     subgroup = "py-rawores-titanium",
-    order = "q-2"
+    order = "q-2",
 }:add_unlock("titanium-mk03")
 
-FLUID {
+FLUID{
     type = "fluid",
     name = "ti-pulp-01",
     icon = "__pyraworesgraphics__/graphics/icons/ti-pulp-01.png",
@@ -28,5 +28,5 @@ FLUID {
     max_temperature = 100,
     gas_temperature = 15,
     subgroup = "py-rawores-titanium",
-    order = "c"
+    order = "c",
 }

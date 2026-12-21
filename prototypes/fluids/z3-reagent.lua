@@ -1,4 +1,4 @@
-RECIPE {
+RECIPE{
     type = "recipe",
     name = "z3-reagent",
     categories = {"methanol"},
@@ -13,11 +13,11 @@ RECIPE {
         {type = "fluid", name = "z3-reagent", amount = 300},
     },
     subgroup = "py-rawores-fluids",
-    order = "q-2"
+    order = "q-2",
 }:add_unlock("additives")
 
 
-FLUID {
+FLUID{
     type = "fluid",
     name = "z3-reagent",
     icon = "__pyraworesgraphics__/graphics/icons/z3-reagent.png",
@@ -28,5 +28,5 @@ FLUID {
     max_temperature = 100,
     gas_temperature = 15,
     subgroup = "py-rawores-fluids",
-    order = "c"
+    order = "c",
 }

@@ -1,4 +1,4 @@
-RECIPE {
+RECIPE{
     type = "recipe",
     name = "nexelit-pulp-04",
     categories = {"flotation"},
@@ -10,16 +10,16 @@ RECIPE {
         --ptfe pressured air
     },
     results = {
-        {type = "fluid", name = "nexelit-pulp-04",   amount = 100},
-        {type = "fluid", name = "tailings", amount = 100},
+        {type = "fluid", name = "nexelit-pulp-04", amount = 100},
+        {type = "fluid", name = "tailings",        amount = 100},
     },
     main_product = "nexelit-pulp-04",
     subgroup = "py-rawores-nexelit",
-    order = "q-2"
+    order = "q-2",
 }:add_unlock("nexelit-mk03")
 
 
-FLUID {
+FLUID{
     type = "fluid",
     name = "nexelit-pulp-04",
     icon = "__pyraworesgraphics__/graphics/icons/nexelit-pulp-04.png",
@@ -30,5 +30,5 @@ FLUID {
     max_temperature = 100,
     gas_temperature = 15,
     subgroup = "py-rawores-nexelit",
-    order = "c"
+    order = "c",
 }

@@ -1,4 +1,4 @@
-TECHNOLOGY {
+TECHNOLOGY{
     type = "technology",
     name = "salts",
     icon = "__pyraworesgraphics__/graphics/technology/salt.png",
@@ -13,6 +13,6 @@ TECHNOLOGY {
             {"logistic-science-pack",   1},
             {"chemical-science-pack",   1},
         },
-        time = 45
-    }
+        time = 45,
+    },
 }

@@ -1,4 +1,4 @@
-FLUID {
+FLUID{
     type = "fluid",
     name = "molten-solder",
     icon = "__pyraworesgraphics__/graphics/icons/molten-solder.png",
@@ -9,5 +9,5 @@ FLUID {
     max_temperature = 100,
     gas_temperature = 15,
     subgroup = "py-rawores-solder",
-    order = "a"
+    order = "a",
 }

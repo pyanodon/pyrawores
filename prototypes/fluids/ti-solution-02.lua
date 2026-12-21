@@ -1,4 +1,4 @@
-RECIPE {
+RECIPE{
     type = "recipe",
     name = "ti-solution-02",
     categories = {"flotation"},
@@ -9,16 +9,16 @@ RECIPE {
         {type = "fluid", name = "sulfuric-acid", amount = 100},
     },
     results = {
-        {type = "fluid", name = "ti-solution-02",    amount = 100},
-        {type = "fluid", name = "tailings", amount = 50},
+        {type = "fluid", name = "ti-solution-02", amount = 100},
+        {type = "fluid", name = "tailings",       amount = 50},
     },
     main_product = "ti-solution-02",
     subgroup = "py-rawores-titanium",
-    order = "q-2"
+    order = "q-2",
 }:add_unlock("titanium-mk03")
 
 
-FLUID {
+FLUID{
     type = "fluid",
     name = "ti-solution-02",
     icon = "__pyraworesgraphics__/graphics/icons/ti-solution-02.png",
@@ -29,5 +29,5 @@ FLUID {
     max_temperature = 100,
     gas_temperature = 15,
     subgroup = "py-rawores-titanium",
-    order = "c"
+    order = "c",
 }

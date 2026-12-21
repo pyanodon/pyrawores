@@ -1,4 +1,4 @@
-TECHNOLOGY {
+TECHNOLOGY{
     type = "technology",
     name = "drill-head-mk01",
     icon = "__pyraworesgraphics__/graphics/technology/drill-head-mk01.png",
@@ -11,11 +11,11 @@ TECHNOLOGY {
             {"automation-science-pack", 1},
             {"logistic-science-pack",   1},
         },
-        time = 45
-    }
+        time = 45,
+    },
 }
 
-TECHNOLOGY {
+TECHNOLOGY{
     type = "technology",
     name = "drill-head-mk02",
     icon = "__pyraworesgraphics__/graphics/technology/drill-head-mk02.png",
@@ -30,11 +30,11 @@ TECHNOLOGY {
             {"logistic-science-pack",   1},
             {"chemical-science-pack",   1},
         },
-        time = 45
-    }
+        time = 45,
+    },
 }
 
-TECHNOLOGY {
+TECHNOLOGY{
     type = "technology",
     name = "drill-head-mk03",
     icon = "__pyraworesgraphics__/graphics/technology/drill-head-mk03.png",
@@ -50,6 +50,6 @@ TECHNOLOGY {
             {"chemical-science-pack",   1},
             {"production-science-pack", 1},
         },
-        time = 45
-    }
+        time = 45,
+    },
 }

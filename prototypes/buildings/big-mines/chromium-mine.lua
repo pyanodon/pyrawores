@@ -1,4 +1,4 @@
-RECIPE {
+RECIPE{
     type = "recipe",
     name = "chromium-mine",
     energy_required = 2,
@@ -9,14 +9,14 @@ RECIPE {
         {type = "item", name = "stainless-steel",        amount = 50},
         {type = "item", name = "nexelit-plate",          amount = 50},
         {type = "item", name = "chromium",               amount = 50},
-        {type = "item", name = "advanced-circuit",       amount = 30} --add mo plates, vanadium
+        {type = "item", name = "advanced-circuit",       amount = 30}, --add mo plates, vanadium
     },
     results = {
-        {type = "item", name = "chromium-mine", amount = 1}
-    }
+        {type = "item", name = "chromium-mine", amount = 1},
+    },
 }:add_unlock("big-mines")
 
-ITEM {
+ITEM{
     type = "item",
     name = "chromium-mine",
     icon = "__pyraworesgraphics__/graphics/icons/mega-chromium.png",
@@ -25,10 +25,10 @@ ITEM {
     subgroup = "py-rawores-mines",
     order = "a",
     place_result = "chromium-mine",
-    stack_size = 10
+    stack_size = 10,
 }
 
-ENTITY {
+ENTITY{
     type = "mining-drill",
     name = "chromium-mine",
     icon = "__pyraworesgraphics__/graphics/icons/mega-chromium.png",
@@ -52,7 +52,7 @@ ENTITY {
         effectivity = 0.4,
         fuel_inventory_size = 1,
         emissions_per_minute = {
-            pollution = 0.06
+            pollution = 0.06,
         },
         light_flicker = {
             minimum_intensity = 0,
@@ -68,7 +68,7 @@ ENTITY {
     radius_visualisation_picture = {
         filename = "__base__/graphics/entity/electric-mining-drill/electric-mining-drill-radius-visualization.png",
         width = 12,
-        height = 12
+        height = 12,
     },
     circuit_connector = circuit_connector_definitions["chromium-mine"],
     circuit_wire_max_distance = _G.default_circuit_wire_max_distance,
@@ -83,7 +83,7 @@ ENTITY {
                     frame_count = 160,
                     animation_speed = 0.2,
                     shift = util.by_pixel(-144, -16),
-                    allow_reducing_frames = true
+                    allow_reducing_frames = true,
                 },
                 {
                     filename = "__pyraworesgraphics__/graphics/entity/big-mines/chromium-mine/s2.png",
@@ -93,7 +93,7 @@ ENTITY {
                     frame_count = 160,
                     animation_speed = 0.2,
                     shift = util.by_pixel(-80, -16),
-                    allow_reducing_frames = true
+                    allow_reducing_frames = true,
                 },
                 {
                     filename = "__pyraworesgraphics__/graphics/entity/big-mines/chromium-mine/s3.png",
@@ -103,7 +103,7 @@ ENTITY {
                     frame_count = 160,
                     animation_speed = 0.2,
                     shift = util.by_pixel(-16, -16),
-                    allow_reducing_frames = true
+                    allow_reducing_frames = true,
                 },
                 {
                     filename = "__pyraworesgraphics__/graphics/entity/big-mines/chromium-mine/s4.png",
@@ -113,7 +113,7 @@ ENTITY {
                     frame_count = 160,
                     animation_speed = 0.2,
                     shift = util.by_pixel(48, -16),
-                    allow_reducing_frames = true
+                    allow_reducing_frames = true,
                 },
                 {
                     filename = "__pyraworesgraphics__/graphics/entity/big-mines/chromium-mine/s5.png",
@@ -123,7 +123,7 @@ ENTITY {
                     frame_count = 160,
                     animation_speed = 0.2,
                     shift = util.by_pixel(112, -16),
-                    allow_reducing_frames = true
+                    allow_reducing_frames = true,
                 },
                 {
                     filename = "__pyraworesgraphics__/graphics/entity/big-mines/chromium-mine/s6.png",
@@ -133,14 +133,14 @@ ENTITY {
                     frame_count = 160,
                     animation_speed = 0.2,
                     shift = util.by_pixel(176, -16),
-                    allow_reducing_frames = true
+                    allow_reducing_frames = true,
                 },
-            }
+            },
         },
     },
     impact_category = "metal-large",
     working_sound = {
         sound = {filename = "__pyraworesgraphics__/sounds/chromium-mine.ogg", volume = 1.4},
         idle_sound = {filename = "__pyraworesgraphics__/sounds/chromium-mine.ogg", volume = 0.3},
-    }
+    },
 }

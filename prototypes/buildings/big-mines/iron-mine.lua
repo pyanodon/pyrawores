@@ -1,4 +1,4 @@
-RECIPE {
+RECIPE{
     type = "recipe",
     name = "iron-mine",
     energy_required = 2,
@@ -10,14 +10,14 @@ RECIPE {
         {type = "item", name = "nexelit-plate",          amount = 50},
         {type = "item", name = "aramid",                 amount = 40},
         {type = "item", name = "iron-plate",             amount = 50},
-        {type = "item", name = "advanced-circuit",       amount = 30} --add mo plates, vanadium
+        {type = "item", name = "advanced-circuit",       amount = 30}, --add mo plates, vanadium
     },
     results = {
-        {type = "item", name = "iron-mine", amount = 1}
-    }
+        {type = "item", name = "iron-mine", amount = 1},
+    },
 }:add_unlock("big-mines")
 
-ITEM {
+ITEM{
     type = "item",
     name = "iron-mine",
     icon = "__pyraworesgraphics__/graphics/icons/mega-iron.png",
@@ -26,10 +26,10 @@ ITEM {
     subgroup = "py-rawores-mines",
     order = "a",
     place_result = "iron-mine",
-    stack_size = 10
+    stack_size = 10,
 }
 
-ENTITY {
+ENTITY{
     type = "mining-drill",
     name = "iron-mine",
     icon = "__pyraworesgraphics__/graphics/icons/mega-iron.png",
@@ -60,7 +60,7 @@ ENTITY {
         effectivity = 1,
         fuel_inventory_size = 1,
         emissions_per_minute = {
-            pollution = 0.06
+            pollution = 0.06,
         },
     },
     energy_usage = "2500kW",
@@ -69,7 +69,7 @@ ENTITY {
     radius_visualisation_picture = {
         filename = "__base__/graphics/entity/electric-mining-drill/electric-mining-drill-radius-visualization.png",
         width = 12,
-        height = 12
+        height = 12,
     },
     circuit_connector = circuit_connector_definitions["iron-mine"],
     circuit_wire_max_distance = _G.default_circuit_wire_max_distance,
@@ -84,7 +84,7 @@ ENTITY {
                     frame_count = 200,
                     animation_speed = 0.2,
                     shift = util.by_pixel(-144, 112),
-                    allow_reducing_frames = true
+                    allow_reducing_frames = true,
                 },
                 {
                     filename = "__pyraworesgraphics__/graphics/entity/big-mines/iron-mine/botmid.png",
@@ -94,7 +94,7 @@ ENTITY {
                     frame_count = 200,
                     animation_speed = 0.2,
                     shift = util.by_pixel(-16, 112),
-                    allow_reducing_frames = true
+                    allow_reducing_frames = true,
                 },
                 {
                     filename = "__pyraworesgraphics__/graphics/entity/big-mines/iron-mine/botright.png",
@@ -104,7 +104,7 @@ ENTITY {
                     frame_count = 200,
                     animation_speed = 0.2,
                     shift = util.by_pixel(112, 112),
-                    allow_reducing_frames = true
+                    allow_reducing_frames = true,
                 },
                 {
                     filename = "__pyraworesgraphics__/graphics/entity/big-mines/iron-mine/midleft.png",
@@ -114,7 +114,7 @@ ENTITY {
                     frame_count = 200,
                     animation_speed = 0.2,
                     shift = util.by_pixel(-144, -16),
-                    allow_reducing_frames = true
+                    allow_reducing_frames = true,
                 },
                 {
                     filename = "__pyraworesgraphics__/graphics/entity/big-mines/iron-mine/midmid.png",
@@ -124,7 +124,7 @@ ENTITY {
                     frame_count = 200,
                     animation_speed = 0.2,
                     shift = util.by_pixel(-16, -16),
-                    allow_reducing_frames = true
+                    allow_reducing_frames = true,
                 },
                 {
                     filename = "__pyraworesgraphics__/graphics/entity/big-mines/iron-mine/midright.png",
@@ -134,7 +134,7 @@ ENTITY {
                     frame_count = 200,
                     animation_speed = 0.2,
                     shift = util.by_pixel(112, -16),
-                    allow_reducing_frames = true
+                    allow_reducing_frames = true,
                 },
                 {
                     filename = "__pyraworesgraphics__/graphics/entity/big-mines/iron-mine/topleft.png",
@@ -144,7 +144,7 @@ ENTITY {
                     frame_count = 200,
                     animation_speed = 0.2,
                     shift = util.by_pixel(-144, -144),
-                    allow_reducing_frames = true
+                    allow_reducing_frames = true,
                 },
                 {
                     filename = "__pyraworesgraphics__/graphics/entity/big-mines/iron-mine/topmid.png",
@@ -154,7 +154,7 @@ ENTITY {
                     frame_count = 200,
                     animation_speed = 0.2,
                     shift = util.by_pixel(-16, -144),
-                    allow_reducing_frames = true
+                    allow_reducing_frames = true,
                 },
                 {
                     filename = "__pyraworesgraphics__/graphics/entity/big-mines/iron-mine/topright.png",
@@ -164,7 +164,7 @@ ENTITY {
                     frame_count = 200,
                     animation_speed = 0.2,
                     shift = util.by_pixel(112, -144),
-                    allow_reducing_frames = true
+                    allow_reducing_frames = true,
                 },
                 {
                     filename = "__pyraworesgraphics__/graphics/entity/big-mines/iron-mine/botline.png",
@@ -174,7 +174,7 @@ ENTITY {
                     frame_count = 200,
                     animation_speed = 0.2,
                     shift = util.by_pixel(0, 192),
-                    allow_reducing_frames = true
+                    allow_reducing_frames = true,
                 },
                 {
                     filename = "__pyraworesgraphics__/graphics/entity/big-mines/iron-mine/rightline.png",
@@ -184,14 +184,14 @@ ENTITY {
                     frame_count = 200,
                     animation_speed = 0.2,
                     shift = util.by_pixel(192, 0),
-                    allow_reducing_frames = true
+                    allow_reducing_frames = true,
                 },
-            }
+            },
         },
     },
     impact_category = "metal-large",
     working_sound = {
         sound = {filename = "__pyraworesgraphics__/sounds/iron-mine.ogg", volume = 1.0},
         idle_sound = {filename = "__pyraworesgraphics__/sounds/iron-mine.ogg", volume = 0.3},
-    }
+    },
 }

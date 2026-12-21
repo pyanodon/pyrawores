@@ -1,4 +1,4 @@
-RECIPE {
+RECIPE{
     type = "recipe",
     name = "al-pulp-04",
     categories = {"chemistry"}, --pyfe agitator
@@ -9,18 +9,18 @@ RECIPE {
         {type = "fluid", name = "water",      amount = 150},
     },
     results = {
-        {type = "fluid", name = "al-pulp-04",        amount = 50},
-        {type = "fluid", name = "tailings", amount = 100},
+        {type = "fluid", name = "al-pulp-04", amount = 50},
+        {type = "fluid", name = "tailings",   amount = 100},
     },
     main_product = "al-pulp-04",
     icon = "__pyraworesgraphics__/graphics/icons/al-pulp-04.png",
     icon_size = 32,
     subgroup = "py-rawores-aluminium",
-    order = "f"
+    order = "f",
 }:add_unlock("aluminium-mk03")
 
 
-FLUID {
+FLUID{
     type = "fluid",
     name = "al-pulp-04",
     icon = "__pyraworesgraphics__/graphics/icons/al-pulp-04.png",
@@ -31,5 +31,5 @@ FLUID {
     max_temperature = 100,
     gas_temperature = 15,
     subgroup = "py-rawores-aluminium",
-    order = "f"
+    order = "f",
 }

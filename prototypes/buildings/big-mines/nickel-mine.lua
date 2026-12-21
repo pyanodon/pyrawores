@@ -1,4 +1,4 @@
-RECIPE {
+RECIPE{
     type = "recipe",
     name = "nickel-mine",
     energy_required = 2,
@@ -9,14 +9,14 @@ RECIPE {
         {type = "item", name = "stainless-steel",        amount = 50},
         {type = "item", name = "nexelit-plate",          amount = 50},
         {type = "item", name = "nickel-plate",           amount = 50},
-        {type = "item", name = "advanced-circuit",       amount = 30} --add mo plates, vanadium
+        {type = "item", name = "advanced-circuit",       amount = 30}, --add mo plates, vanadium
     },
     results = {
-        {type = "item", name = "nickel-mine", amount = 1}
-    }
+        {type = "item", name = "nickel-mine", amount = 1},
+    },
 }:add_unlock("big-mines")
 
-ITEM {
+ITEM{
     type = "item",
     name = "nickel-mine",
     icon = "__pyraworesgraphics__/graphics/icons/mega-nickel.png",
@@ -25,10 +25,10 @@ ITEM {
     subgroup = "py-rawores-mines",
     order = "a",
     place_result = "nickel-mine",
-    stack_size = 10
+    stack_size = 10,
 }
 
-ENTITY {
+ENTITY{
     type = "mining-drill",
     name = "nickel-mine",
     icon = "__pyraworesgraphics__/graphics/icons/mega-nickel.png",
@@ -59,7 +59,7 @@ ENTITY {
         effectivity = 1,
         fuel_inventory_size = 1,
         emissions_per_minute = {
-            pollution = 0.06
+            pollution = 0.06,
         },
     },
     energy_usage = "2500kW",
@@ -68,7 +68,7 @@ ENTITY {
     radius_visualisation_picture = {
         filename = "__base__/graphics/entity/electric-mining-drill/electric-mining-drill-radius-visualization.png",
         width = 12,
-        height = 12
+        height = 12,
     },
     circuit_connector = circuit_connector_definitions["nickel-mine"],
     circuit_wire_max_distance = _G.default_circuit_wire_max_distance,
@@ -82,7 +82,7 @@ ENTITY {
                     line_length = 64,
                     frame_count = 131,
                     animation_speed = 0.2,
-                    shift = util.by_pixel(-192, 0)
+                    shift = util.by_pixel(-192, 0),
                 },
                 {
                     filename = "__pyraworesgraphics__/graphics/entity/big-mines/nickel-mine/a2.png",
@@ -91,7 +91,7 @@ ENTITY {
                     line_length = 64,
                     frame_count = 131,
                     animation_speed = 0.2,
-                    shift = util.by_pixel(-160, 0)
+                    shift = util.by_pixel(-160, 0),
                 },
                 {
                     filename = "__pyraworesgraphics__/graphics/entity/big-mines/nickel-mine/a3.png",
@@ -100,7 +100,7 @@ ENTITY {
                     line_length = 64,
                     frame_count = 131,
                     animation_speed = 0.2,
-                    shift = util.by_pixel(-128, 0)
+                    shift = util.by_pixel(-128, 0),
                 },
                 {
                     filename = "__pyraworesgraphics__/graphics/entity/big-mines/nickel-mine/a4.png",
@@ -109,7 +109,7 @@ ENTITY {
                     line_length = 64,
                     frame_count = 131,
                     animation_speed = 0.2,
-                    shift = util.by_pixel(-96, 0)
+                    shift = util.by_pixel(-96, 0),
                 },
                 {
                     filename = "__pyraworesgraphics__/graphics/entity/big-mines/nickel-mine/a5.png",
@@ -118,7 +118,7 @@ ENTITY {
                     line_length = 64,
                     frame_count = 131,
                     animation_speed = 0.2,
-                    shift = util.by_pixel(-64, 0)
+                    shift = util.by_pixel(-64, 0),
                 },
                 {
                     filename = "__pyraworesgraphics__/graphics/entity/big-mines/nickel-mine/a6.png",
@@ -127,7 +127,7 @@ ENTITY {
                     line_length = 64,
                     frame_count = 131,
                     animation_speed = 0.2,
-                    shift = util.by_pixel(-32, 0)
+                    shift = util.by_pixel(-32, 0),
                 },
                 {
                     filename = "__pyraworesgraphics__/graphics/entity/big-mines/nickel-mine/a7.png",
@@ -136,7 +136,7 @@ ENTITY {
                     line_length = 64,
                     frame_count = 131,
                     animation_speed = 0.2,
-                    shift = util.by_pixel(0, 0)
+                    shift = util.by_pixel(0, 0),
                 },
                 {
                     filename = "__pyraworesgraphics__/graphics/entity/big-mines/nickel-mine/a8.png",
@@ -145,7 +145,7 @@ ENTITY {
                     line_length = 64,
                     frame_count = 131,
                     animation_speed = 0.2,
-                    shift = util.by_pixel(32, 0)
+                    shift = util.by_pixel(32, 0),
                 },
                 {
                     filename = "__pyraworesgraphics__/graphics/entity/big-mines/nickel-mine/a9.png",
@@ -154,7 +154,7 @@ ENTITY {
                     line_length = 64,
                     frame_count = 131,
                     animation_speed = 0.2,
-                    shift = util.by_pixel(64, 0)
+                    shift = util.by_pixel(64, 0),
                 },
                 {
                     filename = "__pyraworesgraphics__/graphics/entity/big-mines/nickel-mine/a10.png",
@@ -163,7 +163,7 @@ ENTITY {
                     line_length = 64,
                     frame_count = 131,
                     animation_speed = 0.2,
-                    shift = util.by_pixel(96, 0)
+                    shift = util.by_pixel(96, 0),
                 },
                 {
                     filename = "__pyraworesgraphics__/graphics/entity/big-mines/nickel-mine/a11.png",
@@ -172,7 +172,7 @@ ENTITY {
                     line_length = 64,
                     frame_count = 131,
                     animation_speed = 0.2,
-                    shift = util.by_pixel(128, 0)
+                    shift = util.by_pixel(128, 0),
                 },
                 {
                     filename = "__pyraworesgraphics__/graphics/entity/big-mines/nickel-mine/a12.png",
@@ -181,7 +181,7 @@ ENTITY {
                     line_length = 64,
                     frame_count = 131,
                     animation_speed = 0.2,
-                    shift = util.by_pixel(160, 0)
+                    shift = util.by_pixel(160, 0),
                 },
                 {
                     filename = "__pyraworesgraphics__/graphics/entity/big-mines/nickel-mine/a13.png",
@@ -190,14 +190,14 @@ ENTITY {
                     line_length = 64,
                     frame_count = 131,
                     animation_speed = 0.2,
-                    shift = util.by_pixel(192, 0)
+                    shift = util.by_pixel(192, 0),
                 },
-            }
+            },
         },
     },
     impact_category = "metal-large",
     working_sound = {
         sound = {filename = "__pyraworesgraphics__/sounds/nickel-mine.ogg", volume = 1.5},
         idle_sound = {filename = "__pyraworesgraphics__/sounds/nickel-mine.ogg", volume = 0.3},
-    }
+    },
 }

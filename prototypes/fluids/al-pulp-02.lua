@@ -1,4 +1,4 @@
-RECIPE {
+RECIPE{
     type = "recipe",
     name = "al-pulp-02",
     categories = {"chemistry"}, --pyfe agitator
@@ -15,11 +15,11 @@ RECIPE {
     icon = "__pyraworesgraphics__/graphics/icons/al-pulp-02.png",
     icon_size = 32,
     subgroup = "py-rawores-aluminium",
-    order = "d"
+    order = "d",
 }:add_unlock("aluminium-mk02")
 
 
-FLUID {
+FLUID{
     type = "fluid",
     name = "al-pulp-02",
     icon = "__pyraworesgraphics__/graphics/icons/al-pulp-02.png",
@@ -30,5 +30,5 @@ FLUID {
     max_temperature = 100,
     gas_temperature = 15,
     subgroup = "py-rawores-aluminium",
-    order = "d"
+    order = "d",
 }

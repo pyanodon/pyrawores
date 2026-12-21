@@ -1,4 +1,4 @@
-RECIPE {
+RECIPE{
     type = "recipe",
     name = "al-pulp-03",
     categories = {"leaching"},
@@ -16,10 +16,10 @@ RECIPE {
     icon = "__pyraworesgraphics__/graphics/icons/al-pulp-03.png",
     icon_size = 32,
     subgroup = "py-rawores-aluminium",
-    order = "e"
+    order = "e",
 }:add_unlock("aluminium-mk03")
 
-FLUID {
+FLUID{
     type = "fluid",
     name = "al-pulp-03",
     icon = "__pyraworesgraphics__/graphics/icons/al-pulp-03.png",
@@ -30,5 +30,5 @@ FLUID {
     max_temperature = 100,
     gas_temperature = 15,
     subgroup = "py-rawores-aluminium",
-    order = "e"
+    order = "e",
 }

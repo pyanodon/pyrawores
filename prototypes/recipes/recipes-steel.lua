@@ -1,4 +1,4 @@
-RECIPE {
+RECIPE{
     type = "recipe",
     name = "sponge-iron",
     categories = {"drp"},
@@ -18,7 +18,7 @@ RECIPE {
     subgroup = "py-rawores-iron",
 }:add_unlock("steel-mk03")
 
-RECIPE {
+RECIPE{
     type = "recipe",
     name = "molten-steel-02",
     categories = {"eaf"},
@@ -34,10 +34,10 @@ RECIPE {
     main_product = "molten-steel",
     icons = py.composite_icon("molten-steel", "sponge-iron"),
     subgroup = "py-rawores-iron-alloys",
-    order = "baa"
+    order = "baa",
 }:add_unlock("steel-mk03")
 
-RECIPE {
+RECIPE{
     type = "recipe",
     name = "molten-steel",
     categories = {"bof"},
@@ -55,10 +55,10 @@ RECIPE {
     main_product = "molten-steel",
     icons = py.composite_icon("molten-steel", "molten-iron"),
     subgroup = "py-rawores-iron-alloys",
-    order = "bab"
+    order = "bab",
 }:add_unlock("steel-mk02")
 
-RECIPE {
+RECIPE{
     type = "recipe",
     name = "steel-20",
     categories = {"casting"},
@@ -74,12 +74,12 @@ RECIPE {
     main_product = "steel-plate",
     icons = py.composite_icon("steel-plate", "molten-steel"),
     subgroup = "py-rawores-iron-alloys",
-    order = "aaa"
+    order = "aaa",
 }:add_unlock("steel-mk02")
 
 --STAINLESS STEEL
 
-RECIPE {
+RECIPE{
     type = "recipe",
     name = "molten-stainless-steel",
     categories = {"py-rawores-smelter"},
@@ -100,10 +100,10 @@ RECIPE {
     main_product = "molten-stainless-steel",
     icons = py.composite_icon("molten-stainless-steel", "molten-steel"),
     subgroup = "py-rawores-iron-alloys",
-    order = "daa"
+    order = "daa",
 }:add_unlock("stainless-steel-mk01")
 
-RECIPE {
+RECIPE{
     type = "recipe",
     name = "stainless-steel",
     categories = {"casting"},
@@ -119,12 +119,12 @@ RECIPE {
     },
     main_product = "stainless-steel",
     subgroup = "py-rawores-iron-alloys",
-    order = "caa"
+    order = "caa",
 }:add_unlock("stainless-steel-mk01")
 
 --SUPER STEEL
 
-RECIPE {
+RECIPE{
     type = "recipe",
     name = "molten-super-steel",
     categories = {"py-rawores-smelter"},
@@ -142,10 +142,10 @@ RECIPE {
     main_product = "molten-super-steel",
     icons = py.composite_icon("molten-super-steel", "molten-stainless-steel"),
     subgroup = "py-rawores-iron-alloys",
-    order = "faa"
+    order = "faa",
 }:add_unlock("super-steel-mk01")
 
-RECIPE {
+RECIPE{
     type = "recipe",
     name = "super-steel",
     categories = {"casting"},
@@ -161,12 +161,12 @@ RECIPE {
     },
     main_product = "super-steel",
     subgroup = "py-rawores-iron-alloys",
-    order = "eaa"
+    order = "eaa",
 }:add_unlock("super-steel-mk01")
 
 --full molten steels
 
-RECIPE {
+RECIPE{
     type = "recipe",
     name = "full-molten-stainless-steel-1",
     categories = {"advanced-foundry"},
@@ -182,10 +182,10 @@ RECIPE {
     },
     main_product = "molten-stainless-steel-p1",
     subgroup = "py-rawores-iron-alloys",
-    order = "dab"
+    order = "dab",
 }:add_unlock("stainless-steel-mk02")
 
-RECIPE {
+RECIPE{
     type = "recipe",
     name = "full-molten-stainless-steel-2",
     categories = {"py-rawores-smelter"},
@@ -200,10 +200,10 @@ RECIPE {
     },
     main_product = "molten-stainless-steel-p2",
     subgroup = "py-rawores-iron-alloys",
-    order = "dac"
+    order = "dac",
 }:add_unlock("stainless-steel-mk02")
 
-RECIPE {
+RECIPE{
     type = "recipe",
     name = "full-molten-stainless-steel-3",
     categories = {"py-rawores-smelter"},
@@ -218,10 +218,10 @@ RECIPE {
     },
     main_product = "molten-stainless-steel-p3",
     subgroup = "py-rawores-iron-alloys",
-    order = "dad"
+    order = "dad",
 }:add_unlock("stainless-steel-mk02")
 
-RECIPE {
+RECIPE{
     type = "recipe",
     name = "full-molten-stainless-steel-4",
     categories = {"advanced-foundry"},
@@ -230,7 +230,7 @@ RECIPE {
     ingredients = {
         {type = "fluid", name = "molten-stainless-steel-p3", amount = 50},
         {type = "fluid", name = "niobium-complex",           amount = 25},
-        {type = "item",  name = "fuelrod-mk03",              amount = 1}
+        {type = "item",  name = "fuelrod-mk03",              amount = 1},
     },
     results = {
         {type = "fluid", name = "molten-stainless-steel", amount = 100},
@@ -238,12 +238,12 @@ RECIPE {
     main_product = "molten-stainless-steel",
     icons = py.composite_icon("molten-stainless-steel", "molten-stainless-steel-p3"),
     subgroup = "py-rawores-iron-alloys",
-    order = "dae"
+    order = "dae",
 }:add_unlock("stainless-steel-mk02")
 
 --SUPER STEEL
 
-RECIPE {
+RECIPE{
     type = "recipe",
     name = "full-molten-super-steel-1",
     categories = {"py-rawores-smelter"},
@@ -259,11 +259,11 @@ RECIPE {
     },
     main_product = "molten-super-steel-p1",
     subgroup = "py-rawores-iron-alloys",
-    order = "fab"
+    order = "fab",
 }:add_unlock("super-steel-mk02")
 
 
-RECIPE {
+RECIPE{
     type = "recipe",
     name = "full-molten-super-steel-2",
     categories = {"py-rawores-smelter"},
@@ -278,11 +278,11 @@ RECIPE {
     },
     main_product = "molten-super-steel-p2",
     subgroup = "py-rawores-iron-alloys",
-    order = "fac"
+    order = "fac",
 }:add_unlock("super-steel-mk02")
 
 
-RECIPE {
+RECIPE{
     type = "recipe",
     name = "full-molten-super-steel-3",
     categories = {"py-rawores-smelter"},
@@ -297,5 +297,5 @@ RECIPE {
     main_product = "molten-super-steel",
     icons = py.composite_icon("molten-super-steel", "molten-super-steel-p2"),
     subgroup = "py-rawores-iron-alloys",
-    order = "fad"
+    order = "fad",
 }:add_unlock("super-steel-mk02")

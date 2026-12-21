@@ -1,4 +1,4 @@
-RECIPE {
+RECIPE{
     type = "recipe",
     name = "sl-01",
     categories = {"flotation"},
@@ -10,16 +10,16 @@ RECIPE {
         --pyfe pressured air
     },
     results = {
-        {type = "fluid", name = "sl-01",             amount = 50},
+        {type = "fluid", name = "sl-01",    amount = 50},
         --{type = "fluid", name = "zn-pulp-01", amount = 50},
         {type = "fluid", name = "tailings", amount = 100},
     },
     main_product = "sl-01",
     subgroup = "py-rawores-lead",
-    order = "q-1"
+    order = "q-1",
 }:add_unlock("lead-mk03")
 
-RECIPE {
+RECIPE{
     type = "recipe",
     name = "sl-01-2",
     categories = {"flotation"},
@@ -36,11 +36,11 @@ RECIPE {
     },
     main_product = "sl-01",
     subgroup = "py-rawores-lead",
-    order = "q-1"
+    order = "q-1",
 }:add_unlock("lead-mk03")
 
 
-FLUID {
+FLUID{
     type = "fluid",
     name = "sl-01",
     icon = "__pyraworesgraphics__/graphics/icons/sl-01.png",
@@ -51,5 +51,5 @@ FLUID {
     max_temperature = 100,
     gas_temperature = 15,
     subgroup = "py-rawores-lead",
-    order = "c"
+    order = "c",
 }

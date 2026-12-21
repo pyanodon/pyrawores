@@ -1,4 +1,4 @@
-RECIPE {
+RECIPE{
     type = "recipe",
     name = "u-65",
     categories = {"chemistry"}, --hydrocyclone
@@ -12,11 +12,11 @@ RECIPE {
     },
     main_product = "u-65",
     subgroup = "py-rawores-uranium",
-    order = "q-2"
+    order = "q-2",
 }:add_unlock("uranium-mk03")
 
 
-FLUID {
+FLUID{
     type = "fluid",
     name = "u-65",
     icon = "__pyraworesgraphics__/graphics/icons/u-65.png",
@@ -27,5 +27,5 @@ FLUID {
     max_temperature = 100,
     gas_temperature = 15,
     subgroup = "py-rawores-uranium",
-    order = "c"
+    order = "c",
 }

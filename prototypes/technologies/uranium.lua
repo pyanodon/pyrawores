@@ -1,4 +1,4 @@
-TECHNOLOGY {
+TECHNOLOGY{
     type = "technology",
     name = "uranium-mk01",
     icon = "__pyraworesgraphics__/graphics/technology/uranium-1.png",
@@ -12,11 +12,11 @@ TECHNOLOGY {
             {"automation-science-pack", 1},
             {"logistic-science-pack",   1},
         },
-        time = 45
-    }
+        time = 45,
+    },
 }
 
-TECHNOLOGY {
+TECHNOLOGY{
     type = "technology",
     name = "uranium-mk02",
     icon = "__pyraworesgraphics__/graphics/technology/uranium-2.png",
@@ -31,11 +31,11 @@ TECHNOLOGY {
             {"logistic-science-pack",   1},
             {"chemical-science-pack",   1},
         },
-        time = 45
-    }
+        time = 45,
+    },
 }
 
-TECHNOLOGY {
+TECHNOLOGY{
     type = "technology",
     name = "uranium-mk03",
     icon = "__pyraworesgraphics__/graphics/technology/uranium-3.png",
@@ -52,11 +52,11 @@ TECHNOLOGY {
             {"production-science-pack", 1},
             --{'utility-science-pack', 1}
         },
-        time = 60
-    }
+        time = 60,
+    },
 }
 
-TECHNOLOGY {
+TECHNOLOGY{
     type = "technology",
     name = "uranium-mk04",
     icon = "__pyraworesgraphics__/graphics/technology/uranium-4.png",
@@ -74,6 +74,6 @@ TECHNOLOGY {
             {"production-science-pack", 1},
             {"utility-science-pack",    1},
         },
-        time = 60
-    }
+        time = 60,
+    },
 }

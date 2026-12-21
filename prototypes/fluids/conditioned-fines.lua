@@ -1,4 +1,4 @@
-RECIPE {
+RECIPE{
     type = "recipe",
     name = "conditioned-fines",
     categories = {"chemistry"},
@@ -10,15 +10,15 @@ RECIPE {
     },
     results = {
         {type = "fluid", name = "conditioned-fines", amount = 100},
-        {type = "fluid", name = "tailings", amount = 50},
+        {type = "fluid", name = "tailings",          amount = 50},
     },
     main_product = "conditioned-fines",
     subgroup = "py-rawores-coal",
-    order = "q-2"
+    order = "q-2",
 }:add_unlock("coal-mk04")
 
 
-FLUID {
+FLUID{
     type = "fluid",
     name = "conditioned-fines",
     icon = "__pyraworesgraphics__/graphics/icons/conditioned-fines.png",
@@ -29,5 +29,5 @@ FLUID {
     max_temperature = 100,
     gas_temperature = 15,
     subgroup = "py-rawores-coal",
-    order = "c"
+    order = "c",
 }

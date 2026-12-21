@@ -1,4 +1,4 @@
-RECIPE {
+RECIPE{
     type = "recipe",
     name = "lead-mine",
     energy_required = 2,
@@ -9,14 +9,14 @@ RECIPE {
         {type = "item", name = "stainless-steel",        amount = 50},
         {type = "item", name = "nexelit-plate",          amount = 50},
         {type = "item", name = "lead-plate",             amount = 50},
-        {type = "item", name = "advanced-circuit",       amount = 30} --add mo plates, vanadium
+        {type = "item", name = "advanced-circuit",       amount = 30}, --add mo plates, vanadium
     },
     results = {
-        {type = "item", name = "lead-mine", amount = 1}
-    }
+        {type = "item", name = "lead-mine", amount = 1},
+    },
 }:add_unlock("big-mines")
 
-ITEM {
+ITEM{
     type = "item",
     name = "lead-mine",
     icon = "__pyraworesgraphics__/graphics/icons/mega-lead.png",
@@ -25,10 +25,10 @@ ITEM {
     subgroup = "py-rawores-mines",
     order = "a",
     place_result = "lead-mine",
-    stack_size = 10
+    stack_size = 10,
 }
 
-ENTITY {
+ENTITY{
     type = "mining-drill",
     name = "lead-mine",
     icon = "__pyraworesgraphics__/graphics/icons/mega-lead.png",
@@ -59,7 +59,7 @@ ENTITY {
         effectivity = 1,
         fuel_inventory_size = 1,
         emissions_per_minute = {
-            pollution = 0.06
+            pollution = 0.06,
         },
     },
     energy_usage = "2500kW",
@@ -68,7 +68,7 @@ ENTITY {
     radius_visualisation_picture = {
         filename = "__base__/graphics/entity/electric-mining-drill/electric-mining-drill-radius-visualization.png",
         width = 12,
-        height = 12
+        height = 12,
     },
     circuit_connector = circuit_connector_definitions["lead-mine"],
     circuit_wire_max_distance = _G.default_circuit_wire_max_distance,
@@ -83,7 +83,7 @@ ENTITY {
                     frame_count = 70,
                     animation_speed = 0.2,
                     shift = util.by_pixel(-112, -10),
-                    allow_reducing_frames = true
+                    allow_reducing_frames = true,
                 },
                 {
                     filename = "__pyraworesgraphics__/graphics/entity/big-mines/lead-mine/h2.png",
@@ -93,7 +93,7 @@ ENTITY {
                     frame_count = 70,
                     animation_speed = 0.2,
                     shift = util.by_pixel(16, -10),
-                    allow_reducing_frames = true
+                    allow_reducing_frames = true,
                 },
                 {
                     filename = "__pyraworesgraphics__/graphics/entity/big-mines/lead-mine/h3.png",
@@ -103,14 +103,14 @@ ENTITY {
                     frame_count = 70,
                     animation_speed = 0.2,
                     shift = util.by_pixel(130, -10),
-                    allow_reducing_frames = true
+                    allow_reducing_frames = true,
                 },
-            }
+            },
         },
     },
     impact_category = "metal-large",
     working_sound = {
         sound = {filename = "__pyraworesgraphics__/sounds/lead-mine.ogg", volume = 1.4},
         idle_sound = {filename = "__pyraworesgraphics__/sounds/lead-mine.ogg", volume = 0.3},
-    }
+    },
 }

@@ -1,4 +1,4 @@
-RECIPE {
+RECIPE{
     type = "recipe",
     name = "outlet-gas-03",
     categories = {"wet-scrubber"},
@@ -6,19 +6,19 @@ RECIPE {
     energy_required = 3,
     ingredients = {
         {type = "fluid", name = "outlet-gas-02", amount = 100},
-        {type = "fluid", name = "acidgas",       amount = 50}
+        {type = "fluid", name = "acidgas",       amount = 50},
     },
     results = {
         {type = "fluid", name = "outlet-gas-03", amount = 100},
-        {type = "item",  name = "sulfur",        amount = 10}
+        {type = "item",  name = "sulfur",        amount = 10},
         --add ammonia
     },
     main_product = "outlet-gas-03",
     subgroup = "py-rawores-coke",
-    order = "q-2"
+    order = "q-2",
 }:add_unlock("coke-mk03")
 
-FLUID {
+FLUID{
     type = "fluid",
     name = "outlet-gas-03",
     icon = "__pyraworesgraphics__/graphics/icons/outlet-gas-03.png",
@@ -29,5 +29,5 @@ FLUID {
     max_temperature = 100,
     gas_temperature = 15,
     subgroup = "py-rawores-coke",
-    order = "c"
+    order = "c",
 }

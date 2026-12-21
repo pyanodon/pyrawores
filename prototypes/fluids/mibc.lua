@@ -1,4 +1,4 @@
-RECIPE {
+RECIPE{
     type = "recipe",
     name = "mibc",
     categories = {"chemistry"}, --pyfe mixer
@@ -14,11 +14,11 @@ RECIPE {
     },
     main_product = "mibc",
     subgroup = "py-rawores-fluids",
-    order = "q-2"
+    order = "q-2",
 }:add_unlock("mibc")
 
 
-FLUID {
+FLUID{
     type = "fluid",
     name = "mibc",
     icon = "__pyraworesgraphics__/graphics/icons/mibc.png",
@@ -29,5 +29,5 @@ FLUID {
     max_temperature = 100,
     gas_temperature = 15,
     subgroup = "py-rawores-fluids",
-    order = "c"
+    order = "c",
 }

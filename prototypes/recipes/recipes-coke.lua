@@ -1,4 +1,4 @@
-RECIPE {
+RECIPE{
     type = "recipe",
     name = "redhot-coke",
     categories = {"bof"},
@@ -6,17 +6,17 @@ RECIPE {
     energy_required = 3,
     ingredients = {
         {type = "item",  name = "coal",  amount = 20},
-        {type = "fluid", name = "steam", amount = 200} --pyfe vaccumm
+        {type = "fluid", name = "steam", amount = 200}, --pyfe vaccumm
     },
     results = {
         {type = "item",  name = "redhot-coke",   amount = 5},
-        {type = "fluid", name = "coke-oven-gas", amount = 50}
+        {type = "fluid", name = "coke-oven-gas", amount = 50},
     },
     main_product = "redhot-coke",
     subgroup = "py-rawores-coke",
 }:add_unlock("coke-mk02")
 
-RECIPE {
+RECIPE{
     type = "recipe",
     name = "quench-redcoke",
     categories = {"quenching-tower"},
@@ -24,20 +24,20 @@ RECIPE {
     energy_required = 5,
     ingredients = {
         {type = "item",  name = "redhot-coke", amount = 6},
-        {type = "fluid", name = "water",       amount = 200}
+        {type = "fluid", name = "water",       amount = 200},
         --pyfe pressured-air
     },
     results = {
         {type = "item",  name = "coke",      amount = 30},
         {type = "item",  name = "coal-dust", amount = 4},
-        {type = "fluid", name = "steam",     amount = 100, temperature = 250}
+        {type = "fluid", name = "steam",     amount = 100, temperature = 250},
     },
     main_product = "coke",
     icons = py.composite_icon("coke", "redhot-coke"),
     subgroup = "py-rawores-coke",
 }:add_unlock("coke-mk02")
 
-RECIPE {
+RECIPE{
     type = "recipe",
     name = "outlet-gas-04-breakdown",
     categories = {"wet-scrubber"},
@@ -45,14 +45,14 @@ RECIPE {
     energy_required = 3,
     ingredients = {
         {type = "fluid", name = "outlet-gas-04", amount = 100},
-        {type = "fluid", name = "light-oil",     amount = 50}
+        {type = "fluid", name = "light-oil",     amount = 50},
         --pyht tall-oil
     },
     results = {
-        {type = "fluid", name = "flue-gas", amount = 1000}
+        {type = "fluid", name = "flue-gas", amount = 1000},
         --add benzene
     },
     main_product = "flue-gas",
     subgroup = "py-rawores-coke",
-    order = "z"
+    order = "z",
 }:add_unlock("coke-mk03")

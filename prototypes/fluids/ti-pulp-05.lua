@@ -1,4 +1,4 @@
-RECIPE {
+RECIPE{
     type = "recipe",
     name = "ti-pulp-05",
     categories = {"chemistry"}, --pyfe hydrocyclone
@@ -6,18 +6,18 @@ RECIPE {
     energy_required = 3,
     ingredients = {
         {type = "item",  name = "ti-residue", amount = 3},
-        {type = "fluid", name = "water",      amount = 1000}
+        {type = "fluid", name = "water",      amount = 1000},
     },
     results = {
         {type = "item",  name = "grade-4-ti", amount = 1,  independent_probability = 0.3},
-        {type = "fluid", name = "ti-pulp-05", amount = 500}
+        {type = "fluid", name = "ti-pulp-05", amount = 500},
     },
     main_product = "ti-pulp-05",
     subgroup = "py-rawores-titanium",
-    order = "q-2"
+    order = "q-2",
 }:add_unlock("titanium-mk03")
 
-FLUID {
+FLUID{
     type = "fluid",
     name = "ti-pulp-05",
     icon = "__pyraworesgraphics__/graphics/icons/ti-pulp-05.png",
@@ -28,5 +28,5 @@ FLUID {
     max_temperature = 100,
     gas_temperature = 15,
     subgroup = "py-rawores-titanium",
-    order = "c"
+    order = "c",
 }

@@ -1,4 +1,4 @@
-RECIPE {
+RECIPE{
     type = "recipe",
     name = "tin-pulp-01",
     categories = {"chemistry"}, --pyfe pan
@@ -9,16 +9,16 @@ RECIPE {
         {type = "fluid", name = "nitrogen",           amount = 50}, --pyfe soda-ash
     },
     results = {
-        {type = "fluid", name = "tin-pulp-01",       amount = 100},
-        {type = "fluid", name = "tailings", amount = 50},
+        {type = "fluid", name = "tin-pulp-01", amount = 100},
+        {type = "fluid", name = "tailings",    amount = 50},
     },
     main_product = "tin-pulp-01",
     subgroup = "py-rawores-tin",
-    order = "q-2"
+    order = "q-2",
 }:add_unlock("tin-mk03")
 
 
-FLUID {
+FLUID{
     type = "fluid",
     name = "tin-pulp-01",
     icon = "__pyraworesgraphics__/graphics/icons/tin-pulp-01.png",
@@ -29,5 +29,5 @@ FLUID {
     max_temperature = 100,
     gas_temperature = 15,
     subgroup = "py-rawores-tin",
-    order = "c"
+    order = "c",
 }

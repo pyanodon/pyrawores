@@ -1,4 +1,4 @@
-RECIPE {
+RECIPE{
     type = "recipe",
     name = "smelter-mk01",
     energy_required = 0.5,
@@ -10,14 +10,14 @@ RECIPE {
         {type = "item", name = "iron-plate",         amount = 40},
         {type = "item", name = "steam-engine",       amount = 10},
         {type = "item", name = "iron-gear-wheel",    amount = 50},
-        {type = "item", name = "electronic-circuit", amount = 5}
+        {type = "item", name = "electronic-circuit", amount = 5},
     },
     results = {
-        {type = "item", name = "smelter-mk01", amount = 1}
-    }
+        {type = "item", name = "smelter-mk01", amount = 1},
+    },
 }:add_unlock("alloys-mk01")
 
-RECIPE {
+RECIPE{
     type = "recipe",
     name = "smelter-mk02",
     energy_required = 0.5,
@@ -31,11 +31,11 @@ RECIPE {
         {type = "item", name = "engine-unit",      amount = 20},
     },
     results = {
-        {type = "item", name = "smelter-mk02", amount = 1}
-    }
+        {type = "item", name = "smelter-mk02", amount = 1},
+    },
 }:add_unlock("smelters-mk02")
 
-RECIPE {
+RECIPE{
     type = "recipe",
     name = "smelter-mk03",
     energy_required = 0.5,
@@ -50,11 +50,11 @@ RECIPE {
         {type = "item", name = "processing-unit",      amount = 10},
     },
     results = {
-        {type = "item", name = "smelter-mk03", amount = 1}
-    }
+        {type = "item", name = "smelter-mk03", amount = 1},
+    },
 }:add_unlock("smelters-mk03")
 
-RECIPE {
+RECIPE{
     type = "recipe",
     name = "smelter-mk04",
     energy_required = 0.5,
@@ -66,8 +66,8 @@ RECIPE {
         {type = "item", name = "nbfe-alloy",            amount = 20},
     },
     results = {
-        {type = "item", name = "smelter-mk04", amount = 1}
-    }
+        {type = "item", name = "smelter-mk04", amount = 1},
+    },
 }:add_unlock("smelters-mk04")
 
 for i = 1, 4 do
@@ -75,7 +75,7 @@ for i = 1, 4 do
     local icon = "__pyraworesgraphics__/graphics/icons/" .. name .. ".png"
     local icon_size = 64
 
-    ITEM {
+    ITEM{
         type = "item",
         name = name,
         icon = icon,
@@ -84,10 +84,10 @@ for i = 1, 4 do
         subgroup = "py-rawores-buildings-mk0" .. i,
         order = "a",
         place_result = name,
-        stack_size = 10
+        stack_size = 10,
     }
 
-    ENTITY {
+    ENTITY{
         type = "assembling-machine",
         name = name,
         icon = icon,
@@ -108,7 +108,7 @@ for i = 1, 4 do
         energy_source = {
             type = "fluid",
             emissions_per_minute = {
-                pollution = 10 * i
+                pollution = 10 * i,
             },
             destroy_non_fuel_fluid = false,
             fluid_box =
@@ -141,7 +141,7 @@ for i = 1, 4 do
                     frequency = 90,
                     vertical_speed_slowdown = 1,
                     starting_vertical_speed = 0.05,
-                    starting_frame_deviation = 60
+                    starting_frame_deviation = 60,
                 },
                 {
                     name = "smoke",
@@ -152,9 +152,9 @@ for i = 1, 4 do
                     frequency = 90,
                     vertical_speed_slowdown = 1,
                     starting_vertical_speed = 0.05,
-                    starting_frame_deviation = 60
+                    starting_frame_deviation = 60,
                 },
-            }
+            },
         },
         energy_usage = (10 * i) .. "MW",
         tall = true,
@@ -173,7 +173,7 @@ for i = 1, 4 do
                                 height = 480,
                                 animation_speed = 0.3,
                                 shift = util.by_pixel(-144, -64),
-                                allow_reducing_frames = true
+                                allow_reducing_frames = true,
                             },
                             {
                                 filename = "__pyraworesgraphics__/graphics/entity/smelter/left-on-mask.png",
@@ -184,7 +184,7 @@ for i = 1, 4 do
                                 animation_speed = 0.3,
                                 tint = py.tints[i],
                                 shift = util.by_pixel(-144, -64),
-                                allow_reducing_frames = true
+                                allow_reducing_frames = true,
                             },
                             {
                                 filename = "__pyraworesgraphics__/graphics/entity/smelter/mid-on.png",
@@ -194,7 +194,7 @@ for i = 1, 4 do
                                 height = 480,
                                 animation_speed = 0.3,
                                 shift = util.by_pixel(-16, -64),
-                                allow_reducing_frames = true
+                                allow_reducing_frames = true,
                             },
                             {
                                 filename = "__pyraworesgraphics__/graphics/entity/smelter/mid-on-mask.png",
@@ -205,7 +205,7 @@ for i = 1, 4 do
                                 animation_speed = 0.3,
                                 tint = py.tints[i],
                                 shift = util.by_pixel(-16, -64),
-                                allow_reducing_frames = true
+                                allow_reducing_frames = true,
                             },
                             {
                                 filename = "__pyraworesgraphics__/graphics/entity/smelter/right-on.png",
@@ -215,7 +215,7 @@ for i = 1, 4 do
                                 height = 480,
                                 animation_speed = 0.3,
                                 shift = util.by_pixel(96, -64),
-                                allow_reducing_frames = true
+                                allow_reducing_frames = true,
                             },
                             {
                                 filename = "__pyraworesgraphics__/graphics/entity/smelter/right-on-mask.png",
@@ -226,10 +226,10 @@ for i = 1, 4 do
                                 animation_speed = 0.3,
                                 tint = py.tints[i],
                                 shift = util.by_pixel(96, -64),
-                                allow_reducing_frames = true
+                                allow_reducing_frames = true,
                             },
                         },
-                    }
+                    },
                 },
                 {
                     fadeout = true,
@@ -245,7 +245,7 @@ for i = 1, 4 do
                                 animation_speed = 0.3,
                                 draw_as_glow = true,
                                 shift = util.by_pixel(-144, -64),
-                                allow_reducing_frames = true
+                                allow_reducing_frames = true,
                             },
                             {
                                 filename = "__pyraworesgraphics__/graphics/entity/smelter/mid-fx.png",
@@ -256,7 +256,7 @@ for i = 1, 4 do
                                 animation_speed = 0.3,
                                 draw_as_glow = true,
                                 shift = util.by_pixel(-16, -64),
-                                allow_reducing_frames = true
+                                allow_reducing_frames = true,
                             },
                             {
                                 filename = "__pyraworesgraphics__/graphics/entity/smelter/right-fx.png",
@@ -267,11 +267,11 @@ for i = 1, 4 do
                                 animation_speed = 0.3,
                                 draw_as_glow = true,
                                 shift = util.by_pixel(96, -64),
-                                allow_reducing_frames = true
+                                allow_reducing_frames = true,
                             },
-                        }
-                    }
-                }
+                        },
+                    },
+                },
             },
             animation = {
                 layers = {
@@ -280,7 +280,7 @@ for i = 1, 4 do
                         width = 512,
                         height = 544,
                         frame_count = 1,
-                        shift = util.by_pixel(16, -64)
+                        shift = util.by_pixel(16, -64),
                     },
                     {
                         filename = "__pyraworesgraphics__/graphics/entity/smelter/off-mask.png",
@@ -290,7 +290,7 @@ for i = 1, 4 do
                         shift = util.by_pixel(16, -64),
                         tint = py.tints[i],
                     },
-                }
+                },
             },
         },
         fluid_boxes_off_when_no_fluid_recipe = true,
@@ -301,62 +301,62 @@ for i = 1, 4 do
                 pipe_picture = py.pipe_pictures("assembling-machine-2", nil, {0.0, -0.75}, nil, nil),
                 pipe_covers = py.pipe_covers(false, true, true, true),
                 volume = 100,
-                pipe_connections = {{flow_direction = "input", position = {-3.0, -6.0}, direction = defines.direction.north}}
+                pipe_connections = {{flow_direction = "input", position = {-3.0, -6.0}, direction = defines.direction.north}},
             },
             {
                 production_type = "input",
                 pipe_picture = py.pipe_pictures("assembling-machine-2", nil, {0.0, -0.75}, nil, nil),
                 pipe_covers = py.pipe_covers(false, true, true, true),
                 volume = 100,
-                pipe_connections = {{flow_direction = "input", position = {-5.0, -6.0}, direction = defines.direction.north}}
+                pipe_connections = {{flow_direction = "input", position = {-5.0, -6.0}, direction = defines.direction.north}},
             },
             {
                 production_type = "input",
                 pipe_picture = py.pipe_pictures("assembling-machine-2", nil, {0.0, -0.75}, nil, nil),
                 pipe_covers = py.pipe_covers(false, true, true, true),
                 volume = 100,
-                pipe_connections = {{flow_direction = "input", position = {3.0, -6.0}, direction = defines.direction.north}}
+                pipe_connections = {{flow_direction = "input", position = {3.0, -6.0}, direction = defines.direction.north}},
             },
             {
                 production_type = "input",
                 pipe_picture = py.pipe_pictures("assembling-machine-2", nil, {0.0, -0.75}, nil, nil),
                 pipe_covers = py.pipe_covers(false, true, true, true),
                 volume = 100,
-                pipe_connections = {{flow_direction = "input", position = {5.0, -6.0}, direction = defines.direction.north}}
+                pipe_connections = {{flow_direction = "input", position = {5.0, -6.0}, direction = defines.direction.north}},
             },
             {
                 production_type = "output",
                 pipe_picture = py.pipe_pictures("assembling-machine-2", nil, {0.0, -0.75}, nil, nil),
                 pipe_covers = py.pipe_covers(false, true, true, true),
                 volume = 100,
-                pipe_connections = {{flow_direction = "output", position = {3.0, 6.0}, direction = defines.direction.south}}
+                pipe_connections = {{flow_direction = "output", position = {3.0, 6.0}, direction = defines.direction.south}},
             },
             {
                 production_type = "output",
                 pipe_picture = py.pipe_pictures("assembling-machine-2", nil, {0.0, -0.75}, nil, nil),
                 pipe_covers = py.pipe_covers(false, true, true, true),
                 volume = 100,
-                pipe_connections = {{flow_direction = "output", position = {5.0, 6.0}, direction = defines.direction.south}}
+                pipe_connections = {{flow_direction = "output", position = {5.0, 6.0}, direction = defines.direction.south}},
             },
             {
                 production_type = "output",
                 pipe_picture = py.pipe_pictures("assembling-machine-2", nil, {0.0, -0.75}, nil, nil),
                 pipe_covers = py.pipe_covers(false, true, true, true),
                 volume = 100,
-                pipe_connections = {{flow_direction = "output", position = {-3.0, 6.0}, direction = defines.direction.south}}
+                pipe_connections = {{flow_direction = "output", position = {-3.0, 6.0}, direction = defines.direction.south}},
             },
             {
                 production_type = "output",
                 pipe_picture = py.pipe_pictures("assembling-machine-2", nil, {0.0, -0.75}, nil, nil),
                 pipe_covers = py.pipe_covers(false, true, true, true),
                 volume = 100,
-                pipe_connections = {{flow_direction = "output", position = {-5.0, 6.0}, direction = defines.direction.south}}
+                pipe_connections = {{flow_direction = "output", position = {-5.0, 6.0}, direction = defines.direction.south}},
             },
         },
         impact_category = "metal",
         working_sound = {
             sound = {filename = "__pyraworesgraphics__/sounds/smelter.ogg", volume = 1.25},
             idle_sound = {filename = "__pyraworesgraphics__/sounds/smelter.ogg", volume = 0.3},
-        }
+        },
     }
 end

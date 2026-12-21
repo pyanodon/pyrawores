@@ -1,4 +1,4 @@
-RECIPE {
+RECIPE{
     type = "recipe",
     name = "u-73",
     categories = {"chemistry"}, --mixer
@@ -6,17 +6,17 @@ RECIPE {
     energy_required = 3,
     ingredients = {
         {type = "fluid", name = "u-70",        amount = 100},
-        {type = "item",  name = "steel-plate", amount = 5}
+        {type = "item",  name = "steel-plate", amount = 5},
     },
     results = {
-        {type = "fluid", name = "u-73", amount = 100}
+        {type = "fluid", name = "u-73", amount = 100},
     },
     main_product = "u-73",
     subgroup = "py-rawores-uranium",
-    order = "q-2"
+    order = "q-2",
 }:add_unlock("uranium-mk04")
 
-FLUID {
+FLUID{
     type = "fluid",
     name = "u-73",
     icon = "__pyraworesgraphics__/graphics/icons/u-73.png",
@@ -27,5 +27,5 @@ FLUID {
     max_temperature = 100,
     gas_temperature = 15,
     subgroup = "py-rawores-uranium",
-    order = "c"
+    order = "c",
 }

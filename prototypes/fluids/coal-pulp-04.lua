@@ -1,4 +1,4 @@
-RECIPE {
+RECIPE{
     type = "recipe",
     name = "coal-pulp-04",
     categories = {"chemistry"}, --pyfe Jig
@@ -10,17 +10,17 @@ RECIPE {
         {type = "item",  name = "pyrite",       amount = 4},
     },
     results = {
-        {type = "fluid", name = "tailings", amount = 50},
-        {type = "fluid", name = "coal-pulp-04",      amount = 100},
-        {type = "item",  name = "ash",               amount = 20},
+        {type = "fluid", name = "tailings",     amount = 50},
+        {type = "fluid", name = "coal-pulp-04", amount = 100},
+        {type = "item",  name = "ash",          amount = 20},
     },
     main_product = "coal-pulp-04",
     subgroup = "py-rawores-coal",
-    order = "q-2"
+    order = "q-2",
 }:add_unlock("coal-mk03")
 
 
-FLUID {
+FLUID{
     type = "fluid",
     name = "coal-pulp-04",
     icon = "__pyraworesgraphics__/graphics/icons/coal-pulp-04.png",
@@ -31,5 +31,5 @@ FLUID {
     max_temperature = 100,
     gas_temperature = 15,
     subgroup = "py-rawores-coal",
-    order = "c"
+    order = "c",
 }

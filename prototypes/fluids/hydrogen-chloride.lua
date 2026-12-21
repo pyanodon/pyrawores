@@ -1,4 +1,4 @@
-RECIPE {
+RECIPE{
     type = "recipe",
     name = "hydrogen-chloride",
     categories = {"chemistry"},
@@ -7,20 +7,20 @@ RECIPE {
     ingredients = {
         {type = "fluid", name = "chlorine",   amount = 100},
         {type = "fluid", name = "hydrogen",   amount = 100},
-        {type = "item",  name = "small-lamp", amount = 1}
+        {type = "item",  name = "small-lamp", amount = 1},
     },
     results = {
         {type = "fluid", name = "hydrogen-chloride", amount = 100},
-        {type = "item",  name = "small-lamp",        amount = 1,  independent_probability = 0.5, ignored_by_productivity = 1}
+        {type = "item",  name = "small-lamp",        amount = 1,  independent_probability = 0.5, ignored_by_productivity = 1},
     },
     main_product = "hydrogen-chloride",
     icon = "__pyraworesgraphics__/graphics/icons/hydrogen-chloride.png",
     icon_size = 32,
     subgroup = "py-rawores-fluids",
-    order = "caa"
+    order = "caa",
 }:add_unlock("filtration")
 
-RECIPE {
+RECIPE{
     type = "recipe",
     name = "sodium-bisulfate",
     categories = {"chemistry"},
@@ -28,20 +28,20 @@ RECIPE {
     energy_required = 4,
     ingredients = {
         {type = "item",  name = "salt",          amount = 10},
-        {type = "fluid", name = "sulfuric-acid", amount = 100}
+        {type = "fluid", name = "sulfuric-acid", amount = 100},
     },
     results = {
         {type = "item",  name = "sodium-bisulfate",  amount = 1},
-        {type = "fluid", name = "hydrogen-chloride", amount = 30}
+        {type = "fluid", name = "hydrogen-chloride", amount = 30},
     },
     main_product = "sodium-bisulfate",
     icon = "__pyraworesgraphics__/graphics/icons/sodium-bisulfate.png",
     icon_size = 32,
     subgroup = "py-rawores-recipes",
-    order = "j"
+    order = "j",
 }:add_unlock("salts")
 
-RECIPE {
+RECIPE{
     type = "recipe",
     name = "sodium-sulfate",
     categories = {"hpf"},
@@ -49,20 +49,20 @@ RECIPE {
     energy_required = 4,
     ingredients = {
         {type = "item", name = "salt",             amount = 5},
-        {type = "item", name = "sodium-bisulfate", amount = 1}
+        {type = "item", name = "sodium-bisulfate", amount = 1},
     },
     results = {
         {type = "item",  name = "sodium-sulfate",    amount = 1},
-        {type = "fluid", name = "hydrogen-chloride", amount = 40}
+        {type = "fluid", name = "hydrogen-chloride", amount = 40},
     },
     main_product = "sodium-sulfate",
     icon = "__pyraworesgraphics__/graphics/icons/sodium-sulfate.png",
     icon_size = 32,
     subgroup = "py-rawores-recipes",
-    order = "j"
+    order = "j",
 }:add_unlock("salts")
 
-FLUID {
+FLUID{
     type = "fluid",
     name = "hydrogen-chloride",
     icon = "__pyraworesgraphics__/graphics/icons/hydrogen-chloride.png",
@@ -73,5 +73,5 @@ FLUID {
     max_temperature = 100,
     gas_temperature = 15,
     subgroup = "py-rawores-fluids",
-    order = "c"
+    order = "c",
 }

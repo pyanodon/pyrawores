@@ -1,4 +1,4 @@
-RECIPE {
+RECIPE{
     type = "recipe",
     name = "purified-ti-pulp",
     categories = {"leaching"},
@@ -14,10 +14,10 @@ RECIPE {
     },
     main_product = "purified-ti-pulp",
     subgroup = "py-rawores-titanium",
-    order = "q-2"
+    order = "q-2",
 }:add_unlock("titanium-mk02")
 
-RECIPE {
+RECIPE{
     type = "recipe",
     name = "purified-ti-pulp-02",
     categories = {"carbonfilter"},
@@ -32,11 +32,11 @@ RECIPE {
     },
     main_product = "purified-ti-pulp",
     subgroup = "py-rawores-titanium",
-    order = "q-2"
+    order = "q-2",
 }:add_unlock("titanium-mk03")
 
 
-FLUID {
+FLUID{
     type = "fluid",
     name = "purified-ti-pulp",
     icon = "__pyraworesgraphics__/graphics/icons/purified-ti-pulp.png",
@@ -47,5 +47,5 @@ FLUID {
     max_temperature = 100,
     gas_temperature = 15,
     subgroup = "py-rawores-titanium",
-    order = "c"
+    order = "c",
 }

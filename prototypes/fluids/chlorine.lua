@@ -1,25 +1,25 @@
-RECIPE {
+RECIPE{
     type = "recipe",
     name = "chlorine",
     categories = {"electrolyzer"},
     enabled = false,
     energy_required = 2,
     ingredients = {
-        {type = "fluid", name = "water-saline", amount = 100}
+        {type = "fluid", name = "water-saline", amount = 100},
     },
     results = {
         {type = "fluid", name = "chlorine",         amount = 20},
         {type = "fluid", name = "hydrogen",         amount = 20},
-        {type = "item",  name = "sodium-hydroxide", amount = 2}
+        {type = "item",  name = "sodium-hydroxide", amount = 2},
     },
     --main_product = "chlorine",
     icon = "__pyraworesgraphics__/graphics/icons/water-saline-electrolyzer.png",
     icon_size = 32,
     subgroup = "py-rawores-fluids",
-    order = "baa"
+    order = "baa",
 }:add_unlock("electrolysis")
 
-FLUID {
+FLUID{
     type = "fluid",
     name = "chlorine",
     icon = "__pyraworesgraphics__/graphics/icons/chlorine.png",
@@ -30,5 +30,5 @@ FLUID {
     max_temperature = 100,
     gas_temperature = 15,
     subgroup = "py-rawores-fluids",
-    order = "c"
+    order = "c",
 }

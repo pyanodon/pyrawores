@@ -1,4 +1,4 @@
-RECIPE {
+RECIPE{
     type = "recipe",
     name = "flotation-cell-mk01",
     energy_required = 2,
@@ -10,11 +10,11 @@ RECIPE {
         {type = "item", name = "electronic-circuit", amount = 3},
     },
     results = {
-        {type = "item", name = "flotation-cell-mk01", amount = 1}
-    }
+        {type = "item", name = "flotation-cell-mk01", amount = 1},
+    },
 }:add_unlock("machines-mk01")
 
-RECIPE {
+RECIPE{
     type = "recipe",
     name = "flotation-cell-mk02",
     energy_required = 2,
@@ -29,11 +29,11 @@ RECIPE {
         {type = "item", name = "advanced-circuit",    amount = 10},
     },
     results = {
-        {type = "item", name = "flotation-cell-mk02", amount = 1}
-    }
+        {type = "item", name = "flotation-cell-mk02", amount = 1},
+    },
 }:add_unlock("machines-mk03")
 
-RECIPE {
+RECIPE{
     type = "recipe",
     name = "flotation-cell-mk03",
     energy_required = 2,
@@ -45,14 +45,14 @@ RECIPE {
         {type = "item", name = "storage-tank",         amount = 1},
         {type = "item", name = "tin-plate",            amount = 20},
         {type = "item", name = "electric-engine-unit", amount = 5},
-        {type = "item", name = "processing-unit",      amount = 10}
+        {type = "item", name = "processing-unit",      amount = 10},
     },
     results = {
-        {type = "item", name = "flotation-cell-mk03", amount = 1}
-    }
+        {type = "item", name = "flotation-cell-mk03", amount = 1},
+    },
 }:add_unlock("machines-mk04")
 
-RECIPE {
+RECIPE{
     type = "recipe",
     name = "flotation-cell-mk04",
     energy_required = 2,
@@ -66,8 +66,8 @@ RECIPE {
         {type = "item", name = "nbfe-alloy",            amount = 10},
     },
     results = {
-        {type = "item", name = "flotation-cell-mk04", amount = 1}
-    }
+        {type = "item", name = "flotation-cell-mk04", amount = 1},
+    },
 }:add_unlock("machines-mk05")
 
 for i = 1, 4 do
@@ -75,7 +75,7 @@ for i = 1, 4 do
     local icon = "__pyraworesgraphics__/graphics/icons/" .. name .. ".png"
     local icon_size = 32
 
-    ITEM {
+    ITEM{
         type = "item",
         name = name,
         icon = icon,
@@ -84,10 +84,10 @@ for i = 1, 4 do
         subgroup = "py-rawores-buildings-mk0" .. i,
         order = "e",
         place_result = name,
-        stack_size = 10
+        stack_size = 10,
     }
 
-    ENTITY {
+    ENTITY{
         type = "assembling-machine",
         name = name,
         icon = icon,
@@ -109,7 +109,7 @@ for i = 1, 4 do
             type = "electric",
             usage_priority = "secondary-input",
             emissions_per_minute = {
-                pollution = i * 0.06
+                pollution = i * 0.06,
             },
         },
         energy_usage = (1.5 * i) .. "MW",
@@ -131,7 +131,7 @@ for i = 1, 4 do
                                 width = 192,
                                 height = 160,
                                 animation_speed = 1,
-                                allow_reducing_frames = true
+                                allow_reducing_frames = true,
                             },
                             {
                                 filename = "__pyraworesgraphics__/graphics/entity/flotation-cell/flotation-cell-mask.png",
@@ -141,11 +141,11 @@ for i = 1, 4 do
                                 height = 160,
                                 animation_speed = 1,
                                 allow_reducing_frames = true,
-                                tint = py.tints[i]
+                                tint = py.tints[i],
                             },
-                        }
-                    }
-                }
+                        },
+                    },
+                },
             },
             animation = {
                 layers = {
@@ -154,7 +154,7 @@ for i = 1, 4 do
                         width = 192,
                         height = 229,
                         frame_count = 1,
-                        shift = util.by_pixel(-1, -19)
+                        shift = util.by_pixel(-1, -19),
                     },
                     {
                         filename = "__pyraworesgraphics__/graphics/entity/flotation-cell/off-mask.png",
@@ -162,7 +162,7 @@ for i = 1, 4 do
                         height = 229,
                         frame_count = 1,
                         shift = util.by_pixel(-1, -19),
-                        tint = py.tints[i]
+                        tint = py.tints[i],
                     },
                     {
                         filename = "__pyraworesgraphics__/graphics/entity/flotation-cell/sh.png",
@@ -170,9 +170,9 @@ for i = 1, 4 do
                         height = 172,
                         frame_count = 1,
                         draw_as_shadow = true,
-                        shift = util.by_pixel(42, 10)
-                    }
-                }
+                        shift = util.by_pixel(42, 10),
+                    },
+                },
             },
         },
         fluid_boxes_off_when_no_fluid_recipe = false,
@@ -183,48 +183,48 @@ for i = 1, 4 do
                 pipe_picture = py.pipe_pictures("assembling-machine-2", nil, {0.0, -0.75}, nil, nil),
                 pipe_covers = py.pipe_covers(false, true, true, true),
                 volume = 100,
-                pipe_connections = {{flow_direction = "input", position = {-2.5, -2.5}, direction = defines.direction.north}}
+                pipe_connections = {{flow_direction = "input", position = {-2.5, -2.5}, direction = defines.direction.north}},
             },
             {
                 production_type = "input",
                 pipe_picture = py.pipe_pictures("assembling-machine-2", nil, {0.0, -0.75}, nil, nil),
                 pipe_covers = py.pipe_covers(false, true, true, true),
                 volume = 100,
-                pipe_connections = {{flow_direction = "input", position = {-0.5, -2.5}, direction = defines.direction.north}}
+                pipe_connections = {{flow_direction = "input", position = {-0.5, -2.5}, direction = defines.direction.north}},
             },
             {
                 production_type = "input",
                 pipe_picture = py.pipe_pictures("assembling-machine-2", nil, {0.0, -0.75}, nil, nil),
                 pipe_covers = py.pipe_covers(false, true, true, true),
                 volume = 100,
-                pipe_connections = {{flow_direction = "input", position = {1.5, -2.5}, direction = defines.direction.north}}
+                pipe_connections = {{flow_direction = "input", position = {1.5, -2.5}, direction = defines.direction.north}},
             },
             {
                 production_type = "output",
                 pipe_picture = py.pipe_pictures("assembling-machine-2", nil, {0.0, -0.75}, nil, nil),
                 pipe_covers = py.pipe_covers(false, true, true, true),
                 volume = 100,
-                pipe_connections = {{flow_direction = "output", position = {-0.5, 2.5}, direction = defines.direction.south}}
+                pipe_connections = {{flow_direction = "output", position = {-0.5, 2.5}, direction = defines.direction.south}},
             },
             {
                 production_type = "output",
                 pipe_picture = py.pipe_pictures("assembling-machine-2", nil, {0.0, -0.75}, nil, nil),
                 pipe_covers = py.pipe_covers(false, true, true, true),
                 volume = 100,
-                pipe_connections = {{flow_direction = "output", position = {-2.5, 2.5}, direction = defines.direction.south}}
+                pipe_connections = {{flow_direction = "output", position = {-2.5, 2.5}, direction = defines.direction.south}},
             },
             {
                 production_type = "output",
                 pipe_picture = py.pipe_pictures("assembling-machine-2", nil, {0.0, -0.75}, nil, nil),
                 pipe_covers = py.pipe_covers(false, true, true, true),
                 volume = 100,
-                pipe_connections = {{flow_direction = "output", position = {1.5, 2.5}, direction = defines.direction.south}}
+                pipe_connections = {{flow_direction = "output", position = {1.5, 2.5}, direction = defines.direction.south}},
             },
         },
         impact_category = "metal",
         working_sound = {
             sound = {filename = "__pyraworesgraphics__/sounds/flotation-cell.ogg", volume = 1.0},
             idle_sound = {filename = "__pyraworesgraphics__/sounds/flotation-cell.ogg", volume = 0.3},
-        }
+        },
     }
 end

@@ -1,4 +1,4 @@
-TECHNOLOGY {
+TECHNOLOGY{
     type = "technology",
     name = "super-steel-mk01",
     icon = "__pyraworesgraphics__/graphics/technology/super-steel-1.png",
@@ -13,11 +13,11 @@ TECHNOLOGY {
             {"logistic-science-pack",   1},
             {"chemical-science-pack",   1},
         },
-        time = 60
-    }
+        time = 60,
+    },
 }
 
-TECHNOLOGY {
+TECHNOLOGY{
     type = "technology",
     name = "super-steel-mk02",
     icon = "__pyraworesgraphics__/graphics/technology/super-steel-2.png",
@@ -35,6 +35,6 @@ TECHNOLOGY {
             {"production-science-pack", 1},
             {"utility-science-pack",    1},
         },
-        time = 60
-    }
+        time = 60,
+    },
 }

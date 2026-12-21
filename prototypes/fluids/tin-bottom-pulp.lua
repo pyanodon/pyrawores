@@ -1,4 +1,4 @@
-RECIPE {
+RECIPE{
     type = "recipe",
     name = "tin-bottom-pulp",
     categories = {"scrubber"},
@@ -10,17 +10,17 @@ RECIPE {
         {type = "item",  name = "sand",         amount = 10},
     },
     results = {
-        {type = "fluid", name = "tin-bottom-pulp",   amount = 100},
-        {type = "fluid", name = "tin-middle-pulp",   amount = 100},
-        {type = "fluid", name = "tailings", amount = 50},
+        {type = "fluid", name = "tin-bottom-pulp", amount = 100},
+        {type = "fluid", name = "tin-middle-pulp", amount = 100},
+        {type = "fluid", name = "tailings",        amount = 50},
     },
     main_product = "tin-bottom-pulp",
     subgroup = "py-rawores-tin",
-    order = "q-2"
+    order = "q-2",
 }:add_unlock("tin-mk03")
 
 
-FLUID {
+FLUID{
     type = "fluid",
     name = "tin-bottom-pulp",
     icon = "__pyraworesgraphics__/graphics/icons/tin-bottom-pulp.png",
@@ -31,5 +31,5 @@ FLUID {
     max_temperature = 100,
     gas_temperature = 15,
     subgroup = "py-rawores-tin",
-    order = "c"
+    order = "c",
 }

@@ -1,4 +1,4 @@
-RECIPE {
+RECIPE{
     type = "recipe",
     name = "chromite-pulp-07",
     categories = {"chemistry"}, --pyfe thickener
@@ -9,16 +9,16 @@ RECIPE {
         {type = "fluid", name = "water",            amount = 300},
     },
     results = {
-        {type = "fluid", name = "chromite-pulp-07",  amount = 100},
-        {type = "fluid", name = "tailings", amount = 200},
+        {type = "fluid", name = "chromite-pulp-07", amount = 100},
+        {type = "fluid", name = "tailings",         amount = 200},
     },
     main_product = "chromite-pulp-07",
     subgroup = "py-rawores-chromium",
-    order = "q-2"
+    order = "q-2",
 }:add_unlock("chromium-mk03")
 
 
-FLUID {
+FLUID{
     type = "fluid",
     name = "chromite-pulp-07",
     icon = "__pyraworesgraphics__/graphics/icons/chromite-pulp-07.png",
@@ -29,5 +29,5 @@ FLUID {
     max_temperature = 100,
     gas_temperature = 15,
     subgroup = "py-rawores-chromium",
-    order = "c"
+    order = "c",
 }

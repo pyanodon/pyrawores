@@ -1,4 +1,4 @@
-RECIPE {
+RECIPE{
     type = "recipe",
     name = "nexelit-pulp-02",
     categories = {"flotation"},
@@ -7,17 +7,17 @@ RECIPE {
     ingredients = {
         {type = "fluid", name = "nexelit-pulp-01", amount = 100},
         {type = "fluid", name = "water",           amount = 100},
-        {type = "fluid", name = "syngas",          amount = 50} --pyht acetone
+        {type = "fluid", name = "syngas",          amount = 50}, --pyht acetone
     },
     results = {
-        {type = "fluid", name = "nexelit-pulp-02", amount = 100}
+        {type = "fluid", name = "nexelit-pulp-02", amount = 100},
     },
     main_product = "nexelit-pulp-02",
     subgroup = "py-rawores-nexelit",
-    order = "q-2"
+    order = "q-2",
 }:add_unlock("nexelit-mk03")
 
-FLUID {
+FLUID{
     type = "fluid",
     name = "nexelit-pulp-02",
     icon = "__pyraworesgraphics__/graphics/icons/nexelit-pulp-02.png",
@@ -28,5 +28,5 @@ FLUID {
     max_temperature = 100,
     gas_temperature = 15,
     subgroup = "py-rawores-nexelit",
-    order = "c"
+    order = "c",
 }

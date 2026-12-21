@@ -1,4 +1,4 @@
-FLUID {
+FLUID{
     type = "fluid",
     name = "high-ash-fines",
     icon = "__pyraworesgraphics__/graphics/icons/high-ash-fines.png",
@@ -9,5 +9,5 @@ FLUID {
     max_temperature = 100,
     gas_temperature = 15,
     subgroup = "py-rawores-coal",
-    order = "c"
+    order = "c",
 }

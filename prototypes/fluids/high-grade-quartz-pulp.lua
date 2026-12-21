@@ -1,4 +1,4 @@
-RECIPE {
+RECIPE{
     type = "recipe",
     name = "high-grade-quartz-pulp",
     categories = {"flotation"},
@@ -16,11 +16,11 @@ RECIPE {
     icon = "__pyraworesgraphics__/graphics/icons/high-grade-quartz-pulp.png",
     icon_size = 32,
     subgroup = "py-rawores-quartz",
-    order = "q-1"
+    order = "q-1",
 }:add_unlock("quartz-mk04")
 
 
-FLUID {
+FLUID{
     type = "fluid",
     name = "high-grade-quartz-pulp",
     icon = "__pyraworesgraphics__/graphics/icons/high-grade-quartz-pulp.png",
@@ -31,5 +31,5 @@ FLUID {
     max_temperature = 100,
     gas_temperature = 15,
     subgroup = "py-rawores-quartz",
-    order = "c"
+    order = "c",
 }

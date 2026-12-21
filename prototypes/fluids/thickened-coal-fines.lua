@@ -1,4 +1,4 @@
-RECIPE {
+RECIPE{
     type = "recipe",
     name = "thickened-coal-fines",
     categories = {"hydroclassifier"},
@@ -11,16 +11,16 @@ RECIPE {
     results = {
         {type = "fluid", name = "thickened-coal-fines", amount = 100},
         {type = "fluid", name = "high-ash-fines",       amount = 10},
-        {type = "fluid", name = "tailings",    amount = 100},
+        {type = "fluid", name = "tailings",             amount = 100},
         {type = "item",  name = "coal",                 amount = 7},
     },
     main_product = "thickened-coal-fines",
     subgroup = "py-rawores-coal",
-    order = "q-2"
+    order = "q-2",
 }:add_unlock("coal-mk03")
 
 
-FLUID {
+FLUID{
     type = "fluid",
     name = "thickened-coal-fines",
     icon = "__pyraworesgraphics__/graphics/icons/thickened-coal-fines.png",
@@ -31,5 +31,5 @@ FLUID {
     max_temperature = 100,
     gas_temperature = 15,
     subgroup = "py-rawores-coal",
-    order = "c"
+    order = "c",
 }

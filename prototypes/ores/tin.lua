@@ -4,12 +4,12 @@ local resource_autoplace = require "resource-autoplace"
 data.raw.planet.nauvis.map_gen_settings.autoplace_controls["ore-tin"] = {}
 data.raw.planet.nauvis.map_gen_settings.autoplace_settings.entity.settings["ore-tin"] = {}
 
-data:extend {{
+data:extend{{
     type = "autoplace-control",
     category = "resource",
     name = "ore-tin",
     richness = true,
-    order = "p-tin"
+    order = "p-tin",
 }}
 
 -- data:extend{{
@@ -17,7 +17,7 @@ data:extend {{
 --     name = "ore-tin"
 -- }}
 
-ENTITY {
+ENTITY{
     type = "resource",
     name = "ore-tin",
     --category = "ore-tin",
@@ -30,16 +30,16 @@ ENTITY {
         -- mining_particle = "tin-ore-particle",
         mining_time = 1,
         results = {
-            {type = "item", name = "ore-tin", amount = 1}
+            {type = "item", name = "ore-tin", amount = 1},
         },
         fluid_amount = 100,
-        required_fluid = "steam"
+        required_fluid = "steam",
     },
     collision_box = {{-0.1, -0.1}, {0.1, 0.1}},
     selection_box = {{-0.5, -0.5}, {0.5, 0.5}},
     tree_removal_probability = 0.7,
     tree_removal_max_distance = 32 * 32,
-    autoplace = resource_autoplace.resource_autoplace_settings {
+    autoplace = resource_autoplace.resource_autoplace_settings{
         name = "ore-tin",
         order = "b",
         base_density = 10,
@@ -49,7 +49,7 @@ ENTITY {
         random_spot_size_maximum = 4,
         regular_rq_factor_multiplier = 1,
         starting_rq_factor_multiplier = 2,
-        candidate_spot_count = 20
+        candidate_spot_count = 20,
     },
     stage_counts = {20000, 13000, 10000, 5000, 3000, 1000, 500, 100},
     stages = {
@@ -60,7 +60,7 @@ ENTITY {
             height = 128,
             frame_count = 8,
             variation_count = 8,
-            scale = 0.5
-        }
-    }
+            scale = 0.5,
+        },
+    },
 }

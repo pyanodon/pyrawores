@@ -1,4 +1,4 @@
-RECIPE {
+RECIPE{
     type = "recipe",
     name = "iron-pulp-05",
     categories = {"flotation"},
@@ -6,18 +6,18 @@ RECIPE {
     energy_required = 3,
     ingredients = {
         {type = "fluid", name = "iron-pulp-04", amount = 100},
-        {type = "fluid", name = "water",        amount = 300}
+        {type = "fluid", name = "water",        amount = 300},
     },
     results = {
-        {type = "fluid", name = "iron-pulp-05", amount = 100}
+        {type = "fluid", name = "iron-pulp-05", amount = 100},
         --pyht phosphoric-acid
     },
     main_product = "iron-pulp-05",
     subgroup = "py-rawores-iron",
-    order = "q-2"
+    order = "q-2",
 }:add_unlock("iron-mk03")
 
-FLUID {
+FLUID{
     type = "fluid",
     name = "iron-pulp-05",
     icon = "__pyraworesgraphics__/graphics/icons/iron-pulp-05.png",
@@ -28,5 +28,5 @@ FLUID {
     max_temperature = 100,
     gas_temperature = 15,
     subgroup = "py-rawores-iron",
-    order = "c"
+    order = "c",
 }

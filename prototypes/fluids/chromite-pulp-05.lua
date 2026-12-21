@@ -1,4 +1,4 @@
-RECIPE {
+RECIPE{
     type = "recipe",
     name = "chromite-pulp-05",
     categories = {"flotation"},
@@ -14,10 +14,10 @@ RECIPE {
     },
     main_product = "chromite-pulp-05",
     subgroup = "py-rawores-chromium",
-    order = "q-2"
+    order = "q-2",
 }:add_unlock("chromium-mk03")
 
-FLUID {
+FLUID{
     type = "fluid",
     name = "chromite-pulp-05",
     icon = "__pyraworesgraphics__/graphics/icons/chromite-pulp-05.png",
@@ -28,5 +28,5 @@ FLUID {
     max_temperature = 100,
     gas_temperature = 15,
     subgroup = "py-rawores-chromium",
-    order = "c"
+    order = "c",
 }

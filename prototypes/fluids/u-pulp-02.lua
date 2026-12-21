@@ -1,4 +1,4 @@
-RECIPE {
+RECIPE{
     type = "recipe",
     name = "u-pulp-02",
     categories = {"leaching"}, --pyfe agitator
@@ -13,11 +13,11 @@ RECIPE {
     },
     main_product = "u-pulp-02",
     subgroup = "py-rawores-uranium",
-    order = "q-2"
+    order = "q-2",
 }:add_unlock("uranium-mk02")
 
 
-FLUID {
+FLUID{
     type = "fluid",
     name = "u-pulp-02",
     icon = "__pyraworesgraphics__/graphics/icons/u-pulp-02.png",
@@ -28,5 +28,5 @@ FLUID {
     max_temperature = 100,
     gas_temperature = 15,
     subgroup = "py-rawores-uranium",
-    order = "c"
+    order = "c",
 }

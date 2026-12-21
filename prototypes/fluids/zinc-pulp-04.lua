@@ -1,4 +1,4 @@
-RECIPE {
+RECIPE{
     type = "recipe",
     name = "zinc-pulp-04",
     categories = {"chemistry"}, --pyfe agitator
@@ -7,17 +7,17 @@ RECIPE {
     ingredients = {
         {type = "item",  name = "concentrated-zinc", amount = 5},
         {type = "item",  name = "lime",              amount = 17},
-        {type = "fluid", name = "water",             amount = 100}
+        {type = "fluid", name = "water",             amount = 100},
     },
     results = {
-        {type = "fluid", name = "zinc-pulp-04", amount = 250}
+        {type = "fluid", name = "zinc-pulp-04", amount = 250},
     },
     main_product = "zinc-pulp-04",
     subgroup = "py-rawores-zinc",
-    order = "q-2"
+    order = "q-2",
 }:add_unlock("zinc-mk03")
 
-RECIPE {
+RECIPE{
     type = "recipe",
     name = "zinc-pulp-04-2",
     categories = {"chemistry"}, --pyfe thickener
@@ -25,19 +25,19 @@ RECIPE {
     energy_required = 4,
     ingredients = {
         {type = "fluid", name = "zinc-waste", amount = 150},
-        {type = "fluid", name = "water",      amount = 400}
+        {type = "fluid", name = "water",      amount = 400},
     },
     results = {
-        {type = "fluid", name = "zinc-pulp-04",      amount = 50},
-        {type = "fluid", name = "tailings", amount = 50}
+        {type = "fluid", name = "zinc-pulp-04", amount = 50},
+        {type = "fluid", name = "tailings",     amount = 50},
     },
     main_product = "zinc-pulp-04",
     subgroup = "py-rawores-zinc",
-    order = "q-2"
+    order = "q-2",
 }:add_unlock("zinc-mk03")
 
 
-FLUID {
+FLUID{
     type = "fluid",
     name = "zinc-pulp-04",
     icon = "__pyraworesgraphics__/graphics/icons/zinc-pulp-04.png",
@@ -48,5 +48,5 @@ FLUID {
     max_temperature = 100,
     gas_temperature = 15,
     subgroup = "py-rawores-zinc",
-    order = "c"
+    order = "c",
 }
