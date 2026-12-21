@@ -87,7 +87,8 @@ ENTITY {
                     line_length = 20,
                     frame_count = 80,
                     animation_speed = 0.2,
-                    shift = util.by_pixel(-160, -16)
+                    shift = util.by_pixel(-160, -16),
+                    allow_reducing_frames = true
                 },
                 {
                     filename = "__pyraworesgraphics__/graphics/entity/big-mines/copper-mine/c2.png",
@@ -96,7 +97,8 @@ ENTITY {
                     line_length = 20,
                     frame_count = 80,
                     animation_speed = 0.2,
-                    shift = util.by_pixel(-64, -16)
+                    shift = util.by_pixel(-64, -16),
+                    allow_reducing_frames = true
                 },
                 {
                     filename = "__pyraworesgraphics__/graphics/entity/big-mines/copper-mine/c3.png",
@@ -105,7 +107,8 @@ ENTITY {
                     line_length = 20,
                     frame_count = 80,
                     animation_speed = 0.2,
-                    shift = util.by_pixel(32, -16)
+                    shift = util.by_pixel(32, -16),
+                    allow_reducing_frames = true
                 },
                 {
                     filename = "__pyraworesgraphics__/graphics/entity/big-mines/copper-mine/c4.png",
@@ -114,7 +117,8 @@ ENTITY {
                     line_length = 20,
                     frame_count = 80,
                     animation_speed = 0.2,
-                    shift = util.by_pixel(128, -16)
+                    shift = util.by_pixel(128, -16),
+                    allow_reducing_frames = true
                 },
                 {
                     filename = "__pyraworesgraphics__/graphics/entity/big-mines/copper-mine/c5.png",
@@ -123,7 +127,8 @@ ENTITY {
                     line_length = 20,
                     frame_count = 80,
                     animation_speed = 0.2,
-                    shift = util.by_pixel(192, -16)
+                    shift = util.by_pixel(192, -16),
+                    allow_reducing_frames = true
                 },
                 {
                     filename = "__pyraworesgraphics__/graphics/entity/big-mines/copper-mine/s1.png",
@@ -133,7 +138,8 @@ ENTITY {
                     frame_count = 80,
                     animation_speed = 0.2,
                     draw_as_shadow = true,
-                    shift = util.by_pixel(-136, 14)
+                    shift = util.by_pixel(-136, 14),
+                    allow_reducing_frames = true
                 },
                 {
                     filename = "__pyraworesgraphics__/graphics/entity/big-mines/copper-mine/s2.png",
@@ -143,7 +149,8 @@ ENTITY {
                     frame_count = 80,
                     animation_speed = 0.2,
                     draw_as_shadow = true,
-                    shift = util.by_pixel(-40, 14)
+                    shift = util.by_pixel(-40, 14),
+                    allow_reducing_frames = true
                 },
                 {
                     filename = "__pyraworesgraphics__/graphics/entity/big-mines/copper-mine/s3.png",
@@ -153,7 +160,8 @@ ENTITY {
                     frame_count = 80,
                     animation_speed = 0.2,
                     draw_as_shadow = true,
-                    shift = util.by_pixel(56, 14)
+                    shift = util.by_pixel(56, 14),
+                    allow_reducing_frames = true
                 },
                 {
                     filename = "__pyraworesgraphics__/graphics/entity/big-mines/copper-mine/s4.png",
@@ -163,7 +171,8 @@ ENTITY {
                     frame_count = 80,
                     animation_speed = 0.2,
                     draw_as_shadow = true,
-                    shift = util.by_pixel(152, 14)
+                    shift = util.by_pixel(152, 14),
+                    allow_reducing_frames = true
                 },
                 {
                     filename = "__pyraworesgraphics__/graphics/entity/big-mines/copper-mine/s5.png",
@@ -173,7 +182,8 @@ ENTITY {
                     frame_count = 80,
                     animation_speed = 0.2,
                     draw_as_shadow = true,
-                    shift = util.by_pixel(168, 14)
+                    shift = util.by_pixel(168, 14),
+                    allow_reducing_frames = true
                 },
             }
         },

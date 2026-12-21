@@ -86,7 +86,8 @@ ENTITY {
                     line_length = 32,
                     frame_count = 160,
                     animation_speed = 0.2,
-                    shift = util.by_pixel(-144, -16)
+                    shift = util.by_pixel(-144, -16),
+                    allow_reducing_frames = true
                 },
                 {
                     filename = "__pyraworesgraphics__/graphics/entity/big-mines/chromium-mine/s2.png",
@@ -95,7 +96,8 @@ ENTITY {
                     line_length = 32,
                     frame_count = 160,
                     animation_speed = 0.2,
-                    shift = util.by_pixel(-80, -16)
+                    shift = util.by_pixel(-80, -16),
+                    allow_reducing_frames = true
                 },
                 {
                     filename = "__pyraworesgraphics__/graphics/entity/big-mines/chromium-mine/s3.png",
@@ -104,7 +106,8 @@ ENTITY {
                     line_length = 32,
                     frame_count = 160,
                     animation_speed = 0.2,
-                    shift = util.by_pixel(-16, -16)
+                    shift = util.by_pixel(-16, -16),
+                    allow_reducing_frames = true
                 },
                 {
                     filename = "__pyraworesgraphics__/graphics/entity/big-mines/chromium-mine/s4.png",
@@ -113,7 +116,8 @@ ENTITY {
                     line_length = 32,
                     frame_count = 160,
                     animation_speed = 0.2,
-                    shift = util.by_pixel(48, -16)
+                    shift = util.by_pixel(48, -16),
+                    allow_reducing_frames = true
                 },
                 {
                     filename = "__pyraworesgraphics__/graphics/entity/big-mines/chromium-mine/s5.png",
@@ -122,7 +126,8 @@ ENTITY {
                     line_length = 32,
                     frame_count = 160,
                     animation_speed = 0.2,
-                    shift = util.by_pixel(112, -16)
+                    shift = util.by_pixel(112, -16),
+                    allow_reducing_frames = true
                 },
                 {
                     filename = "__pyraworesgraphics__/graphics/entity/big-mines/chromium-mine/s6.png",
@@ -131,7 +136,8 @@ ENTITY {
                     line_length = 32,
                     frame_count = 160,
                     animation_speed = 0.2,
-                    shift = util.by_pixel(176, -16)
+                    shift = util.by_pixel(176, -16),
+                    allow_reducing_frames = true
                 },
             }
         },

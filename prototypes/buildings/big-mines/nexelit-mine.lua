@@ -121,7 +121,8 @@ ENTITY {
                     line_length = 32,
                     frame_count = 160,
                     animation_speed = 0.2,
-                    shift = util.by_pixel(-144, 0)
+                    shift = util.by_pixel(-144, 0),
+                    allow_reducing_frames = true
                 },
                 {
                     filename = "__pyraworesgraphics__/graphics/entity/big-mines/nexelit-mine/i2.png",
@@ -130,7 +131,8 @@ ENTITY {
                     line_length = 32,
                     frame_count = 160,
                     animation_speed = 0.2,
-                    shift = util.by_pixel(-80, 0)
+                    shift = util.by_pixel(-80, 0),
+                    allow_reducing_frames = true
                 },
                 {
                     filename = "__pyraworesgraphics__/graphics/entity/big-mines/nexelit-mine/i3.png",
@@ -139,7 +141,8 @@ ENTITY {
                     line_length = 32,
                     frame_count = 160,
                     animation_speed = 0.2,
-                    shift = util.by_pixel(-16, 0)
+                    shift = util.by_pixel(-16, 0),
+                    allow_reducing_frames = true
                 },
                 {
                     filename = "__pyraworesgraphics__/graphics/entity/big-mines/nexelit-mine/i4.png",
@@ -148,7 +151,8 @@ ENTITY {
                     line_length = 32,
                     frame_count = 160,
                     animation_speed = 0.2,
-                    shift = util.by_pixel(48, 0)
+                    shift = util.by_pixel(48, 0),
+                    allow_reducing_frames = true
                 },
                 {
                     filename = "__pyraworesgraphics__/graphics/entity/big-mines/nexelit-mine/i5.png",
@@ -157,7 +161,8 @@ ENTITY {
                     line_length = 32,
                     frame_count = 160,
                     animation_speed = 0.2,
-                    shift = util.by_pixel(112, 0)
+                    shift = util.by_pixel(112, 0),
+                    allow_reducing_frames = true
                 },
                 {
                     filename = "__pyraworesgraphics__/graphics/entity/big-mines/nexelit-mine/i6.png",
@@ -166,7 +171,8 @@ ENTITY {
                     line_length = 32,
                     frame_count = 160,
                     animation_speed = 0.2,
-                    shift = util.by_pixel(160, 0)
+                    shift = util.by_pixel(160, 0),
+                    allow_reducing_frames = true
                 },
                 --SHADOWS
                 {
@@ -177,7 +183,8 @@ ENTITY {
                     frame_count = 160,
                     animation_speed = 0.2,
                     draw_as_shadow = true,
-                    shift = util.by_pixel(-134, 0)
+                    shift = util.by_pixel(-134, 0),
+                    allow_reducing_frames = true
                 },
                 {
                     filename = "__pyraworesgraphics__/graphics/entity/big-mines/nexelit-mine/sh2.png",
@@ -187,7 +194,8 @@ ENTITY {
                     frame_count = 160,
                     animation_speed = 0.2,
                     draw_as_shadow = true,
-                    shift = util.by_pixel(-70, 0)
+                    shift = util.by_pixel(-70, 0),
+                    allow_reducing_frames = true
                 },
                 {
                     filename = "__pyraworesgraphics__/graphics/entity/big-mines/nexelit-mine/sh3.png",
@@ -197,7 +205,8 @@ ENTITY {
                     frame_count = 160,
                     animation_speed = 0.2,
                     draw_as_shadow = true,
-                    shift = util.by_pixel(-6, 0)
+                    shift = util.by_pixel(-6, 0),
+                    allow_reducing_frames = true
                 },
                 {
                     filename = "__pyraworesgraphics__/graphics/entity/big-mines/nexelit-mine/sh4.png",
@@ -207,7 +216,8 @@ ENTITY {
                     frame_count = 160,
                     animation_speed = 0.2,
                     draw_as_shadow = true,
-                    shift = util.by_pixel(58, 0)
+                    shift = util.by_pixel(58, 0),
+                    allow_reducing_frames = true
                 },
                 {
                     filename = "__pyraworesgraphics__/graphics/entity/big-mines/nexelit-mine/sh5.png",
@@ -217,7 +227,8 @@ ENTITY {
                     frame_count = 160,
                     animation_speed = 0.2,
                     draw_as_shadow = true,
-                    shift = util.by_pixel(122, 0)
+                    shift = util.by_pixel(122, 0),
+                    allow_reducing_frames = true
                 },
                 {
                     filename = "__pyraworesgraphics__/graphics/entity/big-mines/nexelit-mine/sh6.png",
@@ -227,7 +238,8 @@ ENTITY {
                     frame_count = 160,
                     animation_speed = 0.2,
                     draw_as_shadow = true,
-                    shift = util.by_pixel(183, 0)
+                    shift = util.by_pixel(183, 0),
+                    allow_reducing_frames = true
                 },
             }
         },

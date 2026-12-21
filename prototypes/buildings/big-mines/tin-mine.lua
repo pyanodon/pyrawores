@@ -86,7 +86,8 @@ ENTITY {
                     line_length = 32,
                     frame_count = 120,
                     animation_speed = 0.2,
-                    shift = util.by_pixel(-176, 0)
+                    shift = util.by_pixel(-176, 0),
+                    allow_reducing_frames = true
                 },
                 {
                     filename = "__pyraworesgraphics__/graphics/entity/big-mines/tin-mine/2.png",
@@ -95,7 +96,8 @@ ENTITY {
                     line_length = 32,
                     frame_count = 120,
                     animation_speed = 0.2,
-                    shift = util.by_pixel(-112, 0)
+                    shift = util.by_pixel(-112, 0),
+                    allow_reducing_frames = true
                 },
                 {
                     filename = "__pyraworesgraphics__/graphics/entity/big-mines/tin-mine/3.png",
@@ -104,7 +106,8 @@ ENTITY {
                     line_length = 32,
                     frame_count = 120,
                     animation_speed = 0.2,
-                    shift = util.by_pixel(-48, 0)
+                    shift = util.by_pixel(-48, 0),
+                    allow_reducing_frames = true
                 },
                 {
                     filename = "__pyraworesgraphics__/graphics/entity/big-mines/tin-mine/4.png",
@@ -113,7 +116,8 @@ ENTITY {
                     line_length = 32,
                     frame_count = 120,
                     animation_speed = 0.2,
-                    shift = util.by_pixel(16, 0)
+                    shift = util.by_pixel(16, 0),
+                    allow_reducing_frames = true
                 },
                 {
                     filename = "__pyraworesgraphics__/graphics/entity/big-mines/tin-mine/5.png",
@@ -122,7 +126,8 @@ ENTITY {
                     line_length = 32,
                     frame_count = 120,
                     animation_speed = 0.2,
-                    shift = util.by_pixel(80, 0)
+                    shift = util.by_pixel(80, 0),
+                    allow_reducing_frames = true
                 },
                 {
                     filename = "__pyraworesgraphics__/graphics/entity/big-mines/tin-mine/6.png",
@@ -131,7 +136,8 @@ ENTITY {
                     line_length = 32,
                     frame_count = 120,
                     animation_speed = 0.2,
-                    shift = util.by_pixel(144, 0)
+                    shift = util.by_pixel(144, 0),
+                    allow_reducing_frames = true
                 },
                 {
                     filename = "__pyraworesgraphics__/graphics/entity/big-mines/tin-mine/7.png",
@@ -140,7 +146,8 @@ ENTITY {
                     line_length = 32,
                     frame_count = 120,
                     animation_speed = 0.2,
-                    shift = util.by_pixel(176, 0)
+                    shift = util.by_pixel(176, 0),
+                    allow_reducing_frames = true
                 },
                 {
                     filename = "__pyraworesgraphics__/graphics/entity/big-mines/tin-mine/h1.png",
@@ -150,7 +157,8 @@ ENTITY {
                     frame_count = 120,
                     animation_speed = 0.2,
                     draw_as_shadow = true,
-                    shift = util.by_pixel(-166, 0)
+                    shift = util.by_pixel(-166, 0),
+                    allow_reducing_frames = true
                 },
                 {
                     filename = "__pyraworesgraphics__/graphics/entity/big-mines/tin-mine/h2.png",
@@ -160,7 +168,8 @@ ENTITY {
                     frame_count = 120,
                     animation_speed = 0.2,
                     draw_as_shadow = true,
-                    shift = util.by_pixel(-102, 0)
+                    shift = util.by_pixel(-102, 0),
+                    allow_reducing_frames = true
                 },
                 {
                     filename = "__pyraworesgraphics__/graphics/entity/big-mines/tin-mine/h3.png",
@@ -170,7 +179,8 @@ ENTITY {
                     frame_count = 120,
                     animation_speed = 0.2,
                     draw_as_shadow = true,
-                    shift = util.by_pixel(-38, 0)
+                    shift = util.by_pixel(-38, 0),
+                    allow_reducing_frames = true
                 },
                 {
                     filename = "__pyraworesgraphics__/graphics/entity/big-mines/tin-mine/h4.png",
@@ -180,7 +190,8 @@ ENTITY {
                     frame_count = 120,
                     animation_speed = 0.2,
                     draw_as_shadow = true,
-                    shift = util.by_pixel(26, 0)
+                    shift = util.by_pixel(26, 0),
+                    allow_reducing_frames = true
                 },
                 {
                     filename = "__pyraworesgraphics__/graphics/entity/big-mines/tin-mine/h5.png",
@@ -190,7 +201,8 @@ ENTITY {
                     frame_count = 120,
                     animation_speed = 0.2,
                     draw_as_shadow = true,
-                    shift = util.by_pixel(90, 0)
+                    shift = util.by_pixel(90, 0),
+                    allow_reducing_frames = true
                 },
                 {
                     filename = "__pyraworesgraphics__/graphics/entity/big-mines/tin-mine/h6.png",
@@ -200,7 +212,8 @@ ENTITY {
                     frame_count = 120,
                     animation_speed = 0.2,
                     draw_as_shadow = true,
-                    shift = util.by_pixel(154, 0)
+                    shift = util.by_pixel(154, 0),
+                    allow_reducing_frames = true
                 },
                 {
                     filename = "__pyraworesgraphics__/graphics/entity/big-mines/tin-mine/h7.png",
@@ -210,7 +223,8 @@ ENTITY {
                     frame_count = 120,
                     animation_speed = 0.2,
                     draw_as_shadow = true,
-                    shift = util.by_pixel(200, 0)
+                    shift = util.by_pixel(200, 0),
+                    allow_reducing_frames = true
                 },
             }
         },

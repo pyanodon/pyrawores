@@ -195,7 +195,8 @@ for i = 1, 4 do
                                 width = 128,
                                 height = 480,
                                 animation_speed = 0.3,
-                                shift = util.by_pixel(-144, -64)
+                                shift = util.by_pixel(-144, -64),
+                                allow_reducing_frames = true
                             },
                             {
                                 filename = "__pyraworesgraphics__/graphics/entity/smelter/left-on-mask.png",
@@ -205,7 +206,8 @@ for i = 1, 4 do
                                 height = 480,
                                 animation_speed = 0.3,
                                 tint = py.tints[i],
-                                shift = util.by_pixel(-144, -64)
+                                shift = util.by_pixel(-144, -64),
+                                allow_reducing_frames = true
                             },
                             {
                                 filename = "__pyraworesgraphics__/graphics/entity/smelter/mid-on.png",
@@ -214,7 +216,8 @@ for i = 1, 4 do
                                 width = 128,
                                 height = 480,
                                 animation_speed = 0.3,
-                                shift = util.by_pixel(-16, -64)
+                                shift = util.by_pixel(-16, -64),
+                                allow_reducing_frames = true
                             },
                             {
                                 filename = "__pyraworesgraphics__/graphics/entity/smelter/mid-on-mask.png",
@@ -224,7 +227,8 @@ for i = 1, 4 do
                                 height = 480,
                                 animation_speed = 0.3,
                                 tint = py.tints[i],
-                                shift = util.by_pixel(-16, -64)
+                                shift = util.by_pixel(-16, -64),
+                                allow_reducing_frames = true
                             },
                             {
                                 filename = "__pyraworesgraphics__/graphics/entity/smelter/right-on.png",
@@ -233,7 +237,8 @@ for i = 1, 4 do
                                 width = 96,
                                 height = 480,
                                 animation_speed = 0.3,
-                                shift = util.by_pixel(96, -64)
+                                shift = util.by_pixel(96, -64),
+                                allow_reducing_frames = true
                             },
                             {
                                 filename = "__pyraworesgraphics__/graphics/entity/smelter/right-on-mask.png",
@@ -243,7 +248,8 @@ for i = 1, 4 do
                                 height = 480,
                                 animation_speed = 0.3,
                                 tint = py.tints[i],
-                                shift = util.by_pixel(96, -64)
+                                shift = util.by_pixel(96, -64),
+                                allow_reducing_frames = true
                             },
                         },
                     }
@@ -261,7 +267,8 @@ for i = 1, 4 do
                                 height = 480,
                                 animation_speed = 0.3,
                                 draw_as_glow = true,
-                                shift = util.by_pixel(-144, -64)
+                                shift = util.by_pixel(-144, -64),
+                                allow_reducing_frames = true
                             },
                             {
                                 filename = "__pyraworesgraphics__/graphics/entity/smelter/mid-fx.png",
@@ -271,7 +278,8 @@ for i = 1, 4 do
                                 height = 480,
                                 animation_speed = 0.3,
                                 draw_as_glow = true,
-                                shift = util.by_pixel(-16, -64)
+                                shift = util.by_pixel(-16, -64),
+                                allow_reducing_frames = true
                             },
                             {
                                 filename = "__pyraworesgraphics__/graphics/entity/smelter/right-fx.png",
@@ -281,7 +289,8 @@ for i = 1, 4 do
                                 height = 480,
                                 animation_speed = 0.3,
                                 draw_as_glow = true,
-                                shift = util.by_pixel(96, -64)
+                                shift = util.by_pixel(96, -64),
+                                allow_reducing_frames = true
                             },
                         }
                     }

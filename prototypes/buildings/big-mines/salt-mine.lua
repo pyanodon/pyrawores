@@ -97,7 +97,8 @@ ENTITY {
                     line_length = 20,
                     frame_count = 100,
                     animation_speed = 0.2,
-                    shift = util.by_pixel(-129, 0)
+                    shift = util.by_pixel(-129, 0),
+                    allow_reducing_frames = true
                 },
                 {
                     filename = "__pyraworesgraphics__/graphics/entity/big-mines/salt-mine/i2.png",
@@ -106,7 +107,8 @@ ENTITY {
                     line_length = 20,
                     frame_count = 100,
                     animation_speed = 0.2,
-                    shift = util.by_pixel(-33, 0)
+                    shift = util.by_pixel(-33, 0),
+                    allow_reducing_frames = true
                 },
                 {
                     filename = "__pyraworesgraphics__/graphics/entity/big-mines/salt-mine/i3.png",
@@ -115,7 +117,8 @@ ENTITY {
                     line_length = 20,
                     frame_count = 100,
                     animation_speed = 0.2,
-                    shift = util.by_pixel(63, 0)
+                    shift = util.by_pixel(63, 0),
+                    allow_reducing_frames = true
                 },
                 {
                     filename = "__pyraworesgraphics__/graphics/entity/big-mines/salt-mine/i4.png",
@@ -124,7 +127,8 @@ ENTITY {
                     line_length = 20,
                     frame_count = 100,
                     animation_speed = 0.2,
-                    shift = util.by_pixel(143, 0)
+                    shift = util.by_pixel(143, 0),
+                    allow_reducing_frames = true
                 },
                 {
                     filename = "__pyraworesgraphics__/graphics/entity/big-mines/salt-mine/is3.png",
@@ -134,7 +138,8 @@ ENTITY {
                     frame_count = 100,
                     animation_speed = 0.2,
                     draw_as_shadow = true,
-                    shift = util.by_pixel(72, 13)
+                    shift = util.by_pixel(72, 13),
+                    allow_reducing_frames = true
                 },
                 {
                     filename = "__pyraworesgraphics__/graphics/entity/big-mines/salt-mine/is4.png",
@@ -144,7 +149,8 @@ ENTITY {
                     frame_count = 100,
                     animation_speed = 0.2,
                     draw_as_shadow = true,
-                    shift = util.by_pixel(151, 13)
+                    shift = util.by_pixel(151, 13),
+                    allow_reducing_frames = true
                 },
 
             }

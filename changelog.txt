@@ -9,6 +9,8 @@ Date: ???
   Changes:
     - Made bots tall
     - Ignored productivity on crystallographic substrate in nucleosynthesis recipes
+    - Added allow_reducing_frames to applicable machine animations (thanks, Dice-Sensei!)
+    - Fixed Raw Coal from Fawogae recipe having the wrong icon with the full mod set. Resolves https://github.com/pyanodon/pybugreports/issues/1225
 ---------------------------------------------------------------------------------------------------
 Version: 3.1.4
 Date: 2026-09-22

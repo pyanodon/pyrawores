@@ -135,7 +135,8 @@ for i = 1, 4 do
                         line_length = 9,
                         frame_count = 50,
                         animation_speed = 1,
-                        shift = util.by_pixel(0, -47)
+                        shift = util.by_pixel(0, -47),
+                        allow_reducing_frames = true
                     },
                     {
                         filename = "__pyraworesgraphics__/graphics/entity/scrubber/sh.png",
@@ -145,7 +146,8 @@ for i = 1, 4 do
                         frame_count = 50,
                         animation_speed = 1,
                         draw_as_shadow = true,
-                        shift = util.by_pixel(64, 16)
+                        shift = util.by_pixel(64, 16),
+                        allow_reducing_frames = true
                     }
                 }
             },

@@ -165,7 +165,8 @@ ENTITY {
                     line_length = 16,
                     frame_count = 50,
                     animation_speed = 0.2,
-                    shift = util.by_pixel(-240, 16)
+                    shift = util.by_pixel(-240, 16),
+                    allow_reducing_frames = true
                 },
                 {
                     filename = "__pyraworesgraphics__/graphics/entity/big-mines/aluminium-mine/r2.png",
@@ -174,7 +175,8 @@ ENTITY {
                     line_length = 16,
                     frame_count = 50,
                     animation_speed = 0.2,
-                    shift = util.by_pixel(-112, 16)
+                    shift = util.by_pixel(-112, 16),
+                    allow_reducing_frames = true
                 },
                 {
                     filename = "__pyraworesgraphics__/graphics/entity/big-mines/aluminium-mine/r3.png",
@@ -183,7 +185,8 @@ ENTITY {
                     line_length = 16,
                     frame_count = 50,
                     animation_speed = 0.2,
-                    shift = util.by_pixel(16, 16)
+                    shift = util.by_pixel(16, 16),
+                    allow_reducing_frames = true
                 },
                 {
                     filename = "__pyraworesgraphics__/graphics/entity/big-mines/aluminium-mine/r4.png",
@@ -192,7 +195,8 @@ ENTITY {
                     line_length = 16,
                     frame_count = 50,
                     animation_speed = 0.2,
-                    shift = util.by_pixel(128, 16)
+                    shift = util.by_pixel(128, 16),
+                    allow_reducing_frames = true
                 },
                 {
                     filename = "__pyraworesgraphics__/graphics/entity/big-mines/aluminium-mine/a1.png",
@@ -201,7 +205,8 @@ ENTITY {
                     line_length = 16,
                     frame_count = 50,
                     animation_speed = 0.2,
-                    shift = util.by_pixel(-240, 16)
+                    shift = util.by_pixel(-240, 16),
+                    allow_reducing_frames = true
                 },
                 {
                     filename = "__pyraworesgraphics__/graphics/entity/big-mines/aluminium-mine/a2.png",
@@ -210,7 +215,8 @@ ENTITY {
                     line_length = 16,
                     frame_count = 50,
                     animation_speed = 0.2,
-                    shift = util.by_pixel(-112, 16)
+                    shift = util.by_pixel(-112, 16),
+                    allow_reducing_frames = true
                 },
                 {
                     filename = "__pyraworesgraphics__/graphics/entity/big-mines/aluminium-mine/a3.png",
@@ -219,7 +225,8 @@ ENTITY {
                     line_length = 16,
                     frame_count = 50,
                     animation_speed = 0.2,
-                    shift = util.by_pixel(16, 16)
+                    shift = util.by_pixel(16, 16),
+                    allow_reducing_frames = true
                 },
                 {
                     filename = "__pyraworesgraphics__/graphics/entity/big-mines/aluminium-mine/a4.png",
@@ -228,7 +235,8 @@ ENTITY {
                     line_length = 16,
                     frame_count = 50,
                     animation_speed = 0.2,
-                    shift = util.by_pixel(128, 16)
+                    shift = util.by_pixel(128, 16),
+                    allow_reducing_frames = true
                 },
                 {
                     filename = "__pyraworesgraphics__/graphics/entity/big-mines/aluminium-mine/smoke.png",
@@ -237,7 +245,8 @@ ENTITY {
                     line_length = 8,
                     frame_count = 50,
                     animation_speed = 0.2,
-                    shift = util.by_pixel(-80, -96)
+                    shift = util.by_pixel(-80, -96),
+                    allow_reducing_frames = true
                 },
                 {
                     filename = "__pyraworesgraphics__/graphics/entity/big-mines/aluminium-mine/sparkle.png",
@@ -246,7 +255,8 @@ ENTITY {
                     line_length = 10,
                     frame_count = 50,
                     animation_speed = 0.2,
-                    shift = util.by_pixel(-160, 208)
+                    shift = util.by_pixel(-160, 208),
+                    allow_reducing_frames = true
                 },
                 {
                     filename = "__pyraworesgraphics__/graphics/entity/big-mines/aluminium-mine/pof.png",
@@ -255,7 +265,8 @@ ENTITY {
                     line_length = 16,
                     frame_count = 50,
                     animation_speed = 0.2,
-                    shift = util.by_pixel(128, -16)
+                    shift = util.by_pixel(128, -16),
+                    allow_reducing_frames = true
                 },
                 {
                     filename = "__pyraworesgraphics__/graphics/entity/big-mines/aluminium-mine/l1.png",

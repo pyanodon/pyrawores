@@ -86,7 +86,8 @@ ENTITY {
                     line_length = 32,
                     frame_count = 100,
                     animation_speed = 0.2,
-                    shift = util.by_pixel(-178, 6)
+                    shift = util.by_pixel(-178, 6),
+                    allow_reducing_frames = true
                 },
                 {
                     filename = "__pyraworesgraphics__/graphics/entity/big-mines/phosphate-mine-02/i2.png",
@@ -95,7 +96,8 @@ ENTITY {
                     line_length = 32,
                     frame_count = 100,
                     animation_speed = 0.2,
-                    shift = util.by_pixel(-114, 6)
+                    shift = util.by_pixel(-114, 6),
+                    allow_reducing_frames = true
                 },
                 {
                     filename = "__pyraworesgraphics__/graphics/entity/big-mines/phosphate-mine-02/i3.png",
@@ -104,7 +106,8 @@ ENTITY {
                     line_length = 32,
                     frame_count = 100,
                     animation_speed = 0.2,
-                    shift = util.by_pixel(-50, 6)
+                    shift = util.by_pixel(-50, 6),
+                    allow_reducing_frames = true
                 },
                 {
                     filename = "__pyraworesgraphics__/graphics/entity/big-mines/phosphate-mine-02/i4.png",
@@ -113,7 +116,8 @@ ENTITY {
                     line_length = 32,
                     frame_count = 100,
                     animation_speed = 0.2,
-                    shift = util.by_pixel(14, 6)
+                    shift = util.by_pixel(14, 6),
+                    allow_reducing_frames = true
                 },
                 {
                     filename = "__pyraworesgraphics__/graphics/entity/big-mines/phosphate-mine-02/i5.png",
@@ -122,7 +126,8 @@ ENTITY {
                     line_length = 32,
                     frame_count = 100,
                     animation_speed = 0.2,
-                    shift = util.by_pixel(78, 6)
+                    shift = util.by_pixel(78, 6),
+                    allow_reducing_frames = true
                 },
                 {
                     filename = "__pyraworesgraphics__/graphics/entity/big-mines/phosphate-mine-02/i6.png",
@@ -131,7 +136,8 @@ ENTITY {
                     line_length = 32,
                     frame_count = 100,
                     animation_speed = 0.2,
-                    shift = util.by_pixel(142, 6)
+                    shift = util.by_pixel(142, 6),
+                    allow_reducing_frames = true
                 },
                 {
                     filename = "__pyraworesgraphics__/graphics/entity/big-mines/phosphate-mine-02/i7.png",
@@ -140,7 +146,8 @@ ENTITY {
                     line_length = 32,
                     frame_count = 100,
                     animation_speed = 0.2,
-                    shift = util.by_pixel(190, 6)
+                    shift = util.by_pixel(190, 6),
+                    allow_reducing_frames = true
                 },
             }
         },

@@ -94,7 +94,8 @@ ENTITY {
                     line_length = 25,
                     frame_count = 100,
                     animation_speed = 0.3,
-                    shift = util.by_pixel(-177, -12)
+                    shift = util.by_pixel(-177, -12),
+                    allow_reducing_frames = true
                 },
                 {
                     filename = "__pyraworesgraphics__/graphics/entity/big-mines/quartz-mine/h2.png",
@@ -103,7 +104,8 @@ ENTITY {
                     line_length = 25,
                     frame_count = 100,
                     animation_speed = 0.3,
-                    shift = util.by_pixel(-113, -12)
+                    shift = util.by_pixel(-113, -12),
+                    allow_reducing_frames = true
                 },
                 {
                     filename = "__pyraworesgraphics__/graphics/entity/big-mines/quartz-mine/h3.png",
@@ -112,7 +114,8 @@ ENTITY {
                     line_length = 25,
                     frame_count = 100,
                     animation_speed = 0.3,
-                    shift = util.by_pixel(-49, -12)
+                    shift = util.by_pixel(-49, -12),
+                    allow_reducing_frames = true
                 },
                 {
                     filename = "__pyraworesgraphics__/graphics/entity/big-mines/quartz-mine/h4.png",
@@ -121,7 +124,8 @@ ENTITY {
                     line_length = 25,
                     frame_count = 100,
                     animation_speed = 0.3,
-                    shift = util.by_pixel(15, -12)
+                    shift = util.by_pixel(15, -12),
+                    allow_reducing_frames = true
                 },
                 {
                     filename = "__pyraworesgraphics__/graphics/entity/big-mines/quartz-mine/h5.png",
@@ -130,7 +134,8 @@ ENTITY {
                     line_length = 25,
                     frame_count = 100,
                     animation_speed = 0.3,
-                    shift = util.by_pixel(79, -12)
+                    shift = util.by_pixel(79, -12),
+                    allow_reducing_frames = true
                 },
                 {
                     filename = "__pyraworesgraphics__/graphics/entity/big-mines/quartz-mine/h6.png",
@@ -139,7 +144,8 @@ ENTITY {
                     line_length = 25,
                     frame_count = 100,
                     animation_speed = 0.3,
-                    shift = util.by_pixel(143, -12)
+                    shift = util.by_pixel(143, -12),
+                    allow_reducing_frames = true
                 },
                 {
                     filename = "__pyraworesgraphics__/graphics/entity/big-mines/quartz-mine/h7.png",
@@ -148,7 +154,8 @@ ENTITY {
                     line_length = 25,
                     frame_count = 100,
                     animation_speed = 0.3,
-                    shift = util.by_pixel(195, -12)
+                    shift = util.by_pixel(195, -12),
+                    allow_reducing_frames = true
                 },
             }
         },
