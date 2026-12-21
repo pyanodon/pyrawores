@@ -1,4 +1,4 @@
-RECIPE {
+RECIPE{
     type = "recipe",
     name = "copper-pulp-04",
     categories = {"flotation"},
@@ -11,16 +11,16 @@ RECIPE {
     },
     results = {
         {type = "fluid", name = "copper-pulp-04",           amount = 100},
-        {type = "fluid", name = "tailings",        amount = 50},
+        {type = "fluid", name = "tailings",                 amount = 50},
         {type = "fluid", name = "copper-pregnant-solution", amount = 20},
     },
     main_product = "copper-pulp-04",
     subgroup = "py-rawores-copper",
-    order = "q-2"
+    order = "q-2",
 }:add_unlock("copper-mk03")
 
 
-FLUID {
+FLUID{
     type = "fluid",
     name = "copper-pulp-04",
     icon = "__pyraworesgraphics__/graphics/icons/copper-pulp-04.png",
@@ -31,5 +31,5 @@ FLUID {
     max_temperature = 100,
     gas_temperature = 15,
     subgroup = "py-rawores-copper",
-    order = "c"
+    order = "c",
 }

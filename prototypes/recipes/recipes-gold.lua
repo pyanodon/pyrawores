@@ -1,4 +1,4 @@
-RECIPE {
+RECIPE{
     type = "recipe",
     name = "gold-precipitate",
     categories = {"agitator"}, --pyfe agitator
@@ -6,16 +6,16 @@ RECIPE {
     energy_required = 3,
     ingredients = {
         {type = "fluid", name = "chromium-rejects", amount = 50},
-        {type = "fluid", name = "water",            amount = 100}
+        {type = "fluid", name = "water",            amount = 100},
     },
     results = {
-        {type = "item", name = "gold-precipitate", amount = 5}
+        {type = "item", name = "gold-precipitate", amount = 5},
     },
     main_product = "gold-precipitate",
     subgroup = "py-rawores-gold",
 }:add_unlock("gold")
 
-RECIPE {
+RECIPE{
     type = "recipe",
     name = "gold-concentrate",
     categories = {"leaching"},
@@ -23,10 +23,10 @@ RECIPE {
     energy_required = 2,
     ingredients = {
         {type = "fluid", name = "sulfuric-acid",    amount = 100}, --pyht cyanic-acid
-        {type = "item",  name = "gold-precipitate", amount = 5}
+        {type = "item",  name = "gold-precipitate", amount = 5},
     },
     results = {
-        {type = "item", name = "gold-concentrate", amount = 1}
+        {type = "item", name = "gold-concentrate", amount = 1},
     },
     main_product = "gold-concentrate",
     subgroup = "py-rawores-gold",
@@ -36,7 +36,7 @@ if mods.pyhightech then
     RECIPE("gold-concentrate"):replace_ingredient_unsafe("sulfuric-acid", {type = "fluid", name = "cyanic-acid", amount = 100})
 end
 
-RECIPE {
+RECIPE{
     type = "recipe",
     name = "gold-precipitate-2",
     categories = {"wet-scrubber"},
@@ -45,16 +45,16 @@ RECIPE {
     ingredients = {
         {type = "fluid", name = "sulfuric-acid",    amount = 150},
         {type = "item",  name = "gold-concentrate", amount = 1},
-        {type = "item",  name = "sodium-bisulfate", amount = 2}
+        {type = "item",  name = "sodium-bisulfate", amount = 2},
     },
     results = {
-        {type = "item", name = "gold-precipitate-2", amount = 1}
+        {type = "item", name = "gold-precipitate-2", amount = 1},
     },
     main_product = "gold-precipitate-2",
     subgroup = "py-rawores-gold",
 }:add_unlock("gold")
 
-RECIPE {
+RECIPE{
     type = "recipe",
     name = "purified-gold",
     categories = {"electrolyzer"},
@@ -63,21 +63,21 @@ RECIPE {
     ingredients = {
         {type = "fluid", name = "gold-solution", amount = 100},
         {type = "item",  name = "iron-oxide",    amount = 2},
-        {type = "item",  name = "nichrome",      amount = 4}
+        {type = "item",  name = "nichrome",      amount = 4},
         --pyht graphite
     },
     results = {
-        {type = "item", name = "purified-gold", amount = 5}
+        {type = "item", name = "purified-gold", amount = 5},
     },
     main_product = "purified-gold",
     subgroup = "py-rawores-gold",
 }:add_unlock("gold")
 
 if mods.pyhightech then
-    RECIPE("purified-gold"):add_ingredient_unsafe {type = "item", name = "graphite", amount = 3}
+    RECIPE("purified-gold"):add_ingredient_unsafe{type = "item", name = "graphite", amount = 3}
 end
 
-RECIPE {
+RECIPE{
     type = "recipe",
     name = "gold-plate",
     categories = {"bof"},
@@ -85,13 +85,13 @@ RECIPE {
     energy_required = 3,
     ingredients = {
         {type = "fluid", name = "oxygen",        amount = 200},
-        {type = "item",  name = "purified-gold", amount = 1}
+        {type = "item",  name = "purified-gold", amount = 1},
         --pyht graphite
     },
     results = {
-        {type = "item", name = "gold-plate", amount = 4}
+        {type = "item", name = "gold-plate", amount = 4},
     },
     main_product = "gold-plate",
     subgroup = "py-rawores-gold",
-    order = "aaa"
+    order = "aaa",
 }:add_unlock("gold")

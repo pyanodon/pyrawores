@@ -1,5 +1,5 @@
 if not mods["pyalienlife"] then
-    TECHNOLOGY {
+    TECHNOLOGY{
         type = "technology",
         name = "starch",
         icon = "__pyraworesgraphics__/graphics/technology/starch.png",
@@ -14,7 +14,7 @@ if not mods["pyalienlife"] then
                 {"logistic-science-pack",   1},
                 {"chemical-science-pack",   1},
             },
-            time = 45
-        }
+            time = 45,
+        },
     }
 end

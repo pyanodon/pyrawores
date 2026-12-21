@@ -1,4 +1,4 @@
-RECIPE {
+RECIPE{
     type = "recipe",
     name = "phosphate-mine-02",
     energy_required = 2,
@@ -9,18 +9,18 @@ RECIPE {
         {type = "item", name = "stainless-steel",       amount = 50},
         {type = "item", name = "nexelit-plate",         amount = 50},
         {type = "item", name = "aramid",                amount = 40},
-        {type = "item", name = "advanced-circuit",      amount = 30} --add mo plates, vanadium
+        {type = "item", name = "advanced-circuit",      amount = 30}, --add mo plates, vanadium
     },
     results = {
-        {type = "item", name = "phosphate-mine-02", amount = 1}
-    }
+        {type = "item", name = "phosphate-mine-02", amount = 1},
+    },
 }:add_unlock("big-mines")
 
 if mods.pyhightech then
-    RECIPE("phosphate-mine-02"):add_ingredient_unsafe {type = "item", name = "graphene-roll", amount = 5}
+    RECIPE("phosphate-mine-02"):add_ingredient_unsafe{type = "item", name = "graphene-roll", amount = 5}
 end
 
-ITEM {
+ITEM{
     type = "item",
     name = "phosphate-mine-02",
     icon = "__pyraworesgraphics__/graphics/icons/mega-phosphate.png",
@@ -29,10 +29,10 @@ ITEM {
     subgroup = "py-rawores-mines",
     order = "a",
     place_result = "phosphate-mine-02",
-    stack_size = 10
+    stack_size = 10,
 }
 
-ENTITY {
+ENTITY{
     type = "mining-drill",
     name = "phosphate-mine-02",
     icon = "__pyraworesgraphics__/graphics/icons/mega-phosphate.png",
@@ -63,7 +63,7 @@ ENTITY {
         effectivity = 1,
         fuel_inventory_size = 1,
         emissions_per_minute = {
-            pollution = 0.06
+            pollution = 0.06,
         },
     },
     energy_usage = "2500kW",
@@ -72,7 +72,7 @@ ENTITY {
     radius_visualisation_picture = {
         filename = "__base__/graphics/entity/electric-mining-drill/electric-mining-drill-radius-visualization.png",
         width = 12,
-        height = 12
+        height = 12,
     },
     circuit_connector = circuit_connector_definitions["phosphate-mine"],
     circuit_wire_max_distance = _G.default_circuit_wire_max_distance,
@@ -87,7 +87,7 @@ ENTITY {
                     frame_count = 100,
                     animation_speed = 0.2,
                     shift = util.by_pixel(-178, 6),
-                    allow_reducing_frames = true
+                    allow_reducing_frames = true,
                 },
                 {
                     filename = "__pyraworesgraphics__/graphics/entity/big-mines/phosphate-mine-02/i2.png",
@@ -97,7 +97,7 @@ ENTITY {
                     frame_count = 100,
                     animation_speed = 0.2,
                     shift = util.by_pixel(-114, 6),
-                    allow_reducing_frames = true
+                    allow_reducing_frames = true,
                 },
                 {
                     filename = "__pyraworesgraphics__/graphics/entity/big-mines/phosphate-mine-02/i3.png",
@@ -107,7 +107,7 @@ ENTITY {
                     frame_count = 100,
                     animation_speed = 0.2,
                     shift = util.by_pixel(-50, 6),
-                    allow_reducing_frames = true
+                    allow_reducing_frames = true,
                 },
                 {
                     filename = "__pyraworesgraphics__/graphics/entity/big-mines/phosphate-mine-02/i4.png",
@@ -117,7 +117,7 @@ ENTITY {
                     frame_count = 100,
                     animation_speed = 0.2,
                     shift = util.by_pixel(14, 6),
-                    allow_reducing_frames = true
+                    allow_reducing_frames = true,
                 },
                 {
                     filename = "__pyraworesgraphics__/graphics/entity/big-mines/phosphate-mine-02/i5.png",
@@ -127,7 +127,7 @@ ENTITY {
                     frame_count = 100,
                     animation_speed = 0.2,
                     shift = util.by_pixel(78, 6),
-                    allow_reducing_frames = true
+                    allow_reducing_frames = true,
                 },
                 {
                     filename = "__pyraworesgraphics__/graphics/entity/big-mines/phosphate-mine-02/i6.png",
@@ -137,7 +137,7 @@ ENTITY {
                     frame_count = 100,
                     animation_speed = 0.2,
                     shift = util.by_pixel(142, 6),
-                    allow_reducing_frames = true
+                    allow_reducing_frames = true,
                 },
                 {
                     filename = "__pyraworesgraphics__/graphics/entity/big-mines/phosphate-mine-02/i7.png",
@@ -147,14 +147,14 @@ ENTITY {
                     frame_count = 100,
                     animation_speed = 0.2,
                     shift = util.by_pixel(190, 6),
-                    allow_reducing_frames = true
+                    allow_reducing_frames = true,
                 },
-            }
+            },
         },
     },
     impact_category = "metal-large",
     working_sound = {
         sound = {filename = "__pyraworesgraphics__/sounds/tin-mine.ogg", volume = 0.9},
         idle_sound = {filename = "__pyraworesgraphics__/sounds/tin-mine.ogg", volume = 0.3},
-    }
+    },
 }

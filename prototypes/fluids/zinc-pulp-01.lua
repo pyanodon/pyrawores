@@ -1,4 +1,4 @@
-RECIPE {
+RECIPE{
     type = "recipe",
     name = "zinc-pulp-01",
     categories = {"flotation"},
@@ -15,10 +15,10 @@ RECIPE {
     },
     main_product = "zinc-pulp-01",
     subgroup = "py-rawores-zinc",
-    order = "q-2"
+    order = "q-2",
 }:add_unlock("zinc-mk03")
 
-FLUID {
+FLUID{
     type = "fluid",
     name = "zinc-pulp-01",
     icon = "__pyraworesgraphics__/graphics/icons/zinc-pulp-01.png",
@@ -29,5 +29,5 @@ FLUID {
     max_temperature = 100,
     gas_temperature = 15,
     subgroup = "py-rawores-zinc",
-    order = "c"
+    order = "c",
 }

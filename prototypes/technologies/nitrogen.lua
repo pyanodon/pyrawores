@@ -1,4 +1,4 @@
-TECHNOLOGY {
+TECHNOLOGY{
     type = "technology",
     name = "nitrogen-mk01",
     icon = "__pyraworesgraphics__/graphics/technology/nitrogen-processing-1.png",
@@ -12,12 +12,12 @@ TECHNOLOGY {
             {"automation-science-pack", 1},
             {"logistic-science-pack",   1},
         },
-        time = 45
-    }
+        time = 45,
+    },
 }
 
 
-TECHNOLOGY {
+TECHNOLOGY{
     type = "technology",
     name = "nitrogen-mk02",
     icon = "__pyraworesgraphics__/graphics/technology/nitrogen-processing-2.png",
@@ -31,12 +31,12 @@ TECHNOLOGY {
             {"automation-science-pack", 1},
             {"logistic-science-pack",   1},
         },
-        time = 45
-    }
+        time = 45,
+    },
 }
 
 
-TECHNOLOGY {
+TECHNOLOGY{
     type = "technology",
     name = "nitrogen-mk03",
     icon = "__pyraworesgraphics__/graphics/technology/nitrogen-processing-3.png",
@@ -52,6 +52,6 @@ TECHNOLOGY {
             {"chemical-science-pack",   1},
             {"production-science-pack", 1},
         },
-        time = 60
-    }
+        time = 60,
+    },
 }

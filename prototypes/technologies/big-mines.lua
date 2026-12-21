@@ -1,4 +1,4 @@
-TECHNOLOGY {
+TECHNOLOGY{
     type = "technology",
     name = "big-mines",
     icon = "__pyraworesgraphics__/graphics/technology/large-scale-mining.png",
@@ -13,6 +13,6 @@ TECHNOLOGY {
             {"logistic-science-pack",   1},
             {"chemical-science-pack",   1},
         },
-        time = 45
-    }
+        time = 45,
+    },
 }

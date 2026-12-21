@@ -1,4 +1,4 @@
-RECIPE {
+RECIPE{
     type = "recipe",
     name = "nickel-overflow",
     categories = {"leaching"},
@@ -13,10 +13,10 @@ RECIPE {
     },
     main_product = "nickel-overflow",
     subgroup = "py-rawores-nickel",
-    order = "q-2"
+    order = "q-2",
 }:add_unlock("nickel-mk03")
 
-RECIPE {
+RECIPE{
     type = "recipe",
     name = "nickel-overflow-2",
     categories = {"pan"}, --ptfe pan
@@ -31,10 +31,10 @@ RECIPE {
     },
     main_product = "nickel-overflow",
     subgroup = "py-rawores-nickel",
-    order = "q-2"
+    order = "q-2",
 }:add_unlock("nickel-mk03")
 
-FLUID {
+FLUID{
     type = "fluid",
     name = "nickel-overflow",
     icon = "__pyraworesgraphics__/graphics/icons/nickel-overflow.png",
@@ -45,5 +45,5 @@ FLUID {
     max_temperature = 100,
     gas_temperature = 15,
     subgroup = "py-rawores-nickel",
-    order = "c"
+    order = "c",
 }

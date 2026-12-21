@@ -1,4 +1,4 @@
-RECIPE {
+RECIPE{
     type = "recipe",
     name = "u-15",
     categories = {"hydroclassifier"},
@@ -14,10 +14,10 @@ RECIPE {
     },
     main_product = "u-15",
     subgroup = "py-rawores-uranium",
-    order = "q-2"
+    order = "q-2",
 }:add_unlock("uranium-mk03")
 
-RECIPE {
+RECIPE{
     type = "recipe",
     name = "u-15-2",
     categories = {not mods.pyalternativeenergy and "thickener" or "chemistry"}, --thickener
@@ -33,10 +33,10 @@ RECIPE {
     },
     main_product = "u-15",
     subgroup = "py-rawores-uranium",
-    order = "q-2"
+    order = "q-2",
 }:add_unlock("uranium-mk03")
 
-FLUID {
+FLUID{
     type = "fluid",
     name = "u-15",
     icon = "__pyraworesgraphics__/graphics/icons/u-15.png",
@@ -47,5 +47,5 @@ FLUID {
     max_temperature = 100,
     gas_temperature = 15,
     subgroup = "py-rawores-uranium",
-    order = "c"
+    order = "c",
 }

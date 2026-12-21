@@ -1,4 +1,4 @@
-TECHNOLOGY {
+TECHNOLOGY{
     type = "technology",
     name = "steel-mk02",
     icon = "__base__/graphics/technology/steel-processing.png",
@@ -12,11 +12,11 @@ TECHNOLOGY {
             {"automation-science-pack", 1},
             {"logistic-science-pack",   1},
         },
-        time = 60
-    }
+        time = 60,
+    },
 }
 
-TECHNOLOGY {
+TECHNOLOGY{
     type = "technology",
     name = "steel-mk03",
     icon = "__base__/graphics/technology/steel-processing.png",
@@ -32,6 +32,6 @@ TECHNOLOGY {
             {"chemical-science-pack",   1},
             {"production-science-pack", 1},
         },
-        time = 60
-    }
+        time = 60,
+    },
 }

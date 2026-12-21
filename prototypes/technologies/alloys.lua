@@ -1,4 +1,4 @@
-TECHNOLOGY {
+TECHNOLOGY{
     type = "technology",
     name = "alloys-mk01",
     icon = "__pyraworesgraphics__/graphics/technology/alloys-mk01.png",
@@ -10,11 +10,11 @@ TECHNOLOGY {
         ingredients = {
             {"automation-science-pack", 1},
         },
-        time = 45
-    }
+        time = 45,
+    },
 }
 
-TECHNOLOGY {
+TECHNOLOGY{
     type = "technology",
     name = "alloys-mk02",
     icon = "__pyraworesgraphics__/graphics/technology/alloys-mk02.png",
@@ -28,11 +28,11 @@ TECHNOLOGY {
             {"automation-science-pack", 1},
             {"logistic-science-pack",   1},
         },
-        time = 45
-    }
+        time = 45,
+    },
 }
 
-TECHNOLOGY {
+TECHNOLOGY{
     type = "technology",
     name = "alloys-mk03",
     icon = "__pyraworesgraphics__/graphics/technology/alloys-mk03.png",
@@ -47,11 +47,11 @@ TECHNOLOGY {
             {"logistic-science-pack",   1},
             {"chemical-science-pack",   1},
         },
-        time = 45
-    }
+        time = 45,
+    },
 }
 
-TECHNOLOGY {
+TECHNOLOGY{
     type = "technology",
     name = "alloys-mk04",
     icon = "__pyraworesgraphics__/graphics/technology/alloys-mk04.png",
@@ -67,11 +67,11 @@ TECHNOLOGY {
             {"chemical-science-pack",   1},
             {"production-science-pack", 1},
         },
-        time = 45
-    }
+        time = 45,
+    },
 }
 
-TECHNOLOGY {
+TECHNOLOGY{
     type = "technology",
     name = "alloys-mk05",
     icon = "__pyraworesgraphics__/graphics/technology/alloys-mk05.png",
@@ -89,6 +89,6 @@ TECHNOLOGY {
             {"production-science-pack", 1},
             {"utility-science-pack",    1},
         },
-        time = 45
-    }
+        time = 45,
+    },
 }

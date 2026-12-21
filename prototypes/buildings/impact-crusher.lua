@@ -1,4 +1,4 @@
-RECIPE {
+RECIPE{
     type = "recipe",
     name = "impact-crusher-mk01",
     energy_required = 2,
@@ -12,11 +12,11 @@ RECIPE {
         {type = "item", name = "electronic-circuit",    amount = 5},
     },
     results = {
-        {type = "item", name = "impact-crusher-mk01", amount = 1}
-    }
+        {type = "item", name = "impact-crusher-mk01", amount = 1},
+    },
 }:add_unlock("machines-mk01")
 
-RECIPE {
+RECIPE{
     type = "recipe",
     name = "impact-crusher-mk02",
     energy_required = 2,
@@ -30,11 +30,11 @@ RECIPE {
         {type = "item", name = "advanced-circuit",    amount = 20},
     },
     results = {
-        {type = "item", name = "impact-crusher-mk02", amount = 1}
-    }
+        {type = "item", name = "impact-crusher-mk02", amount = 1},
+    },
 }:add_unlock("machines-mk03")
 
-RECIPE {
+RECIPE{
     type = "recipe",
     name = "impact-crusher-mk03",
     energy_required = 2,
@@ -46,18 +46,18 @@ RECIPE {
         {type = "item", name = "tin-plate",            amount = 20},
         {type = "item", name = "electric-engine-unit", amount = 12},
         {type = "item", name = "processing-unit",      amount = 10},
-        {type = "item", name = "sc-unit",              amount = 2}
+        {type = "item", name = "sc-unit",              amount = 2},
     },
     results = {
-        {type = "item", name = "impact-crusher-mk03", amount = 1}
-    }
+        {type = "item", name = "impact-crusher-mk03", amount = 1},
+    },
 }:add_unlock("machines-mk04")
 
 if mods.pyhightech then
-    RECIPE("impact-crusher-mk03"):add_ingredient_unsafe {type = "item", name = "heavy-fermion", amount = 40}:add_ingredient_unsafe {type = "item", name = "re-magnet", amount = 30}
+    RECIPE("impact-crusher-mk03"):add_ingredient_unsafe{type = "item", name = "heavy-fermion", amount = 40}:add_ingredient_unsafe{type = "item", name = "re-magnet", amount = 30}
 end
 
-RECIPE {
+RECIPE{
     type = "recipe",
     name = "impact-crusher-mk04",
     energy_required = 2,
@@ -73,12 +73,12 @@ RECIPE {
         {type = "item", name = "control-unit",          amount = 5},
     },
     results = {
-        {type = "item", name = "impact-crusher-mk04", amount = 1}
-    }
+        {type = "item", name = "impact-crusher-mk04", amount = 1},
+    },
 }:add_unlock("machines-mk05")
 
 if mods.pyhightech then
-    RECIPE("impact-crusher-mk04"):replace_ingredient_unsafe("control-unit", "intelligent-unit"):add_ingredient_unsafe {type = "item", name = "superconductor-servomechanims", amount = 5}:add_ingredient_unsafe {type = "item", name = "nv-center", amount = 2}:add_ingredient_unsafe {type = "item", name = "harmonic-absorber", amount = 10}
+    RECIPE("impact-crusher-mk04"):replace_ingredient_unsafe("control-unit", "intelligent-unit"):add_ingredient_unsafe{type = "item", name = "superconductor-servomechanims", amount = 5}:add_ingredient_unsafe{type = "item", name = "nv-center", amount = 2}:add_ingredient_unsafe{type = "item", name = "harmonic-absorber", amount = 10}
 end
 
 for i = 1, 4 do
@@ -86,7 +86,7 @@ for i = 1, 4 do
     local icon = "__pyraworesgraphics__/graphics/icons/" .. name .. ".png"
     local icon_size = 32
 
-    ITEM {
+    ITEM{
         type = "item",
         name = name,
         icon = icon,
@@ -95,10 +95,10 @@ for i = 1, 4 do
         subgroup = "py-rawores-buildings-mk0" .. i,
         order = "g",
         place_result = name,
-        stack_size = 10
+        stack_size = 10,
     }
 
-    ENTITY {
+    ENTITY{
         type = "assembling-machine",
         name = name,
         icon = icon,
@@ -119,7 +119,7 @@ for i = 1, 4 do
             type = "electric",
             usage_priority = "secondary-input",
             emissions_per_minute = {
-                pollution = i * 0.06
+                pollution = i * 0.06,
             },
         },
         energy_usage = (300 * i) .. "kW",
@@ -138,7 +138,7 @@ for i = 1, 4 do
                                 width = 96,
                                 height = 224,
                                 animation_speed = 2.0,
-                                shift = util.by_pixel(-48, -16)
+                                shift = util.by_pixel(-48, -16),
                             },
                             {
                                 filename = "__pyraworesgraphics__/graphics/entity/impact-crusher/left-mask.png",
@@ -159,7 +159,7 @@ for i = 1, 4 do
                                 width = 96,
                                 height = 224,
                                 animation_speed = 2.0,
-                                shift = util.by_pixel(48, -16)
+                                shift = util.by_pixel(48, -16),
                             },
                             {
                                 filename = "__pyraworesgraphics__/graphics/entity/impact-crusher/right-mask.png",
@@ -171,9 +171,9 @@ for i = 1, 4 do
                                 animation_speed = 2.0,
                                 shift = util.by_pixel(48, -16),
                                 tint = py.tints[i],
-                            }
-                        }
-                    }
+                            },
+                        },
+                    },
                 },
             },
             animation = {
@@ -183,7 +183,7 @@ for i = 1, 4 do
                         width = 192,
                         height = 224,
                         frame_count = 1,
-                        shift = util.by_pixel(0, -16)
+                        shift = util.by_pixel(0, -16),
                     },
                     {
                         filename = "__pyraworesgraphics__/graphics/entity/impact-crusher/off-mask.png",
@@ -199,15 +199,15 @@ for i = 1, 4 do
                         height = 170,
                         frame_count = 1,
                         draw_as_shadow = true,
-                        shift = util.by_pixel(8, 10)
-                    }
-                }
+                        shift = util.by_pixel(8, 10),
+                    },
+                },
             },
         },
         impact_category = "metal",
         working_sound = {
             sound = {filename = "__pyraworesgraphics__/sounds/impact-crusher.ogg", volume = 1.0},
             idle_sound = {filename = "__pyraworesgraphics__/sounds/impact-crusher.ogg", volume = 0.3},
-        }
+        },
     }
 end

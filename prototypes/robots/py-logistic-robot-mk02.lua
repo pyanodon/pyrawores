@@ -1,7 +1,7 @@
 local sounds = require "__base__/prototypes/entity/sounds"
 
 local cargo_bot =
-    RECIPE {
+    RECIPE{
         type = "recipe",
         name = "py-logistic-robot-mk02",
         energy_required = 10,
@@ -14,19 +14,19 @@ local cargo_bot =
             {type = "item",  name = "solder",                 amount = 5},
             {type = "item",  name = "super-steel",            amount = 10},
             {type = "item",  name = "advanced-circuit",       amount = 5},
-            {type = "fluid", name = "lubricant",              amount = 300}
+            {type = "fluid", name = "lubricant",              amount = 300},
         },
         results = {
-            {type = "item", name = "py-logistic-robot-mk02", amount = 1}
-        }
+            {type = "item", name = "py-logistic-robot-mk02", amount = 1},
+        },
     }
-cargo_bot:add_unlock {"robotics"}
+cargo_bot:add_unlock{"robotics"}
 
 if mods.pyhightech then
-    RECIPE("py-logistic-robot-mk02"):add_ingredient_unsafe {type = "item", name = "nexelit-battery", amount = 1}
+    RECIPE("py-logistic-robot-mk02"):add_ingredient_unsafe{type = "item", name = "nexelit-battery", amount = 1}
 end
 
-ITEM {
+ITEM{
     type = "item",
     name = "py-logistic-robot-mk02",
     icon = "__pyraworesgraphics__/graphics/icons/py-logistic-robot-02.png",
@@ -35,7 +35,7 @@ ITEM {
     subgroup = "py-unsorted",
     order = "c",
     place_result = "py-logistic-robot-mk02",
-    stack_size = 50
+    stack_size = 50,
 }:subgroup_order("py-robots", "e")
 
 local shadow = {
@@ -48,10 +48,10 @@ local shadow = {
     shift = util.by_pixel(33.5, 18.75),
     draw_as_shadow = true,
     direction_count = 16,
-    scale = 0.5
+    scale = 0.5,
 }
 
-ENTITY {
+ENTITY{
     type = "logistic-robot",
     tall = true,
     name = "py-logistic-robot-mk02",
@@ -81,7 +81,7 @@ ENTITY {
         shift = util.by_pixel(0, 0),
         direction_count = 16,
         --y = 84,
-        scale = 0.5
+        scale = 0.5,
     },
     idle_with_cargo = {
         filename = "__pyraworesgraphics__/graphics/entity/cargo-robot/idle-payload.png",
@@ -92,7 +92,7 @@ ENTITY {
         frame_count = 1,
         shift = util.by_pixel(0, 0),
         direction_count = 16,
-        scale = 0.5
+        scale = 0.5,
     },
     in_motion = {
         filename = "__pyraworesgraphics__/graphics/entity/cargo-robot/run.png",
@@ -103,7 +103,7 @@ ENTITY {
         frame_count = 1,
         shift = util.by_pixel(0, 0),
         direction_count = 16,
-        scale = 0.5
+        scale = 0.5,
     },
     in_motion_with_cargo = {
         filename = "__pyraworesgraphics__/graphics/entity/cargo-robot/run-payload.png",
@@ -114,7 +114,7 @@ ENTITY {
         frame_count = 1,
         shift = util.by_pixel(0, 0),
         direction_count = 16,
-        scale = 0.5
+        scale = 0.5,
     },
     shadow_idle = shadow,
     shadow_idle_with_cargo = shadow,

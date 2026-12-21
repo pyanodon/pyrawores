@@ -546,4 +546,5 @@ RECIPE {
     main_product = "ht-pipes-to-ground",
     subgroup = "py-rawores-casting",
     order = "ou"
-}:add_unlock("casting-mk04")]] --
+}:add_unlock("casting-mk04")]]
+                               --

@@ -1,4 +1,4 @@
-RECIPE {
+RECIPE{
     type = "recipe",
     name = "outlet-gas-01",
     categories = {"carbonfilter"},
@@ -8,17 +8,17 @@ RECIPE {
         {type = "fluid", name = "coke-oven-gas", amount = 100},
         {type = "fluid", name = "tar",           amount = 50},
         {type = "item",  name = "nickel-plate",  amount = 1},
-        {type = "item",  name = "copper-cable",  amount = 3}
+        {type = "item",  name = "copper-cable",  amount = 3},
     },
     results = {
-        {type = "fluid", name = "outlet-gas-01", amount = 100}
+        {type = "fluid", name = "outlet-gas-01", amount = 100},
     },
     main_product = "outlet-gas-01",
     subgroup = "py-rawores-coke",
-    order = "q-2"
+    order = "q-2",
 }:add_unlock("coke-mk02")
 
-FLUID {
+FLUID{
     type = "fluid",
     name = "outlet-gas-01",
     icon = "__pyraworesgraphics__/graphics/icons/outlet-gas-01.png",
@@ -29,5 +29,5 @@ FLUID {
     max_temperature = 100,
     gas_temperature = 15,
     subgroup = "py-rawores-coke",
-    order = "c"
+    order = "c",
 }

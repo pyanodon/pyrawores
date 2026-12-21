@@ -4,18 +4,18 @@ ITEM("iron-plate"):set("icon", "__pyraworesgraphics__/graphics/icons/iron-plate.
 ITEM("iron-plate"):set("icon_size", 32)
 RECIPE("iron-plate"):set("icons", py.composite_icon("iron-plate", "iron-ore"))
 
-RECIPE {
+RECIPE{
     type = "recipe",
     name = "grade-1-iron-crush",
     categories = {"crusher"},
     enabled = false,
     energy_required = 2,
     ingredients = {
-        {type = "item", name = "iron-ore", amount = 5}
+        {type = "item", name = "iron-ore", amount = 5},
     },
     results = {
         {type = "item", name = "stone",              amount = 1},
-        {type = "item", name = "processed-iron-ore", amount = 3}
+        {type = "item", name = "processed-iron-ore", amount = 3},
     },
     main_product = "processed-iron-ore",
     icon = "__pycoalprocessinggraphics__/graphics/icons/crush-iron.png",
@@ -23,14 +23,14 @@ RECIPE {
     subgroup = "py-rawores-iron",
 }:add_unlock("crusher")
 
-RECIPE {
+RECIPE{
     type = "recipe",
     name = "grade-2-iron",
     categories = {"screener"}, --pyfe screener
     enabled = false,
     energy_required = 3,
     ingredients = {
-        {type = "item", name = "processed-iron-ore", amount = 5}
+        {type = "item", name = "processed-iron-ore", amount = 5},
     },
     results = {
         {type = "item", name = "grade-1-iron", amount = 1},
@@ -43,14 +43,14 @@ RECIPE {
     subgroup = "py-rawores-iron",
 }:add_unlock("iron-mk02")
 
-RECIPE {
+RECIPE{
     type = "recipe",
     name = "grade-3-iron-processing",
     categories = {"secondary-crusher"}, --pyfe secondary-crusher
     enabled = false,
     energy_required = 3,
     ingredients = {
-        {type = "item", name = "grade-3-iron", amount = 1}
+        {type = "item", name = "grade-3-iron", amount = 1},
     },
     results = {
         {type = "item", name = "grade-2-iron", amount = 1},
@@ -61,34 +61,34 @@ RECIPE {
     subgroup = "py-rawores-iron",
 }:add_unlock("iron-mk02")
 
-RECIPE {
+RECIPE{
     type = "recipe",
     name = "grade-2-crush",
     categories = {"impact-crusher"},
     enabled = false,
     energy_required = 1,
     ingredients = {
-        {type = "item", name = "grade-2-iron", amount = 1}
+        {type = "item", name = "grade-2-iron", amount = 1},
     },
     results = {
         {type = "item", name = "gravel",       amount = 1, independent_probability = 0.5},
-        {type = "item", name = "grade-1-iron", amount = 1}
+        {type = "item", name = "grade-1-iron", amount = 1},
     },
     main_product = "grade-1-iron",
     subgroup = "py-rawores-iron",
 }:add_unlock("iron-mk02")
 
-RECIPE {
+RECIPE{
     type = "recipe",
     name = "iron-ore-dust",
     categories = {"ball-mill"}, --pyfe screener
     enabled = false,
     energy_required = 2,
     ingredients = {
-        {type = "item", name = "grade-1-iron", amount = 1}
+        {type = "item", name = "grade-1-iron", amount = 1},
     },
     results = {
-        {type = "item", name = "iron-ore-dust", amount = 1}
+        {type = "item", name = "iron-ore-dust", amount = 1},
     },
     main_product = "iron-ore-dust",
     icon = "__pyraworesgraphics__/graphics/icons/iron-ore-dust.png",
@@ -96,7 +96,7 @@ RECIPE {
     subgroup = "py-rawores-iron",
 }:add_unlock("iron-mk02")
 
-RECIPE {
+RECIPE{
     type = "recipe",
     name = "iron-concentrate",
     categories = {"jig"}, --pyfe jig
@@ -117,7 +117,7 @@ RECIPE {
     subgroup = "py-rawores-iron",
 }:add_unlock("iron-mk03")
 
-RECIPE {
+RECIPE{
     type = "recipe",
     name = "iron-ore-dust-2",
     categories = {"ball-mill"},
@@ -136,7 +136,7 @@ RECIPE {
     subgroup = "py-rawores-iron",
 }:add_unlock("iron-mk03")
 
-RECIPE {
+RECIPE{
     type = "recipe",
     name = "unslimed-iron",
     categories = {"hydroclassifier"},
@@ -155,7 +155,7 @@ RECIPE {
     subgroup = "py-rawores-iron",
 }:add_unlock("iron-mk02")
 
-RECIPE {
+RECIPE{
     type = "recipe",
     name = "unslimed-iron-2",
     categories = {"hydrocyclone"},
@@ -174,7 +174,7 @@ RECIPE {
     subgroup = "py-rawores-iron",
 }:add_unlock("iron-mk02")
 
-RECIPE {
+RECIPE{
     type = "recipe",
     name = "iron-pulp-06-thickener",
     categories = {"thickener"}, --pyfe thickener
@@ -189,10 +189,10 @@ RECIPE {
     },
     main_product = "iron-pulp-07",
     subgroup = "py-rawores-iron",
-    order = "q-2"
+    order = "q-2",
 }:add_unlock("iron-mk03")
 
-RECIPE {
+RECIPE{
     type = "recipe",
     name = "high-grade-iron",
     categories = {"carbonfilter"},
@@ -213,7 +213,7 @@ RECIPE {
 
 --SINTER and DRP IMPROVEMENTS
 
-RECIPE {
+RECIPE{
     type = "recipe",
     name = "reduction-iron",
     categories = {"drp"},
@@ -233,7 +233,7 @@ RECIPE {
     subgroup = "py-rawores-iron",
 }:add_unlock("iron-mk04")
 
-RECIPE {
+RECIPE{
     type = "recipe",
     name = "sinter-iron-2",
     categories = {"sinter"},
@@ -258,7 +258,7 @@ RECIPE {
 --MOLTEN VERSION
 
 
-RECIPE {
+RECIPE{
     type = "recipe",
     name = "molten-iron-05",
     categories = {"bof"},
@@ -275,10 +275,10 @@ RECIPE {
     main_product = "molten-iron",
     icons = py.composite_icon("molten-iron", "processed-iron-ore"),
     subgroup = "py-rawores-iron",
-    order = "bae"
+    order = "bae",
 }:add_unlock("iron-mk01")
 
-RECIPE {
+RECIPE{
     type = "recipe",
     name = "molten-iron-06",
     categories = {"bof"},
@@ -295,10 +295,10 @@ RECIPE {
     main_product = "molten-iron",
     icons = py.composite_icon("molten-iron", "unslimed-iron"),
     subgroup = "py-rawores-iron",
-    order = "bad"
+    order = "bad",
 }:add_unlock("iron-mk02")
 
-RECIPE {
+RECIPE{
     type = "recipe",
     name = "molten-iron-03",
     categories = {"bof"},
@@ -315,11 +315,11 @@ RECIPE {
     main_product = "molten-iron",
     icons = py.composite_icon("molten-iron", "high-grade-iron"),
     subgroup = "py-rawores-iron",
-    order = "bac"
+    order = "bac",
 }:add_unlock("iron-mk03")
 
 
-RECIPE {
+RECIPE{
     type = "recipe",
     name = "molten-iron-02",
     categories = {"bof"},
@@ -336,10 +336,10 @@ RECIPE {
     main_product = "molten-iron",
     icons = py.composite_icon("molten-iron", "reduced-iron"),
     subgroup = "py-rawores-iron",
-    order = "bab"
+    order = "bab",
 }:add_unlock("iron-mk04")
 
-RECIPE {
+RECIPE{
     type = "recipe",
     name = "molten-iron-01",
     categories = {"bof"},
@@ -356,14 +356,14 @@ RECIPE {
     main_product = "molten-iron",
     icons = py.composite_icon("molten-iron", "sintered-iron"),
     subgroup = "py-rawores-iron",
-    order = "baa"
+    order = "baa",
 }:add_unlock("iron-mk05")
 
 
 
 ----PLATES----
 
-RECIPE {
+RECIPE{
     type = "recipe",
     name = "iron-plate-1",
     categories = {"casting"},
@@ -375,17 +375,17 @@ RECIPE {
         {type = "item",  name = "sand-casting", amount = 1},
     },
     results = {
-        {type = "item", name = "iron-plate", amount = 60}
+        {type = "item", name = "iron-plate", amount = 60},
     },
     main_product = "iron-plate",
     icons = py.composite_icon("iron-plate", "molten-iron"),
     subgroup = "py-rawores-iron",
-    order = "aaa"
+    order = "aaa",
 }:add_unlock("iron-mk01")
 
 ---EXTRA PLATE---
 
-RECIPE {
+RECIPE{
     type = "recipe",
     name = "low-grade-smelting-iron",
     categories = {"smelting"},
@@ -395,10 +395,10 @@ RECIPE {
         {type = "item", name = "processed-iron-ore", amount = 3},
     },
     results = {
-        {type = "item", name = "iron-plate", amount = 1}
+        {type = "item", name = "iron-plate", amount = 1},
     },
     main_product = "iron-plate",
     icons = py.composite_icon("iron-plate", "processed-iron-ore"),
     subgroup = "py-rawores-iron",
-    order = "aab"
+    order = "aab",
 }:add_unlock("crusher")

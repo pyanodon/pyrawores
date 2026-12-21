@@ -1,4 +1,4 @@
-FLUID {
+FLUID{
     type = "fluid",
     name = "coke-oven-gas",
     icon = "__pyraworesgraphics__/graphics/icons/coke-oven-gas.png",
@@ -10,5 +10,5 @@ FLUID {
     gas_temperature = 15,
     subgroup = "py-rawores-coke",
     order = "c",
-    auto_barrel = false
+    auto_barrel = false,
 }

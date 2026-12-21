@@ -1,4 +1,4 @@
-FLUID {
+FLUID{
     type = "fluid",
     name = "zinc-waste",
     icon = "__pyraworesgraphics__/graphics/icons/zinc-waste.png",
@@ -9,5 +9,5 @@ FLUID {
     max_temperature = 100,
     gas_temperature = 15,
     subgroup = "py-rawores-zinc",
-    order = "c"
+    order = "c",
 }

@@ -1,4 +1,4 @@
-RECIPE {
+RECIPE{
     type = "recipe",
     name = "al-pulp-01",
     categories = {"mixer"}, --pyfe mixer
@@ -17,14 +17,14 @@ RECIPE {
     icon = "__pyraworesgraphics__/graphics/icons/al-pulp-01.png",
     icon_size = 32,
     subgroup = "py-rawores-aluminium",
-    order = "cag"
+    order = "cag",
 }:add_unlock("aluminium-mk02")
 
 if mods.pyhightech then
     RECIPE("al-pulp-01"):replace_ingredient_unsafe("boric-acid", {type = "fluid", name = "phosphoric-acid", amount = 30})
 end
 
-FLUID {
+FLUID{
     type = "fluid",
     name = "al-pulp-01",
     icon = "__pyraworesgraphics__/graphics/icons/al-pulp-01.png",
@@ -35,5 +35,5 @@ FLUID {
     max_temperature = 100,
     gas_temperature = 15,
     subgroup = "py-rawores-aluminium",
-    order = "c"
+    order = "c",
 }

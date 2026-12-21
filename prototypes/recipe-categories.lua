@@ -1,130 +1,130 @@
-data:extend {
+data:extend{
     {
         type = "resource-category",
-        name = "ore-quartz"
+        name = "ore-quartz",
     },
     {
         type = "resource-category",
-        name = "salt-rock"
+        name = "salt-rock",
     },
     {
         type = "resource-category",
-        name = "phosphate-rock-02"
+        name = "phosphate-rock-02",
     },
     {
         type = "resource-category",
-        name = "iron-rock"
+        name = "iron-rock",
     },
     {
         type = "resource-category",
-        name = "coal-rock"
+        name = "coal-rock",
     },
     {
         type = "resource-category",
-        name = "lead-rock"
+        name = "lead-rock",
     },
     {
         type = "resource-category",
-        name = "quartz-rock"
+        name = "quartz-rock",
     },
     {
         type = "resource-category",
-        name = "aluminium-rock"
+        name = "aluminium-rock",
     },
     {
         type = "resource-category",
-        name = "chromium-rock"
+        name = "chromium-rock",
     },
     {
         type = "resource-category",
-        name = "copper-rock"
+        name = "copper-rock",
     },
     {
         type = "resource-category",
-        name = "nexelit-rock"
+        name = "nexelit-rock",
     },
     {
         type = "resource-category",
-        name = "nickel-rock"
+        name = "nickel-rock",
     },
     {
         type = "resource-category",
-        name = "tin-rock"
+        name = "tin-rock",
     },
     {
         type = "resource-category",
-        name = "titanium-rock"
+        name = "titanium-rock",
     },
     {
         type = "resource-category",
-        name = "uranium-rock"
+        name = "uranium-rock",
     },
     {
         type = "resource-category",
-        name = "zinc-rock"
+        name = "zinc-rock",
     },
     {
         type = "recipe-category",
-        name = "scrubber"
+        name = "scrubber",
     },
     {
         type = "recipe-category",
-        name = "flotation"
+        name = "flotation",
     },
     {
         type = "recipe-category",
-        name = "wet-scrubber"
+        name = "wet-scrubber",
     },
     {
         type = "recipe-category",
-        name = "hydroclassifier"
+        name = "hydroclassifier",
     },
     {
         type = "recipe-category",
-        name = "electrolyzer"
+        name = "electrolyzer",
     },
     {
         type = "recipe-category",
-        name = "impact-crusher"
+        name = "impact-crusher",
     },
     {
         type = "recipe-category",
-        name = "casting"
+        name = "casting",
     },
     {
         type = "recipe-category",
-        name = "leaching"
+        name = "leaching",
     },
     {
         type = "recipe-category",
-        name = "bof"
+        name = "bof",
     },
     {
         type = "recipe-category",
-        name = "eaf"
+        name = "eaf",
     },
     {
         type = "recipe-category",
-        name = "sinter"
+        name = "sinter",
     },
     {
         type = "recipe-category",
-        name = "drp"
+        name = "drp",
     },
     {
         type = "fuel-category",
-        name = "mega-drill-head"
+        name = "mega-drill-head",
     },
     {
         type = "recipe-category",
-        name = "py-rawores-casting"
+        name = "py-rawores-casting",
     },
     {
         type = "recipe-category",
-        name = "py-rawores-smelter"
+        name = "py-rawores-smelter",
     },
     {
         type = "recipe-category",
-        name = "py-rawores-concrete"
+        name = "py-rawores-concrete",
     },
 }

@@ -1,4 +1,4 @@
-RECIPE {
+RECIPE{
     type = "recipe",
     name = "xylenol-1",
     categories = {"distilator"},
@@ -12,10 +12,10 @@ RECIPE {
     },
     main_product = "xylenol",
     subgroup = "py-rawores-fluids",
-    order = "q-1"
+    order = "q-1",
 }:add_unlock("additives")
 
-RECIPE {
+RECIPE{
     type = "recipe",
     name = "xylenol-2",
     categories = {"methanol"},
@@ -31,15 +31,15 @@ RECIPE {
     },
     main_product = "xylenol",
     subgroup = "py-rawores-fluids",
-    order = "q-1"
+    order = "q-1",
 }:add_unlock("additives")
 
 if mods.pyhightech then
-    RECIPE("xylenol-2"):add_ingredient_unsafe {type = "item", name = "phenol", amount = 10}
+    RECIPE("xylenol-2"):add_ingredient_unsafe{type = "item", name = "phenol", amount = 10}
 end
 
 
-FLUID {
+FLUID{
     type = "fluid",
     name = "xylenol",
     icon = "__pyraworesgraphics__/graphics/icons/xylenol.png",
@@ -50,5 +50,5 @@ FLUID {
     max_temperature = 100,
     gas_temperature = 15,
     subgroup = "py-rawores-fluids",
-    order = "c"
+    order = "c",
 }

@@ -1,4 +1,4 @@
-RECIPE {
+RECIPE{
     type = "recipe",
     name = "nexelit-mine",
     energy_required = 2,
@@ -8,18 +8,18 @@ RECIPE {
         {type = "item", name = "electric-mining-drill",  amount = 20},
         {type = "item", name = "stainless-steel",        amount = 50},
         {type = "item", name = "nexelit-plate",          amount = 50},
-        {type = "item", name = "advanced-circuit",       amount = 30} --add mo plates, vanadium
+        {type = "item", name = "advanced-circuit",       amount = 30}, --add mo plates, vanadium
     },
     results = {
-        {type = "item", name = "nexelit-mine", amount = 1}
-    }
+        {type = "item", name = "nexelit-mine", amount = 1},
+    },
 }:add_unlock("big-mines")
 
 if mods.pyhightech then
-    RECIPE("nexelit-mine"):add_ingredient_unsafe {type = "item", name = "graphene-roll", amount = 5}
+    RECIPE("nexelit-mine"):add_ingredient_unsafe{type = "item", name = "graphene-roll", amount = 5}
 end
 
-ITEM {
+ITEM{
     type = "item",
     name = "nexelit-mine",
     icon = "__pyraworesgraphics__/graphics/icons/mega-nexelit.png",
@@ -28,10 +28,10 @@ ITEM {
     subgroup = "py-rawores-mines",
     order = "a",
     place_result = "nexelit-mine",
-    stack_size = 10
+    stack_size = 10,
 }
 
-ENTITY {
+ENTITY{
     type = "mining-drill",
     name = "nexelit-mine",
     icon = "__pyraworesgraphics__/graphics/icons/mega-nexelit.png",
@@ -62,7 +62,7 @@ ENTITY {
         effectivity = 1,
         fuel_inventory_size = 1,
         emissions_per_minute = {
-            pollution = 0.06
+            pollution = 0.06,
         },
         smoke =
         {
@@ -75,7 +75,7 @@ ENTITY {
                 frequency = 80,
                 starting_vertical_speed = 0.12,
                 vertical_speed_slowdown = 1,
-                starting_frame_deviation = 60
+                starting_frame_deviation = 60,
             },
             {
                 name = "smoke",
@@ -86,7 +86,7 @@ ENTITY {
                 frequency = 40,
                 starting_vertical_speed = 0.08,
                 vertical_speed_slowdown = 1,
-                starting_frame_deviation = 60
+                starting_frame_deviation = 60,
             },
             {
                 name = "turbine-smoke",
@@ -97,7 +97,7 @@ ENTITY {
                 frequency = 3,
                 starting_vertical_speed = 0.03,
                 vertical_speed_slowdown = 1,
-                starting_frame_deviation = 60
+                starting_frame_deviation = 60,
             },
         },
     },
@@ -107,7 +107,7 @@ ENTITY {
     radius_visualisation_picture = {
         filename = "__base__/graphics/entity/electric-mining-drill/electric-mining-drill-radius-visualization.png",
         width = 12,
-        height = 12
+        height = 12,
     },
     circuit_connector = circuit_connector_definitions["nexelit-mine"],
     circuit_wire_max_distance = _G.default_circuit_wire_max_distance,
@@ -122,7 +122,7 @@ ENTITY {
                     frame_count = 160,
                     animation_speed = 0.2,
                     shift = util.by_pixel(-144, 0),
-                    allow_reducing_frames = true
+                    allow_reducing_frames = true,
                 },
                 {
                     filename = "__pyraworesgraphics__/graphics/entity/big-mines/nexelit-mine/i2.png",
@@ -132,7 +132,7 @@ ENTITY {
                     frame_count = 160,
                     animation_speed = 0.2,
                     shift = util.by_pixel(-80, 0),
-                    allow_reducing_frames = true
+                    allow_reducing_frames = true,
                 },
                 {
                     filename = "__pyraworesgraphics__/graphics/entity/big-mines/nexelit-mine/i3.png",
@@ -142,7 +142,7 @@ ENTITY {
                     frame_count = 160,
                     animation_speed = 0.2,
                     shift = util.by_pixel(-16, 0),
-                    allow_reducing_frames = true
+                    allow_reducing_frames = true,
                 },
                 {
                     filename = "__pyraworesgraphics__/graphics/entity/big-mines/nexelit-mine/i4.png",
@@ -152,7 +152,7 @@ ENTITY {
                     frame_count = 160,
                     animation_speed = 0.2,
                     shift = util.by_pixel(48, 0),
-                    allow_reducing_frames = true
+                    allow_reducing_frames = true,
                 },
                 {
                     filename = "__pyraworesgraphics__/graphics/entity/big-mines/nexelit-mine/i5.png",
@@ -162,7 +162,7 @@ ENTITY {
                     frame_count = 160,
                     animation_speed = 0.2,
                     shift = util.by_pixel(112, 0),
-                    allow_reducing_frames = true
+                    allow_reducing_frames = true,
                 },
                 {
                     filename = "__pyraworesgraphics__/graphics/entity/big-mines/nexelit-mine/i6.png",
@@ -172,7 +172,7 @@ ENTITY {
                     frame_count = 160,
                     animation_speed = 0.2,
                     shift = util.by_pixel(160, 0),
-                    allow_reducing_frames = true
+                    allow_reducing_frames = true,
                 },
                 --SHADOWS
                 {
@@ -184,7 +184,7 @@ ENTITY {
                     animation_speed = 0.2,
                     draw_as_shadow = true,
                     shift = util.by_pixel(-134, 0),
-                    allow_reducing_frames = true
+                    allow_reducing_frames = true,
                 },
                 {
                     filename = "__pyraworesgraphics__/graphics/entity/big-mines/nexelit-mine/sh2.png",
@@ -195,7 +195,7 @@ ENTITY {
                     animation_speed = 0.2,
                     draw_as_shadow = true,
                     shift = util.by_pixel(-70, 0),
-                    allow_reducing_frames = true
+                    allow_reducing_frames = true,
                 },
                 {
                     filename = "__pyraworesgraphics__/graphics/entity/big-mines/nexelit-mine/sh3.png",
@@ -206,7 +206,7 @@ ENTITY {
                     animation_speed = 0.2,
                     draw_as_shadow = true,
                     shift = util.by_pixel(-6, 0),
-                    allow_reducing_frames = true
+                    allow_reducing_frames = true,
                 },
                 {
                     filename = "__pyraworesgraphics__/graphics/entity/big-mines/nexelit-mine/sh4.png",
@@ -217,7 +217,7 @@ ENTITY {
                     animation_speed = 0.2,
                     draw_as_shadow = true,
                     shift = util.by_pixel(58, 0),
-                    allow_reducing_frames = true
+                    allow_reducing_frames = true,
                 },
                 {
                     filename = "__pyraworesgraphics__/graphics/entity/big-mines/nexelit-mine/sh5.png",
@@ -228,7 +228,7 @@ ENTITY {
                     animation_speed = 0.2,
                     draw_as_shadow = true,
                     shift = util.by_pixel(122, 0),
-                    allow_reducing_frames = true
+                    allow_reducing_frames = true,
                 },
                 {
                     filename = "__pyraworesgraphics__/graphics/entity/big-mines/nexelit-mine/sh6.png",
@@ -239,14 +239,14 @@ ENTITY {
                     animation_speed = 0.2,
                     draw_as_shadow = true,
                     shift = util.by_pixel(183, 0),
-                    allow_reducing_frames = true
+                    allow_reducing_frames = true,
                 },
-            }
+            },
         },
     },
     impact_category = "metal-large",
     working_sound = {
         sound = {filename = "__pyraworesgraphics__/sounds/nexelit-mine.ogg", volume = 1.2},
         idle_sound = {filename = "__pyraworesgraphics__/sounds/nexelit-mine.ogg", volume = 0.3},
-    }
+    },
 }

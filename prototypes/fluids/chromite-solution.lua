@@ -1,4 +1,4 @@
-FLUID {
+FLUID{
     type = "fluid",
     name = "chromite-solution",
     icon = "__pyraworesgraphics__/graphics/icons/chromite-solution.png",
@@ -9,5 +9,5 @@ FLUID {
     max_temperature = 100,
     gas_temperature = 15,
     subgroup = "py-rawores-chromium",
-    order = "c"
+    order = "c",
 }

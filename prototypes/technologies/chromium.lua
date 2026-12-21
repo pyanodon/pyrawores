@@ -1,4 +1,4 @@
-TECHNOLOGY {
+TECHNOLOGY{
     type = "technology",
     name = "chromium-mk01",
     icon = "__pyraworesgraphics__/graphics/technology/chromium-1.png",
@@ -11,11 +11,11 @@ TECHNOLOGY {
         ingredients = {
             {"automation-science-pack", 1},
         },
-        time = 45
-    }
+        time = 45,
+    },
 }
 
-TECHNOLOGY {
+TECHNOLOGY{
     type = "technology",
     name = "chromium-mk02",
     icon = "__pyraworesgraphics__/graphics/technology/chromium-2.png",
@@ -27,13 +27,13 @@ TECHNOLOGY {
         count = 100,
         ingredients = {
             {"automation-science-pack", 1},
-            {"logistic-science-pack",   1}
+            {"logistic-science-pack",   1},
         },
-        time = 45
-    }
+        time = 45,
+    },
 }
 
-TECHNOLOGY {
+TECHNOLOGY{
     type = "technology",
     name = "chromium-mk03",
     icon = "__pyraworesgraphics__/graphics/technology/chromium-3.png",
@@ -46,13 +46,13 @@ TECHNOLOGY {
         ingredients = {
             {"automation-science-pack", 1},
             {"logistic-science-pack",   1},
-            {"chemical-science-pack",   1}
+            {"chemical-science-pack",   1},
         },
-        time = 60
-    }
+        time = 60,
+    },
 }
 
-TECHNOLOGY {
+TECHNOLOGY{
     type = "technology",
     name = "chromium-mk04",
     icon = "__pyraworesgraphics__/graphics/technology/chromium-4.png",
@@ -66,13 +66,13 @@ TECHNOLOGY {
             {"automation-science-pack", 1},
             {"logistic-science-pack",   1},
             {"chemical-science-pack",   1},
-            {"production-science-pack", 1}
+            {"production-science-pack", 1},
         },
-        time = 60
-    }
+        time = 60,
+    },
 }
 
-TECHNOLOGY {
+TECHNOLOGY{
     type = "technology",
     name = "chromium-mk05",
     icon = "__pyraworesgraphics__/graphics/technology/chromium-5.png",
@@ -88,8 +88,8 @@ TECHNOLOGY {
             {"chemical-science-pack",   1},
             {"military-science-pack",   1},
             {"production-science-pack", 1},
-            {"utility-science-pack",    1}
+            {"utility-science-pack",    1},
         },
-        time = 60
-    }
+        time = 60,
+    },
 }

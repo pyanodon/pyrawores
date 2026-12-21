@@ -1,4 +1,4 @@
-RECIPE {
+RECIPE{
     type = "recipe",
     name = "electrolyzer-mk01",
     energy_required = 2,
@@ -11,11 +11,11 @@ RECIPE {
         {type = "item", name = "electronic-circuit",  amount = 5},
     },
     results = {
-        {type = "item", name = "electrolyzer-mk01", amount = 1}
-    }
+        {type = "item", name = "electrolyzer-mk01", amount = 1},
+    },
 }:add_unlock("electrolysis")
 
-RECIPE {
+RECIPE{
     type = "recipe",
     name = "electrolyzer-mk02",
     energy_required = 2,
@@ -28,11 +28,11 @@ RECIPE {
         {type = "item", name = "advanced-circuit",  amount = 10},
     },
     results = {
-        {type = "item", name = "electrolyzer-mk02", amount = 1}
-    }
+        {type = "item", name = "electrolyzer-mk02", amount = 1},
+    },
 }:add_unlock("machines-mk03")
 
-RECIPE {
+RECIPE{
     type = "recipe",
     name = "electrolyzer-mk03",
     energy_required = 2,
@@ -47,15 +47,15 @@ RECIPE {
         {type = "item", name = "nbti-alloy",           amount = 20},
     },
     results = {
-        {type = "item", name = "electrolyzer-mk03", amount = 1}
-    }
+        {type = "item", name = "electrolyzer-mk03", amount = 1},
+    },
 }:add_unlock("machines-mk04")
 
 if mods.pyhightech then
-    RECIPE("electrolyzer-mk03"):add_ingredient_unsafe {type = "item", name = "biopolymer", amount = 40}:add_ingredient_unsafe {type = "item", name = "carbon-nanotube", amount = 30}:add_ingredient_unsafe {type = "item", name = "graphene-roll", amount = 10}
+    RECIPE("electrolyzer-mk03"):add_ingredient_unsafe{type = "item", name = "biopolymer", amount = 40}:add_ingredient_unsafe{type = "item", name = "carbon-nanotube", amount = 30}:add_ingredient_unsafe{type = "item", name = "graphene-roll", amount = 10}
 end
 
-RECIPE {
+RECIPE{
     type = "recipe",
     name = "electrolyzer-mk04",
     energy_required = 2,
@@ -72,12 +72,12 @@ RECIPE {
         {type = "item", name = "control-unit",          amount = 5},
     },
     results = {
-        {type = "item", name = "electrolyzer-mk04", amount = 1}
-    }
+        {type = "item", name = "electrolyzer-mk04", amount = 1},
+    },
 }:add_unlock("machines-mk05")
 
 if mods.pyhightech then
-    RECIPE("electrolyzer-mk04"):replace_ingredient_unsafe("control-unit", "intelligent-unit"):add_ingredient_unsafe {type = "item", name = "superconductor-servomechanims", amount = 5}:add_ingredient_unsafe {type = "item", name = "nv-center", amount = 2}
+    RECIPE("electrolyzer-mk04"):replace_ingredient_unsafe("control-unit", "intelligent-unit"):add_ingredient_unsafe{type = "item", name = "superconductor-servomechanims", amount = 5}:add_ingredient_unsafe{type = "item", name = "nv-center", amount = 2}
 end
 
 
@@ -86,7 +86,7 @@ for i = 1, 4 do
     local icon = "__pyraworesgraphics__/graphics/icons/" .. name .. ".png"
     local icon_size = 32
 
-    ITEM {
+    ITEM{
         type = "item",
         name = name,
         icon = icon,
@@ -95,10 +95,10 @@ for i = 1, 4 do
         subgroup = "py-rawores-buildings-mk0" .. i,
         order = "d",
         place_result = name,
-        stack_size = 10
+        stack_size = 10,
     }
 
-    ENTITY {
+    ENTITY{
         type = "assembling-machine",
         name = name,
         icon = icon,
@@ -120,7 +120,7 @@ for i = 1, 4 do
             type = "electric",
             usage_priority = "secondary-input",
             emissions_per_minute = {
-                pollution = 0.06 * i
+                pollution = 0.06 * i,
             },
         },
         energy_usage = (10 * i) .. "MW",
@@ -141,8 +141,8 @@ for i = 1, 4 do
                         width = 160,
                         height = 160,
                         animation_speed = 1.5,
-                        allow_reducing_frames = true
-                    }
+                        allow_reducing_frames = true,
+                    },
                 },
             },
             animation = {
@@ -152,7 +152,7 @@ for i = 1, 4 do
                         width = 189,
                         height = 192,
                         frame_count = 1,
-                        shift = util.by_pixel(0, 0)
+                        shift = util.by_pixel(0, 0),
                     },
                     {
                         filename = "__pyraworesgraphics__/graphics/entity/electrolyzer/shadow.png",
@@ -160,9 +160,9 @@ for i = 1, 4 do
                         height = 192,
                         frame_count = 1,
                         draw_as_shadow = true,
-                        shift = util.by_pixel(94, 0)
-                    }
-                }
+                        shift = util.by_pixel(94, 0),
+                    },
+                },
             },
         },
         fluid_boxes_off_when_no_fluid_recipe = true,
@@ -173,48 +173,48 @@ for i = 1, 4 do
                 pipe_picture = py.pipe_pictures("assembling-machine-2", nil, {0.0, -0.75}, nil, nil),
                 pipe_covers = py.pipe_covers(false, true, true, true),
                 volume = 100,
-                pipe_connections = {{flow_direction = "input", position = {-2.5, -2.5}, direction = defines.direction.north}}
+                pipe_connections = {{flow_direction = "input", position = {-2.5, -2.5}, direction = defines.direction.north}},
             },
             {
                 production_type = "input",
                 pipe_picture = py.pipe_pictures("assembling-machine-2", nil, {0.0, -0.75}, nil, nil),
                 pipe_covers = py.pipe_covers(false, true, true, true),
                 volume = 100,
-                pipe_connections = {{flow_direction = "input", position = {-0.5, -2.5}, direction = defines.direction.north}}
+                pipe_connections = {{flow_direction = "input", position = {-0.5, -2.5}, direction = defines.direction.north}},
             },
             {
                 production_type = "input",
                 pipe_picture = py.pipe_pictures("assembling-machine-2", nil, {0.0, -0.75}, nil, nil),
                 pipe_covers = py.pipe_covers(false, true, true, true),
                 volume = 100,
-                pipe_connections = {{flow_direction = "input", position = {1.5, -2.5}, direction = defines.direction.north}}
+                pipe_connections = {{flow_direction = "input", position = {1.5, -2.5}, direction = defines.direction.north}},
             },
             {
                 production_type = "output",
                 pipe_picture = py.pipe_pictures("assembling-machine-2", nil, {0.0, -0.75}, nil, nil),
                 pipe_covers = py.pipe_covers(false, true, true, true),
                 volume = 100,
-                pipe_connections = {{flow_direction = "output", position = {-0.5, 2.5}, direction = defines.direction.south}}
+                pipe_connections = {{flow_direction = "output", position = {-0.5, 2.5}, direction = defines.direction.south}},
             },
             {
                 production_type = "output",
                 pipe_picture = py.pipe_pictures("assembling-machine-2", nil, {0.0, -0.75}, nil, nil),
                 pipe_covers = py.pipe_covers(false, true, true, true),
                 volume = 100,
-                pipe_connections = {{flow_direction = "output", position = {-2.5, 2.5}, direction = defines.direction.south}}
+                pipe_connections = {{flow_direction = "output", position = {-2.5, 2.5}, direction = defines.direction.south}},
             },
             {
                 production_type = "output",
                 pipe_picture = py.pipe_pictures("assembling-machine-2", nil, {0.0, -0.75}, nil, nil),
                 pipe_covers = py.pipe_covers(false, true, true, true),
                 volume = 100,
-                pipe_connections = {{flow_direction = "output", position = {1.5, 2.5}, direction = defines.direction.south}}
+                pipe_connections = {{flow_direction = "output", position = {1.5, 2.5}, direction = defines.direction.south}},
             },
         },
         impact_category = "metal",
         working_sound = {
             sound = {filename = "__pyraworesgraphics__/sounds/electrolyzer.ogg", volume = 0.8},
             idle_sound = {filename = "__pyraworesgraphics__/sounds/electrolyzer.ogg", volume = 0.3},
-        }
+        },
     }
 end

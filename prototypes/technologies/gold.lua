@@ -1,4 +1,4 @@
-TECHNOLOGY {
+TECHNOLOGY{
     type = "technology",
     name = "gold",
     icon = "__pyraworesgraphics__/graphics/technology/gold.png",
@@ -14,6 +14,6 @@ TECHNOLOGY {
             {"chemical-science-pack",   1},
             --{'production-science-pack', 1}
         },
-        time = 60
-    }
+        time = 60,
+    },
 }

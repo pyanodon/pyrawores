@@ -1,4 +1,4 @@
-RECIPE {
+RECIPE{
     type = "recipe",
     name = "sl-02",
     categories = {"hydrocyclone"}, --pyFE hydrocyclone
@@ -6,18 +6,18 @@ RECIPE {
     energy_required = 2,
     ingredients = {
         {type = "fluid", name = "sl-01", amount = 200},
-        {type = "item",  name = "lime",  amount = 4}
+        {type = "item",  name = "lime",  amount = 4},
     },
     results = {
         {type = "fluid", name = "sl-02", amount = 100},
-        {type = "fluid", name = "sl-03", amount = 100}
+        {type = "fluid", name = "sl-03", amount = 100},
     },
     main_product = "sl-02",
     subgroup = "py-rawores-lead",
-    order = "q-1"
+    order = "q-1",
 }:add_unlock("lead-mk03")
 
-FLUID {
+FLUID{
     type = "fluid",
     name = "sl-02",
     icon = "__pyraworesgraphics__/graphics/icons/sl-02.png",
@@ -28,5 +28,5 @@ FLUID {
     max_temperature = 100,
     gas_temperature = 15,
     subgroup = "py-rawores-lead",
-    order = "c"
+    order = "c",
 }

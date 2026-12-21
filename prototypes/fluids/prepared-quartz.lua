@@ -1,4 +1,4 @@
-RECIPE {
+RECIPE{
     type = "recipe",
     name = "prepared-quartz",
     categories = {"pan"}, --pyFE pan
@@ -15,11 +15,11 @@ RECIPE {
     icon = "__pyraworesgraphics__/graphics/icons/prepared-quartz.png",
     icon_size = 32,
     subgroup = "py-rawores-quartz",
-    order = "q-1"
+    order = "q-1",
 }:add_unlock("quartz-mk03")
 
 
-FLUID {
+FLUID{
     type = "fluid",
     name = "prepared-quartz",
     icon = "__pyraworesgraphics__/graphics/icons/prepared-quartz.png",
@@ -30,5 +30,5 @@ FLUID {
     max_temperature = 100,
     gas_temperature = 15,
     subgroup = "py-rawores-quartz",
-    order = "c"
+    order = "c",
 }

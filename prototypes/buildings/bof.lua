@@ -1,4 +1,4 @@
-RECIPE {
+RECIPE{
     type = "recipe",
     name = "bof-mk01",
     energy_required = 2,
@@ -11,11 +11,11 @@ RECIPE {
         {type = "item", name = "electronic-circuit", amount = 10},
     },
     results = {
-        {type = "item", name = "bof-mk01", amount = 1}
-    }
+        {type = "item", name = "bof-mk01", amount = 1},
+    },
 }:add_unlock("smelters-mk01")
 
-RECIPE {
+RECIPE{
     type = "recipe",
     name = "bof-mk02",
     energy_required = 2,
@@ -29,11 +29,11 @@ RECIPE {
         {type = "item", name = "advanced-circuit", amount = 10},
     },
     results = {
-        {type = "item", name = "bof-mk02", amount = 1}
-    }
+        {type = "item", name = "bof-mk02", amount = 1},
+    },
 }:add_unlock("smelters-mk02")
 
-RECIPE {
+RECIPE{
     type = "recipe",
     name = "bof-mk03",
     energy_required = 2,
@@ -49,15 +49,15 @@ RECIPE {
         {type = "item", name = "nbti-alloy",           amount = 20},
     },
     results = {
-        {type = "item", name = "bof-mk03", amount = 1}
-    }
+        {type = "item", name = "bof-mk03", amount = 1},
+    },
 }:add_unlock("smelters-mk03")
 
 if mods.pyhightech then
-    RECIPE("bof-mk03"):add_ingredient_unsafe {type = "item", name = "heavy-fermion", amount = 20}:add_ingredient_unsafe {type = "item", name = "carbon-aerogel", amount = 20}:add_ingredient_unsafe {type = "item", name = "graphene-roll", amount = 15}
+    RECIPE("bof-mk03"):add_ingredient_unsafe{type = "item", name = "heavy-fermion", amount = 20}:add_ingredient_unsafe{type = "item", name = "carbon-aerogel", amount = 20}:add_ingredient_unsafe{type = "item", name = "graphene-roll", amount = 15}
 end
 
-RECIPE {
+RECIPE{
     type = "recipe",
     name = "bof-mk04",
     energy_required = 2,
@@ -75,12 +75,12 @@ RECIPE {
         {type = "item", name = "control-unit",          amount = 5},
     },
     results = {
-        {type = "item", name = "bof-mk04", amount = 1}
-    }
+        {type = "item", name = "bof-mk04", amount = 1},
+    },
 }:add_unlock("smelters-mk04")
 
 if mods.pyhightech then
-    RECIPE("bof-mk04"):replace_ingredient_unsafe("control-unit", "intelligent-unit"):add_ingredient_unsafe {type = "item", name = "superconductor-servomechanims", amount = 5}:add_ingredient_unsafe {type = "item", name = "harmonic-absorber", amount = 10}
+    RECIPE("bof-mk04"):replace_ingredient_unsafe("control-unit", "intelligent-unit"):add_ingredient_unsafe{type = "item", name = "superconductor-servomechanims", amount = 5}:add_ingredient_unsafe{type = "item", name = "harmonic-absorber", amount = 10}
 end
 
 for i = 1, 4 do
@@ -88,7 +88,7 @@ for i = 1, 4 do
     local icon = "__pyraworesgraphics__/graphics/icons/" .. name .. ".png"
     local icon_size = 32
 
-    ITEM {
+    ITEM{
         type = "item",
         name = name,
         icon = icon,
@@ -97,10 +97,10 @@ for i = 1, 4 do
         subgroup = "py-rawores-buildings-mk0" .. i,
         order = "a",
         place_result = name,
-        stack_size = 10
+        stack_size = 10,
     }
 
-    ENTITY {
+    ENTITY{
         type = "assembling-machine",
         name = name,
         icon = icon,
@@ -131,7 +131,7 @@ for i = 1, 4 do
             fuel_inventory_size = 1,
             burnt_inventory_size = 1,
             emissions_per_minute = {
-                pollution = 0.12 * i
+                pollution = 0.12 * i,
             },
             smoke = {
                 {
@@ -143,7 +143,7 @@ for i = 1, 4 do
                     frequency = 90,
                     starting_vertical_speed = 0.05,
                     vertical_speed_slowdown = 1,
-                    starting_frame_deviation = 60
+                    starting_frame_deviation = 60,
                 },
             },
         },
@@ -164,8 +164,8 @@ for i = 1, 4 do
                         line_length = 6,
                         width = 128,
                         height = 160,
-                        animation_speed = 1.0
-                    }
+                        animation_speed = 1.0,
+                    },
                 },
                 {
                     fadeout = true,
@@ -182,8 +182,8 @@ for i = 1, 4 do
                         width = 128,
                         height = 160,
                         draw_as_glow = true,
-                        animation_speed = 1.0
-                    }
+                        animation_speed = 1.0,
+                    },
                 },
             },
             animation = {
@@ -193,9 +193,9 @@ for i = 1, 4 do
                         width = 256,
                         height = 288,
                         frame_count = 1,
-                        shift = util.by_pixel(17, -32)
+                        shift = util.by_pixel(17, -32),
                     },
-                }
+                },
             },
         },
         fluid_boxes_off_when_no_fluid_recipe = true,
@@ -206,48 +206,48 @@ for i = 1, 4 do
                 pipe_picture = py.pipe_pictures("assembling-machine-2", nil, {0.0, -0.75}, nil, nil),
                 pipe_covers = py.pipe_covers(false, true, true, true),
                 volume = 100,
-                pipe_connections = {{flow_direction = "input", position = {3.0, -3.0}, direction = defines.direction.north}}
+                pipe_connections = {{flow_direction = "input", position = {3.0, -3.0}, direction = defines.direction.north}},
             },
             {
                 production_type = "input",
                 pipe_picture = py.pipe_pictures("assembling-machine-2", nil, {0.0, -0.75}, nil, nil),
                 pipe_covers = py.pipe_covers(false, true, true, true),
                 volume = 100,
-                pipe_connections = {{flow_direction = "input", position = {1.0, -3.0}, direction = defines.direction.north}}
+                pipe_connections = {{flow_direction = "input", position = {1.0, -3.0}, direction = defines.direction.north}},
             },
             {
                 production_type = "input",
                 pipe_picture = py.pipe_pictures("assembling-machine-2", nil, {0.0, -0.75}, nil, nil),
                 pipe_covers = py.pipe_covers(false, true, true, true),
                 volume = 100,
-                pipe_connections = {{flow_direction = "input", position = {-1.0, -3.0}, direction = defines.direction.north}}
+                pipe_connections = {{flow_direction = "input", position = {-1.0, -3.0}, direction = defines.direction.north}},
             },
             {
                 production_type = "input",
                 pipe_picture = py.pipe_pictures("assembling-machine-2", nil, {0.0, -0.75}, nil, nil),
                 pipe_covers = py.pipe_covers(false, true, true, true),
                 volume = 100,
-                pipe_connections = {{flow_direction = "input", position = {-3.0, -3.0}, direction = defines.direction.north}}
+                pipe_connections = {{flow_direction = "input", position = {-3.0, -3.0}, direction = defines.direction.north}},
             },
             {
                 production_type = "output",
                 pipe_picture = py.pipe_pictures("assembling-machine-2", nil, {0.0, -0.75}, nil, nil),
                 pipe_covers = py.pipe_covers(false, true, true, true),
                 volume = 100,
-                pipe_connections = {{flow_direction = "output", position = {1.0, 3.0}, direction = defines.direction.south}}
+                pipe_connections = {{flow_direction = "output", position = {1.0, 3.0}, direction = defines.direction.south}},
             },
             {
                 production_type = "output",
                 pipe_picture = py.pipe_pictures("assembling-machine-2", nil, {0.0, -0.75}, nil, nil),
                 pipe_covers = py.pipe_covers(false, true, true, true),
                 volume = 100,
-                pipe_connections = {{flow_direction = "output", position = {-1.0, 3.0}, direction = defines.direction.south}}
+                pipe_connections = {{flow_direction = "output", position = {-1.0, 3.0}, direction = defines.direction.south}},
             },
         },
         impact_category = "metal",
         working_sound = {
             sound = {filename = "__pyraworesgraphics__/sounds/bof.ogg", volume = 0.8},
             idle_sound = {filename = "__pyraworesgraphics__/sounds/bof.ogg", volume = 0.02},
-        }
+        },
     }
 end

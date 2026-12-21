@@ -1,4 +1,4 @@
-RECIPE {
+RECIPE{
     type = "recipe",
     name = "u-pulp-01",
     categories = {"leaching"},
@@ -7,17 +7,17 @@ RECIPE {
     ingredients = {
         {type = "item",  name = "powdered-u",    amount = 1},
         {type = "fluid", name = "steam",         amount = 300},
-        {type = "fluid", name = "sulfuric-acid", amount = 50}
+        {type = "fluid", name = "sulfuric-acid", amount = 50},
     },
     results = {
-        {type = "fluid", name = "u-pulp-01", amount = 100}
+        {type = "fluid", name = "u-pulp-01", amount = 100},
     },
     main_product = "u-pulp-01",
     subgroup = "py-rawores-uranium",
-    order = "q-2"
+    order = "q-2",
 }:add_unlock("uranium-mk01")
 
-RECIPE {
+RECIPE{
     type = "recipe",
     name = "u235-pulp-01",
     categories = {"leaching"},
@@ -26,17 +26,17 @@ RECIPE {
     ingredients = {
         {type = "item",  name = "uranium-235",   amount = 10},
         {type = "fluid", name = "steam",         amount = 300},
-        {type = "fluid", name = "sulfuric-acid", amount = 50}
+        {type = "fluid", name = "sulfuric-acid", amount = 50},
     },
     results = {
-        {type = "fluid", name = "u-pulp-01", amount = 100}
+        {type = "fluid", name = "u-pulp-01", amount = 100},
     },
     main_product = "u-pulp-01",
     subgroup = "py-rawores-uranium",
-    order = "q-3"
+    order = "q-3",
 }:add_unlock("kovarex-enrichment-process")
 
-FLUID {
+FLUID{
     type = "fluid",
     name = "u-pulp-01",
     icon = "__pyraworesgraphics__/graphics/icons/u-pulp-01.png",
@@ -47,5 +47,5 @@ FLUID {
     max_temperature = 100,
     gas_temperature = 15,
     subgroup = "py-rawores-uranium",
-    order = "c"
+    order = "c",
 }

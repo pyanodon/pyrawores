@@ -1,4 +1,4 @@
-FLUID {
+FLUID{
     type = "fluid",
     name = "molten-steel",
     icon = "__pyraworesgraphics__/graphics/icons/molten-steel.png",
@@ -9,5 +9,5 @@ FLUID {
     max_temperature = 100,
     gas_temperature = 15,
     subgroup = "py-rawores-iron-alloys",
-    order = "c"
+    order = "c",
 }

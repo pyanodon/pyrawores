@@ -1,4 +1,4 @@
-RECIPE {
+RECIPE{
     type = "recipe",
     name = "scrubber-mk01",
     energy_required = 2,
@@ -10,11 +10,11 @@ RECIPE {
         {type = "item", name = "electronic-circuit",  amount = 15},
     },
     results = {
-        {type = "item", name = "scrubber-mk01", amount = 1}
-    }
+        {type = "item", name = "scrubber-mk01", amount = 1},
+    },
 }:add_unlock("machines-mk01")
 
-RECIPE {
+RECIPE{
     type = "recipe",
     name = "scrubber-mk02",
     energy_required = 2,
@@ -28,11 +28,11 @@ RECIPE {
         {type = "item", name = "advanced-circuit", amount = 10},
     },
     results = {
-        {type = "item", name = "scrubber-mk02", amount = 1}
-    }
+        {type = "item", name = "scrubber-mk02", amount = 1},
+    },
 }:add_unlock("machines-mk03")
 
-RECIPE {
+RECIPE{
     type = "recipe",
     name = "scrubber-mk03",
     energy_required = 2,
@@ -46,18 +46,18 @@ RECIPE {
         {type = "item", name = "processing-unit",      amount = 10},
         {type = "item", name = "nbti-alloy",           amount = 15},
         {type = "item", name = "boron-carbide",        amount = 20},
-        {type = "item", name = "py-heat-exchanger",    amount = 1}
+        {type = "item", name = "py-heat-exchanger",    amount = 1},
     },
     results = {
-        {type = "item", name = "scrubber-mk03", amount = 1}
-    }
+        {type = "item", name = "scrubber-mk03", amount = 1},
+    },
 }:add_unlock("machines-mk04")
 
 if mods.pyhightech then
-    RECIPE("scrubber-mk03"):add_ingredient_unsafe {type = "item", name = "heavy-fermion", amount = 20}:add_ingredient_unsafe {type = "item", name = "superconductor", amount = 10}
+    RECIPE("scrubber-mk03"):add_ingredient_unsafe{type = "item", name = "heavy-fermion", amount = 20}:add_ingredient_unsafe{type = "item", name = "superconductor", amount = 10}
 end
 
-RECIPE {
+RECIPE{
     type = "recipe",
     name = "scrubber-mk04",
     energy_required = 2,
@@ -73,12 +73,12 @@ RECIPE {
         {type = "item", name = "control-unit",          amount = 5},
     },
     results = {
-        {type = "item", name = "scrubber-mk04", amount = 1}
-    }
+        {type = "item", name = "scrubber-mk04", amount = 1},
+    },
 }:add_unlock("machines-mk05")
 
 if mods.pyhightech then
-    RECIPE("scrubber-mk04"):replace_ingredient_unsafe("control-unit", "intelligent-unit"):add_ingredient_unsafe {type = "item", name = "superconductor-servomechanims", amount = 5}:add_ingredient_unsafe {type = "item", name = "harmonic-absorber", amount = 10}
+    RECIPE("scrubber-mk04"):replace_ingredient_unsafe("control-unit", "intelligent-unit"):add_ingredient_unsafe{type = "item", name = "superconductor-servomechanims", amount = 5}:add_ingredient_unsafe{type = "item", name = "harmonic-absorber", amount = 10}
 end
 
 for i = 1, 4 do
@@ -86,7 +86,7 @@ for i = 1, 4 do
     local icon = "__pyraworesgraphics__/graphics/icons/" .. name .. ".png"
     local icon_size = 32
 
-    ITEM {
+    ITEM{
         type = "item",
         name = name,
         icon = icon,
@@ -95,10 +95,10 @@ for i = 1, 4 do
         subgroup = "py-rawores-buildings-mk0" .. i,
         order = "g",
         place_result = name,
-        stack_size = 10
+        stack_size = 10,
     }
 
-    ENTITY {
+    ENTITY{
         type = "assembling-machine",
         name = name,
         icon = icon,
@@ -120,7 +120,7 @@ for i = 1, 4 do
             type = "electric",
             usage_priority = "secondary-input",
             emissions_per_minute = {
-                pollution = 0.06 * i
+                pollution = 0.06 * i,
             },
         },
         energy_usage = (300 * i) .. "kW",
@@ -136,7 +136,7 @@ for i = 1, 4 do
                         frame_count = 50,
                         animation_speed = 1,
                         shift = util.by_pixel(0, -47),
-                        allow_reducing_frames = true
+                        allow_reducing_frames = true,
                     },
                     {
                         filename = "__pyraworesgraphics__/graphics/entity/scrubber/sh.png",
@@ -147,9 +147,9 @@ for i = 1, 4 do
                         animation_speed = 1,
                         draw_as_shadow = true,
                         shift = util.by_pixel(64, 16),
-                        allow_reducing_frames = true
-                    }
-                }
+                        allow_reducing_frames = true,
+                    },
+                },
             },
         },
         fluid_boxes_off_when_no_fluid_recipe = true,
@@ -160,48 +160,48 @@ for i = 1, 4 do
                 pipe_picture = py.pipe_pictures("assembling-machine-2", nil, {0.0, -0.75}, nil, nil),
                 pipe_covers = py.pipe_covers(false, true, true, true),
                 volume = 100,
-                pipe_connections = {{flow_direction = "input", position = {-2.0, -3.0}, direction = defines.direction.north}}
+                pipe_connections = {{flow_direction = "input", position = {-2.0, -3.0}, direction = defines.direction.north}},
             },
             {
                 production_type = "input",
                 pipe_picture = py.pipe_pictures("assembling-machine-2", nil, {0.0, -0.75}, nil, nil),
                 pipe_covers = py.pipe_covers(false, true, true, true),
                 volume = 100,
-                pipe_connections = {{flow_direction = "input", position = {0.0, -3.0}, direction = defines.direction.north}}
+                pipe_connections = {{flow_direction = "input", position = {0.0, -3.0}, direction = defines.direction.north}},
             },
             {
                 production_type = "input",
                 pipe_picture = py.pipe_pictures("assembling-machine-2", nil, {0.0, -0.75}, nil, nil),
                 pipe_covers = py.pipe_covers(false, true, true, true),
                 volume = 100,
-                pipe_connections = {{flow_direction = "input", position = {2.0, -3.0}, direction = defines.direction.north}}
+                pipe_connections = {{flow_direction = "input", position = {2.0, -3.0}, direction = defines.direction.north}},
             },
             {
                 production_type = "output",
                 pipe_picture = py.pipe_pictures("assembling-machine-2", nil, {0.0, -0.75}, nil, nil),
                 pipe_covers = py.pipe_covers(false, true, true, true),
                 volume = 100,
-                pipe_connections = {{flow_direction = "output", position = {0.0, 3.0}, direction = defines.direction.south}}
+                pipe_connections = {{flow_direction = "output", position = {0.0, 3.0}, direction = defines.direction.south}},
             },
             {
                 production_type = "output",
                 pipe_picture = py.pipe_pictures("assembling-machine-2", nil, {0.0, -0.75}, nil, nil),
                 pipe_covers = py.pipe_covers(false, true, true, true),
                 volume = 100,
-                pipe_connections = {{flow_direction = "output", position = {-2.0, 3.0}, direction = defines.direction.south}}
+                pipe_connections = {{flow_direction = "output", position = {-2.0, 3.0}, direction = defines.direction.south}},
             },
             {
                 production_type = "output",
                 pipe_picture = py.pipe_pictures("assembling-machine-2", nil, {0.0, -0.75}, nil, nil),
                 pipe_covers = py.pipe_covers(false, true, true, true),
                 volume = 100,
-                pipe_connections = {{flow_direction = "output", position = {2.0, 3.0}, direction = defines.direction.south}}
+                pipe_connections = {{flow_direction = "output", position = {2.0, 3.0}, direction = defines.direction.south}},
             },
         },
         impact_category = "metal",
         working_sound = {
             sound = {filename = "__pyraworesgraphics__/sounds/scrubber.ogg", volume = 2.0},
             idle_sound = {filename = "__pyraworesgraphics__/sounds/scrubber.ogg", volume = 0.3},
-        }
+        },
     }
 end

@@ -1,4 +1,4 @@
-TECHNOLOGY {
+TECHNOLOGY{
     type = "technology",
     name = "coal-mk01",
     icon = "__pyraworesgraphics__/graphics/technology/coal-1.png",
@@ -11,11 +11,11 @@ TECHNOLOGY {
         ingredients = {
             {"automation-science-pack", 1},
         },
-        time = 45
-    }
+        time = 45,
+    },
 }
 
-TECHNOLOGY {
+TECHNOLOGY{
     type = "technology",
     name = "coal-mk02",
     icon = "__pyraworesgraphics__/graphics/technology/coal-2.png",
@@ -27,13 +27,13 @@ TECHNOLOGY {
         count = 100,
         ingredients = {
             {"automation-science-pack", 1},
-            {"logistic-science-pack",   1}
+            {"logistic-science-pack",   1},
         },
-        time = 45
-    }
+        time = 45,
+    },
 }
 
-TECHNOLOGY {
+TECHNOLOGY{
     type = "technology",
     name = "coal-mk03",
     icon = "__pyraworesgraphics__/graphics/technology/coal-3.png",
@@ -46,13 +46,13 @@ TECHNOLOGY {
         ingredients = {
             {"automation-science-pack", 1},
             {"logistic-science-pack",   1},
-            {"chemical-science-pack",   1}
+            {"chemical-science-pack",   1},
         },
-        time = 60
-    }
+        time = 60,
+    },
 }
 
-TECHNOLOGY {
+TECHNOLOGY{
     type = "technology",
     name = "coal-mk04",
     icon = "__pyraworesgraphics__/graphics/technology/coal-4.png",
@@ -68,8 +68,8 @@ TECHNOLOGY {
             {"chemical-science-pack",   1},
             {"military-science-pack",   1},
             {"production-science-pack", 1},
-            {"utility-science-pack",    1}
+            {"utility-science-pack",    1},
         },
-        time = 60
-    }
+        time = 60,
+    },
 }

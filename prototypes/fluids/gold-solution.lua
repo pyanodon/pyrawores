@@ -1,4 +1,4 @@
-RECIPE {
+RECIPE{
     type = "recipe",
     name = "gold-solution",
     categories = {"wet-scrubber"},
@@ -7,21 +7,21 @@ RECIPE {
     ingredients = {
         {type = "item",  name = "gold-precipitate-2", amount = 1},
         {type = "item",  name = "coal-dust",          amount = 10},
-        {type = "fluid", name = "water",              amount = 200} --pyht ammonia
+        {type = "fluid", name = "water",              amount = 200}, --pyht ammonia
     },
     results = {
-        {type = "fluid", name = "gold-solution", amount = 100}
+        {type = "fluid", name = "gold-solution", amount = 100},
     },
     main_product = "gold-solution",
     subgroup = "py-rawores-gold",
-    order = "q-2"
+    order = "q-2",
 }:add_unlock("gold")
 
 if mods.pyhightech then
     RECIPE("gold-solution"):replace_ingredient_unsafe("water", {type = "fluid", name = "ammonia", amount = 200})
 end
 
-FLUID {
+FLUID{
     type = "fluid",
     name = "gold-solution",
     icon = "__pyraworesgraphics__/graphics/icons/gold-solution.png",
@@ -32,5 +32,5 @@ FLUID {
     max_temperature = 100,
     gas_temperature = 15,
     subgroup = "py-rawores-gold",
-    order = "c"
+    order = "c",
 }

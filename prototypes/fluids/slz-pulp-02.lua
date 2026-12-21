@@ -1,4 +1,4 @@
-RECIPE {
+RECIPE{
     type = "recipe",
     name = "slz-pulp-02",
     categories = {"leaching"},
@@ -14,11 +14,11 @@ RECIPE {
     },
     main_product = "slz-pulp-02",
     subgroup = "py-rawores-lead",
-    order = "q-1"
+    order = "q-1",
 }:add_unlock("lead-mk03")
 
 
-FLUID {
+FLUID{
     type = "fluid",
     name = "slz-pulp-02",
     icon = "__pyraworesgraphics__/graphics/icons/slz-pulp-02.png",
@@ -29,5 +29,5 @@ FLUID {
     max_temperature = 100,
     gas_temperature = 15,
     subgroup = "py-rawores-lead",
-    order = "c"
+    order = "c",
 }

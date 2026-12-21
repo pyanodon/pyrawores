@@ -1,4 +1,4 @@
-RECIPE {
+RECIPE{
     type = "recipe",
     name = "zinc-mine",
     energy_required = 2,
@@ -9,18 +9,18 @@ RECIPE {
         {type = "item", name = "stainless-steel",        amount = 50},
         {type = "item", name = "nexelit-plate",          amount = 50},
         {type = "item", name = "zinc-plate",             amount = 50},
-        {type = "item", name = "advanced-circuit",       amount = 30} --add mo plates, vanadium
+        {type = "item", name = "advanced-circuit",       amount = 30}, --add mo plates, vanadium
     },
     results = {
-        {type = "item", name = "zinc-mine", amount = 1}
-    }
+        {type = "item", name = "zinc-mine", amount = 1},
+    },
 }:add_unlock("big-mines")
 
 if mods.pyhightech then
-    RECIPE("zinc-mine"):add_ingredient_unsafe {type = "item", name = "graphene-roll", amount = 5}
+    RECIPE("zinc-mine"):add_ingredient_unsafe{type = "item", name = "graphene-roll", amount = 5}
 end
 
-ITEM {
+ITEM{
     type = "item",
     name = "zinc-mine",
     icon = "__pyraworesgraphics__/graphics/icons/mega-zinc.png",
@@ -29,10 +29,10 @@ ITEM {
     subgroup = "py-rawores-mines",
     order = "a",
     place_result = "zinc-mine",
-    stack_size = 10
+    stack_size = 10,
 }
 
-ENTITY {
+ENTITY{
     type = "mining-drill",
     name = "zinc-mine",
     icon = "__pyraworesgraphics__/graphics/icons/mega-zinc.png",
@@ -63,7 +63,7 @@ ENTITY {
         effectivity = 1,
         fuel_inventory_size = 1,
         emissions_per_minute = {
-            pollution = 0.06
+            pollution = 0.06,
         },
     },
 
@@ -73,7 +73,7 @@ ENTITY {
     radius_visualisation_picture = {
         filename = "__base__/graphics/entity/electric-mining-drill/electric-mining-drill-radius-visualization.png",
         width = 12,
-        height = 12
+        height = 12,
     },
     circuit_connector = circuit_connector_definitions["zinc-mine"],
     circuit_wire_max_distance = _G.default_circuit_wire_max_distance,
@@ -88,7 +88,7 @@ ENTITY {
                     frame_count = 100,
                     animation_speed = 0.2,
                     shift = util.by_pixel(-128, 0),
-                    allow_reducing_frames = true
+                    allow_reducing_frames = true,
                 },
                 {
                     filename = "__pyraworesgraphics__/graphics/entity/big-mines/zinc-mine/i2.png",
@@ -98,7 +98,7 @@ ENTITY {
                     frame_count = 100,
                     animation_speed = 0.2,
                     shift = util.by_pixel(-32, 0),
-                    allow_reducing_frames = true
+                    allow_reducing_frames = true,
                 },
                 {
                     filename = "__pyraworesgraphics__/graphics/entity/big-mines/zinc-mine/i3.png",
@@ -108,7 +108,7 @@ ENTITY {
                     frame_count = 100,
                     animation_speed = 0.2,
                     shift = util.by_pixel(64, 0),
-                    allow_reducing_frames = true
+                    allow_reducing_frames = true,
                 },
                 {
                     filename = "__pyraworesgraphics__/graphics/entity/big-mines/zinc-mine/i4.png",
@@ -118,14 +118,14 @@ ENTITY {
                     frame_count = 100,
                     animation_speed = 0.2,
                     shift = util.by_pixel(146, 0),
-                    allow_reducing_frames = true
+                    allow_reducing_frames = true,
                 },
-            }
+            },
         },
     },
     impact_category = "metal-large",
     working_sound = {
         sound = {filename = "__pyraworesgraphics__/sounds/zinc-mine.ogg", volume = 1.0},
         idle_sound = {filename = "__pyraworesgraphics__/sounds/zinc-mine.ogg", volume = 0.3},
-    }
+    },
 }

@@ -1,4 +1,4 @@
-RECIPE {
+RECIPE{
     type = "recipe",
     name = "ti-pulp-04",
     categories = {"thickener"}, --pyfe thickener
@@ -14,11 +14,11 @@ RECIPE {
     },
     main_product = "ti-pulp-04",
     subgroup = "py-rawores-titanium",
-    order = "q-2"
+    order = "q-2",
 }:add_unlock("titanium-mk03")
 
 
-FLUID {
+FLUID{
     type = "fluid",
     name = "ti-pulp-04",
     icon = "__pyraworesgraphics__/graphics/icons/ti-pulp-04.png",
@@ -29,5 +29,5 @@ FLUID {
     max_temperature = 100,
     gas_temperature = 15,
     subgroup = "py-rawores-titanium",
-    order = "c"
+    order = "c",
 }

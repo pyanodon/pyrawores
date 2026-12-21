@@ -1,4 +1,4 @@
-RECIPE {
+RECIPE{
     type = "recipe",
     name = "nickel-pulp-04",
     categories = {"flotation"},
@@ -10,16 +10,16 @@ RECIPE {
         {type = "fluid", name = "aerofloat-15",   amount = 50},
     },
     results = {
-        {type = "fluid", name = "nickel-pulp-04",    amount = 100},
-        {type = "fluid", name = "tailings", amount = 50},
+        {type = "fluid", name = "nickel-pulp-04", amount = 100},
+        {type = "fluid", name = "tailings",       amount = 50},
     },
     main_product = "nickel-pulp-04",
     subgroup = "py-rawores-nickel",
-    order = "q-2"
+    order = "q-2",
 }:add_unlock("nickel-mk03")
 
 
-FLUID {
+FLUID{
     type = "fluid",
     name = "nickel-pulp-04",
     icon = "__pyraworesgraphics__/graphics/icons/nickel-pulp-04.png",
@@ -30,5 +30,5 @@ FLUID {
     max_temperature = 100,
     gas_temperature = 15,
     subgroup = "py-rawores-nickel",
-    order = "c"
+    order = "c",
 }

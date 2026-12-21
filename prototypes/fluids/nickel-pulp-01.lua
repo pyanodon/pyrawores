@@ -1,4 +1,4 @@
-RECIPE {
+RECIPE{
     type = "recipe",
     name = "nickel-pulp-01",
     categories = {"agitator"}, --pyfe agitator
@@ -14,11 +14,11 @@ RECIPE {
     },
     main_product = "nickel-pulp-01",
     subgroup = "py-rawores-nickel",
-    order = "q-2"
+    order = "q-2",
 }:add_unlock("nickel-mk03")
 
 
-FLUID {
+FLUID{
     type = "fluid",
     name = "nickel-pulp-01",
     icon = "__pyraworesgraphics__/graphics/icons/nickel-pulp-01.png",
@@ -29,5 +29,5 @@ FLUID {
     max_temperature = 100,
     gas_temperature = 15,
     subgroup = "py-rawores-nickel",
-    order = "c"
+    order = "c",
 }

@@ -1,4 +1,4 @@
-RECIPE {
+RECIPE{
     type = "recipe",
     name = "nexelit-pulp-01",
     categories = {"pan"}, --pyfe pan
@@ -12,14 +12,14 @@ RECIPE {
         --pyfe sodium chlorate
     },
     results = {
-        {type = "fluid", name = "nexelit-pulp-01", amount = 100}
+        {type = "fluid", name = "nexelit-pulp-01", amount = 100},
     },
     main_product = "nexelit-pulp-01",
     subgroup = "py-rawores-nexelit",
-    order = "q-2"
+    order = "q-2",
 }:add_unlock("nexelit-mk03")
 
-FLUID {
+FLUID{
     type = "fluid",
     name = "nexelit-pulp-01",
     icon = "__pyraworesgraphics__/graphics/icons/nexelit-pulp-01.png",
@@ -30,5 +30,5 @@ FLUID {
     max_temperature = 100,
     gas_temperature = 15,
     subgroup = "py-rawores-nexelit",
-    order = "c"
+    order = "c",
 }

@@ -1,6 +1,6 @@
 local sounds = require "__base__/prototypes/entity/sounds"
 
-RECIPE {
+RECIPE{
     type = "recipe",
     name = "py-construction-robot-mk02",
     energy_required = 10,
@@ -16,15 +16,15 @@ RECIPE {
         {type = "fluid", name = "lubricant",                  amount = 100},
     },
     results = {
-        {type = "item", name = "py-construction-robot-mk02", amount = 1}
-    }
+        {type = "item", name = "py-construction-robot-mk02", amount = 1},
+    },
 }:add_unlock("robotics")
 
 if mods.pyhightech then
-    RECIPE("py-construction-robot-mk02"):add_ingredient_unsafe {type = "item", name = "nexelit-battery", amount = 1}
+    RECIPE("py-construction-robot-mk02"):add_ingredient_unsafe{type = "item", name = "nexelit-battery", amount = 1}
 end
 
-ITEM {
+ITEM{
     type = "item",
     name = "py-construction-robot-mk02",
     icon = "__pyraworesgraphics__/graphics/icons/py-construction-robot-02.png",
@@ -33,7 +33,7 @@ ITEM {
     subgroup = "py-unsorted",
     order = "b",
     place_result = "py-construction-robot-mk02",
-    stack_size = 50
+    stack_size = 50,
 }:subgroup_order("py-robots", "d")
 
 local shadow = {
@@ -46,10 +46,10 @@ local shadow = {
     shift = util.by_pixel(33.5, 18.75),
     draw_as_shadow = true,
     direction_count = 16,
-    scale = 0.5
+    scale = 0.5,
 }
 
-ENTITY {
+ENTITY{
     type = "construction-robot",
     tall = true,
     name = "py-construction-robot-mk02",
@@ -79,7 +79,7 @@ ENTITY {
         frame_count = 1,
         shift = util.by_pixel(0, -4.5),
         direction_count = 16,
-        scale = 0.5
+        scale = 0.5,
     },
     in_motion = {
         filename = "__pyraworesgraphics__/graphics/entity/construction-robot/01.png",
@@ -91,7 +91,7 @@ ENTITY {
         shift = util.by_pixel(0, -4.5),
         direction_count = 16,
         y = 128,
-        scale = 0.5
+        scale = 0.5,
     },
     working = {
         filename = "__pyraworesgraphics__/graphics/entity/construction-robot/02.png",
@@ -103,7 +103,7 @@ ENTITY {
         shift = util.by_pixel(0, -4.5),
         direction_count = 16,
         animation_speed = 0.3,
-        scale = 0.5
+        scale = 0.5,
     },
     smoke = {
         filename = "__base__/graphics/entity/smoke-construction/smoke-01.png",
@@ -112,7 +112,7 @@ ENTITY {
         frame_count = 19,
         line_length = 19,
         shift = {0.078125, -0.15625},
-        animation_speed = 0.3
+        animation_speed = 0.3,
     },
     sparks = {
         {
@@ -123,7 +123,7 @@ ENTITY {
             line_length = 19,
             shift = {-0.109375, 0.3125},
             tint = {r = 1.0, g = 0.9, b = 0.0, a = 1.0},
-            animation_speed = 0.3
+            animation_speed = 0.3,
         },
         {
             filename = "__base__/graphics/entity/sparks/sparks-02.png",
@@ -133,7 +133,7 @@ ENTITY {
             line_length = 19,
             shift = {0.03125, 0.125},
             tint = {r = 1.0, g = 0.9, b = 0.0, a = 1.0},
-            animation_speed = 0.3
+            animation_speed = 0.3,
         },
         {
             filename = "__base__/graphics/entity/sparks/sparks-03.png",
@@ -143,7 +143,7 @@ ENTITY {
             line_length = 19,
             shift = {-0.0625, 0.203125},
             tint = {r = 1.0, g = 0.9, b = 0.0, a = 1.0},
-            animation_speed = 0.3
+            animation_speed = 0.3,
         },
         {
             filename = "__base__/graphics/entity/sparks/sparks-04.png",
@@ -153,7 +153,7 @@ ENTITY {
             line_length = 19,
             shift = {-0.0625, 0.234375},
             tint = {r = 1.0, g = 0.9, b = 0.0, a = 1.0},
-            animation_speed = 0.3
+            animation_speed = 0.3,
         },
         {
             filename = "__base__/graphics/entity/sparks/sparks-05.png",
@@ -163,7 +163,7 @@ ENTITY {
             line_length = 19,
             shift = {-0.109375, 0.171875},
             tint = {r = 1.0, g = 0.9, b = 0.0, a = 1.0},
-            animation_speed = 0.3
+            animation_speed = 0.3,
         },
         {
             filename = "__base__/graphics/entity/sparks/sparks-06.png",
@@ -173,8 +173,8 @@ ENTITY {
             line_length = 19,
             shift = {0.03125, 0.3125},
             tint = {r = 1.0, g = 0.9, b = 0.0, a = 1.0},
-            animation_speed = 0.3
-        }
+            animation_speed = 0.3,
+        },
     },
     shadow_idle = shadow,
     shadow_in_motion = shadow,
@@ -189,8 +189,8 @@ ENTITY {
         shift = util.by_pixel(33.5, 18.75),
         draw_as_shadow = true,
         direction_count = 16,
-        scale = 0.5
+        scale = 0.5,
     },
     working_sound = sounds.construction_robot(0.5),
-    construction_vector = {0.30, 0.22}
+    construction_vector = {0.30, 0.22},
 }

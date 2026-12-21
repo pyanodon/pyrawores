@@ -1,4 +1,4 @@
-RECIPE {
+RECIPE{
     type = "recipe",
     name = "iron-pulp-06",
     categories = {"flotation"},
@@ -12,14 +12,14 @@ RECIPE {
     results = {
         {type = "fluid", name = "iron-pulp-06", amount = 100},
         {type = "fluid", name = "tailings",     amount = 100},
-        {type = "fluid", name = "iron-pulp-02", amount = 50}
+        {type = "fluid", name = "iron-pulp-02", amount = 50},
     },
     main_product = "iron-pulp-06",
     subgroup = "py-rawores-iron",
-    order = "q-2"
+    order = "q-2",
 }:add_unlock("iron-mk03")
 
-FLUID {
+FLUID{
     type = "fluid",
     name = "iron-pulp-06",
     icon = "__pyraworesgraphics__/graphics/icons/iron-pulp-06.png",
@@ -30,5 +30,5 @@ FLUID {
     max_temperature = 100,
     gas_temperature = 15,
     subgroup = "py-rawores-iron",
-    order = "c"
+    order = "c",
 }

@@ -1,4 +1,4 @@
-FLUID {
+FLUID{
     type = "fluid",
     name = "molten-super-steel",
     icon = "__pyraworesgraphics__/graphics/icons/molten-super-steel.png",
@@ -9,10 +9,10 @@ FLUID {
     max_temperature = 100,
     gas_temperature = 15,
     subgroup = "py-rawores-iron-alloys",
-    order = "c"
+    order = "c",
 }
 
-FLUID {
+FLUID{
     type = "fluid",
     name = "molten-super-steel-p1",
     icon = "__pyraworesgraphics__/graphics/icons/molten-super-steel-p1.png",
@@ -23,10 +23,10 @@ FLUID {
     max_temperature = 100,
     gas_temperature = 15,
     subgroup = "py-rawores-iron-alloys",
-    order = "c"
+    order = "c",
 }
 
-FLUID {
+FLUID{
     type = "fluid",
     name = "molten-super-steel-p2",
     icon = "__pyraworesgraphics__/graphics/icons/molten-super-steel-p2.png",
@@ -37,5 +37,5 @@ FLUID {
     max_temperature = 100,
     gas_temperature = 15,
     subgroup = "py-rawores-iron-alloys",
-    order = "c"
+    order = "c",
 }

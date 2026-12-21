@@ -1,4 +1,4 @@
-RECIPE {
+RECIPE{
     type = "recipe",
     name = "u-rich-pulp",
     categories = {"agitator"}, --agitator
@@ -14,11 +14,11 @@ RECIPE {
     },
     main_product = "u-rich-pulp",
     subgroup = "py-rawores-uranium",
-    order = "q-2"
+    order = "q-2",
 }:add_unlock("uranium-mk02")
 
 
-FLUID {
+FLUID{
     type = "fluid",
     name = "u-rich-pulp",
     icon = "__pyraworesgraphics__/graphics/icons/u-rich-pulp.png",
@@ -29,5 +29,5 @@ FLUID {
     max_temperature = 100,
     gas_temperature = 15,
     subgroup = "py-rawores-uranium",
-    order = "c"
+    order = "c",
 }

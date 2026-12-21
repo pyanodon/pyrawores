@@ -1,4 +1,4 @@
-RECIPE {
+RECIPE{
     type = "recipe",
     name = "iron-pulp-02",
     categories = {"pan"}, --pyfe pan
@@ -7,17 +7,17 @@ RECIPE {
     ingredients = {
         {type = "item",  name = "unslimed-iron",        amount = 4},
         {type = "fluid", name = "petroleum-sulfonates", amount = 50},
-        {type = "fluid", name = "oleochemicals",        amount = 50}
+        {type = "fluid", name = "oleochemicals",        amount = 50},
     },
     results = {
-        {type = "fluid", name = "iron-pulp-02", amount = 400}
+        {type = "fluid", name = "iron-pulp-02", amount = 400},
     },
     main_product = "iron-pulp-02",
     subgroup = "py-rawores-iron",
-    order = "q-2"
+    order = "q-2",
 }:add_unlock("iron-mk03")
 
-FLUID {
+FLUID{
     type = "fluid",
     name = "iron-pulp-02",
     icon = "__pyraworesgraphics__/graphics/icons/iron-pulp-02.png",
@@ -28,5 +28,5 @@ FLUID {
     max_temperature = 100,
     gas_temperature = 15,
     subgroup = "py-rawores-iron",
-    order = "c"
+    order = "c",
 }

@@ -1,11 +1,11 @@
-RECIPE {
+RECIPE{
     type = "recipe",
     name = "grade-1-tin",
     categories = {"screener"}, --pyFE screener
     enabled = false,
     energy_required = 3,
     ingredients = {
-        {type = "item", name = "ore-tin", amount = 5}
+        {type = "item", name = "ore-tin", amount = 5},
     },
     results = {
         {type = "item", name = "grade-1-tin", amount = 1},
@@ -17,24 +17,24 @@ RECIPE {
     subgroup = "py-rawores-tin",
 }:add_unlock("tin-mk01")
 
-RECIPE {
+RECIPE{
     type = "recipe",
     name = "grade-2-crush-tin",
     categories = {"crusher"},
     enabled = false,
     energy_required = 4,
     ingredients = {
-        {type = "item", name = "grade-2-tin", amount = 1}
+        {type = "item", name = "grade-2-tin", amount = 1},
     },
     results = {
         {type = "item", name = "grade-1-tin", amount = 1, independent_probability = 0.5},
-        {type = "item", name = "stone",       amount = 1}
+        {type = "item", name = "stone",       amount = 1},
     },
     main_product = "grade-1-tin",
     subgroup = "py-rawores-tin",
 }:add_unlock("tin-mk01")
 
-RECIPE {
+RECIPE{
     type = "recipe",
     name = "grade-3-tin",
     categories = {"screener"}, --pyFE screener
@@ -53,7 +53,7 @@ RECIPE {
     subgroup = "py-rawores-tin",
 }:add_unlock("tin-mk02")
 
-RECIPE {
+RECIPE{
     type = "recipe",
     name = "tin-ore-rejects",
     categories = {"secondary-crusher"}, --pyFE secondary crusher
@@ -71,7 +71,7 @@ RECIPE {
     subgroup = "py-rawores-tin",
 }:add_unlock("tin-mk02")
 
-RECIPE {
+RECIPE{
     type = "recipe",
     name = "wash-grade-3-tin",
     categories = {"washer"},
@@ -91,7 +91,7 @@ RECIPE {
     subgroup = "py-rawores-tin",
 }:add_unlock("tin-mk02")
 
-RECIPE {
+RECIPE{
     type = "recipe",
     name = "ball-grade-4-tin",
     categories = {"ball-mill"},
@@ -107,7 +107,7 @@ RECIPE {
     subgroup = "py-rawores-tin",
 }:add_unlock("tin-mk02")
 
-RECIPE {
+RECIPE{
     type = "recipe",
     name = "powdered-tin",
     categories = {"screener"}, --pyFE screener
@@ -126,7 +126,7 @@ RECIPE {
     subgroup = "py-rawores-tin",
 }:add_unlock("tin-mk03")
 
-RECIPE {
+RECIPE{
     type = "recipe",
     name = "tin-concentrate",
     categories = {"jig"}, --pyfe jig
@@ -146,7 +146,7 @@ RECIPE {
     subgroup = "py-rawores-tin",
 }:add_unlock("tin-mk03")
 
-RECIPE {
+RECIPE{
     type = "recipe",
     name = "tin-concentrate-2",
     categories = {"scrubber"},
@@ -166,7 +166,7 @@ RECIPE {
     subgroup = "py-rawores-tin",
 }:add_unlock("tin-mk03")
 
-RECIPE {
+RECIPE{
     type = "recipe",
     name = "tin-concentrate-3",
     categories = {"grease"}, --pyfe grease table
@@ -186,7 +186,7 @@ RECIPE {
     subgroup = "py-rawores-tin",
 }:add_unlock("tin-mk03")
 
-RECIPE {
+RECIPE{
     type = "recipe",
     name = "high-tin-concentrate",
     categories = {"classifier"},
@@ -203,7 +203,7 @@ RECIPE {
     subgroup = "py-rawores-tin",
 }:add_unlock("tin-mk03")
 
-RECIPE {
+RECIPE{
     type = "recipe",
     name = "high-tin-mix",
     categories = {"evaporator"},
@@ -219,7 +219,7 @@ RECIPE {
     subgroup = "py-rawores-tin",
 }:add_unlock("tin-mk03")
 
-RECIPE {
+RECIPE{
     type = "recipe",
     name = "high-grade-tin",
     categories = {"solid-separator"},
@@ -239,7 +239,7 @@ RECIPE {
 
 --SINTER and DRP IMPROVEMENTS
 
-RECIPE {
+RECIPE{
     type = "recipe",
     name = "reduction-tin",
     categories = {"drp"},
@@ -259,7 +259,7 @@ RECIPE {
     subgroup = "py-rawores-tin",
 }:add_unlock("tin-mk04")
 
-RECIPE {
+RECIPE{
     type = "recipe",
     name = "sinter-tin-2",
     categories = {"sinter"},
@@ -281,7 +281,7 @@ RECIPE {
 
 --MOLTEN VERSION
 
-RECIPE {
+RECIPE{
     type = "recipe",
     name = "molten-tin-01",
     categories = {"eaf"},
@@ -297,11 +297,11 @@ RECIPE {
     main_product = "molten-tin",
     icons = py.composite_icon("molten-tin", "tin-dust"),
     subgroup = "py-rawores-tin",
-    order = "baf"
+    order = "baf",
 }:add_unlock("tin-mk02")
 
 if mods.pyhightech then
-    RECIPE("molten-tin-01"):add_ingredient_unsafe {type = "item", name = "graphite", amount = 6}
+    RECIPE("molten-tin-01"):add_ingredient_unsafe{type = "item", name = "graphite", amount = 6}
 end
 
 -- RECIPE {
@@ -340,7 +340,7 @@ end
 --     order = "bab"
 -- }:add_unlock("tin-mk03")
 
-RECIPE {
+RECIPE{
     type = "recipe",
     name = "molten-tin-03",
     categories = {"eaf"},
@@ -356,14 +356,14 @@ RECIPE {
     main_product = "molten-tin",
     icons = py.composite_icon("molten-tin", "high-grade-tin"),
     subgroup = "py-rawores-tin",
-    order = "bac"
+    order = "bac",
 }:add_unlock("tin-mk03")
 
 if mods.pyhightech then
-    RECIPE("molten-tin-03"):add_ingredient_unsafe {type = "item", name = "graphite", amount = 3}
+    RECIPE("molten-tin-03"):add_ingredient_unsafe{type = "item", name = "graphite", amount = 3}
 end
 
-RECIPE {
+RECIPE{
     type = "recipe",
     name = "molten-tin-04",
     categories = {"eaf"},
@@ -379,14 +379,14 @@ RECIPE {
     main_product = "molten-tin",
     icons = py.composite_icon("molten-tin", "reduced-tin"),
     subgroup = "py-rawores-tin",
-    order = "bab"
+    order = "bab",
 }:add_unlock("tin-mk04")
 
 if mods.pyhightech then
-    RECIPE("molten-tin-04"):add_ingredient_unsafe {type = "item", name = "graphite", amount = 3}
+    RECIPE("molten-tin-04"):add_ingredient_unsafe{type = "item", name = "graphite", amount = 3}
 end
 
-RECIPE {
+RECIPE{
     type = "recipe",
     name = "molten-tin-05",
     categories = {"eaf"},
@@ -402,18 +402,18 @@ RECIPE {
     main_product = "molten-tin",
     icons = py.composite_icon("molten-tin", "sintered-tin"),
     subgroup = "py-rawores-tin",
-    order = "baa"
+    order = "baa",
 }:add_unlock("tin-mk05")
 
 if mods.pyhightech then
-    RECIPE("molten-tin-05"):add_ingredient_unsafe {type = "item", name = "graphite", amount = 2}
+    RECIPE("molten-tin-05"):add_ingredient_unsafe{type = "item", name = "graphite", amount = 2}
 end
 
 
 --CASTINGS
 
 
-RECIPE {
+RECIPE{
     type = "recipe",
     name = "tin-plate-3",
     categories = {"casting"},
@@ -424,70 +424,70 @@ RECIPE {
         {type = "item",  name = "sand-casting", amount = 1},
     },
     results = {
-        {type = "item", name = "tin-plate", amount = 50}
+        {type = "item", name = "tin-plate", amount = 50},
     },
     main_product = "tin-plate",
     icons = py.composite_icon("tin-plate", "molten-tin"),
     subgroup = "py-rawores-tin",
-    order = "aaa"
+    order = "aaa",
 }:add_unlock("tin-mk02")
 
 
 --INITIAL PLATE
 
 
-RECIPE {
+RECIPE{
     type = "recipe",
     name = "tin-plate-1",
     categories = {"smelting"},
     enabled = true,
     energy_required = 60,
     ingredients = {
-        {type = "item", name = "ore-tin", amount = 40}
+        {type = "item", name = "ore-tin", amount = 40},
     },
     results = {
-        {type = "item", name = "tin-plate", amount = 4}
+        {type = "item", name = "tin-plate", amount = 4},
     },
     main_product = "tin-plate",
     icons = py.composite_icon("tin-plate", "ore-tin"),
     subgroup = "py-rawores-tin",
-    order = "aad"
+    order = "aad",
 }
 
 --PLATES
 
-RECIPE {
+RECIPE{
     type = "recipe",
     name = "tin-plate-2",
     categories = {"smelting"},
     enabled = false,
     energy_required = 50,
     ingredients = {
-        {type = "item", name = "grade-1-tin", amount = 15}
+        {type = "item", name = "grade-1-tin", amount = 15},
     },
     results = {
-        {type = "item", name = "tin-plate", amount = 10}
+        {type = "item", name = "tin-plate", amount = 10},
     },
     main_product = "tin-plate",
     icons = py.composite_icon("tin-plate", "grade-1-tin"),
     subgroup = "py-rawores-tin",
-    order = "aac"
+    order = "aac",
 }:add_unlock("tin-mk01")
 
-RECIPE {
+RECIPE{
     type = "recipe",
     name = "tin-plate-4",
     categories = {"smelting"},
     enabled = false,
     energy_required = 20,
     ingredients = {
-        {type = "item", name = "grade-4-tin", amount = 4}
+        {type = "item", name = "grade-4-tin", amount = 4},
     },
     results = {
-        {type = "item", name = "tin-plate", amount = 8}
+        {type = "item", name = "tin-plate", amount = 8},
     },
     main_product = "tin-plate",
     icons = py.composite_icon("tin-plate", "grade-4-tin"),
     subgroup = "py-rawores-tin",
-    order = "aab"
+    order = "aab",
 }:add_unlock("tin-mk02")

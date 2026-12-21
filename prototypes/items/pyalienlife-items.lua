@@ -1,4 +1,4 @@
-ITEM {
+ITEM{
     type = "item",
     name = "mold",
     icon = "__pyraworesgraphics__/graphics/icons/mip/mold-1.png",
@@ -16,5 +16,5 @@ ITEM {
     flags = {},
     subgroup = "py-rawores-ores",
     order = "aaa",
-    stack_size = 100
+    stack_size = 100,
 }

@@ -7,7 +7,7 @@ RECIPE("compressor-mk01"):remove_unlock("regolite-mining"):remove_unlock("helium
 RECIPE("acidgas-2"):remove_unlock("advanced-oil-processing"):add_unlock("sulfur-processing")
 RECIPE("olefin"):remove_unlock("fuel-production-mk02"):add_unlock("fuel-production")
 RECIPE("gasoline"):remove_unlock("fuel-production-mk02"):add_unlock("fuel-production")
-RECIPE("pressured-air"):set_fields {energy_required = 1}
+RECIPE("pressured-air"):set_fields{energy_required = 1}
 
 RECIPE("titanium-plate-1"):remove_unlock("coal-processing-1"):add_unlock("alloys-mk01")
 

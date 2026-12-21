@@ -1,4 +1,4 @@
-RECIPE {
+RECIPE{
     type = "recipe",
     name = "armac-12",
     categories = {"mixer"}, --pyfe mixer
@@ -15,7 +15,7 @@ RECIPE {
     },
     main_product = "armac-12",
     subgroup = "py-rawores-recipes",
-    order = "q-2"
+    order = "q-2",
 }:add_unlock("additives")
 
 if mods.pyhightech then
@@ -23,7 +23,7 @@ if mods.pyhightech then
 end
 
 
-FLUID {
+FLUID{
     type = "fluid",
     name = "armac-12",
     icon = "__pyraworesgraphics__/graphics/icons/armac-12.png",
@@ -34,5 +34,5 @@ FLUID {
     max_temperature = 100,
     gas_temperature = 15,
     subgroup = "py-rawores-fluids",
-    order = "c"
+    order = "c",
 }

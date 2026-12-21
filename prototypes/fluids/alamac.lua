@@ -1,4 +1,4 @@
-RECIPE {
+RECIPE{
     type = "recipe",
     name = "alamac",
     categories = {"wet-scrubber"},
@@ -15,11 +15,11 @@ RECIPE {
     icon = "__pyraworesgraphics__/graphics/icons/alamac.png",
     icon_size = 32,
     subgroup = "py-rawores-fluids",
-    order = "q-2"
+    order = "q-2",
 }:add_unlock("additives")
 
 
-FLUID {
+FLUID{
     type = "fluid",
     name = "alamac",
     icon = "__pyraworesgraphics__/graphics/icons/alamac.png",
@@ -30,5 +30,5 @@ FLUID {
     max_temperature = 100,
     gas_temperature = 15,
     subgroup = "py-rawores-fluids",
-    order = "c"
+    order = "c",
 }

@@ -1,4 +1,4 @@
-RECIPE {
+RECIPE{
     type = "recipe",
     name = "u-83",
     categories = {"agitator"}, --agitator
@@ -13,7 +13,7 @@ RECIPE {
     },
     main_product = "u-83",
     subgroup = "py-rawores-uranium",
-    order = "q-2"
+    order = "q-2",
 }:add_unlock("uranium-mk04")
 
 if mods.pyhightech then
@@ -21,7 +21,7 @@ if mods.pyhightech then
 end
 
 
-FLUID {
+FLUID{
     type = "fluid",
     name = "u-83",
     icon = "__pyraworesgraphics__/graphics/icons/u-83.png",
@@ -32,5 +32,5 @@ FLUID {
     max_temperature = 100,
     gas_temperature = 15,
     subgroup = "py-rawores-uranium",
-    order = "c"
+    order = "c",
 }

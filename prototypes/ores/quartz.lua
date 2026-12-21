@@ -4,12 +4,12 @@ local resource_autoplace = require "resource-autoplace"
 data.raw.planet.nauvis.map_gen_settings.autoplace_controls["ore-quartz"] = {}
 data.raw.planet.nauvis.map_gen_settings.autoplace_settings.entity.settings["ore-quartz"] = {}
 
-data:extend {{
+data:extend{{
     type = "autoplace-control",
     category = "resource",
     name = "ore-quartz",
     richness = true,
-    order = "p-quar"
+    order = "p-quar",
 }}
 
 -- data:extend{{
@@ -17,7 +17,7 @@ data:extend {{
 --     name = "ore-quartz"
 -- }}
 
-ENTITY {
+ENTITY{
     type = "resource",
     name = "ore-quartz",
     category = "borax",
@@ -30,14 +30,14 @@ ENTITY {
         -- mining_particle = "quartz-ore-particle",
         mining_time = 2,
         results = {
-            {type = "item", name = "ore-quartz", amount = 1}
-        }
+            {type = "item", name = "ore-quartz", amount = 1},
+        },
     },
     collision_box = {{-0.1, -0.1}, {0.1, 0.1}},
     selection_box = {{-0.5, -0.5}, {0.5, 0.5}},
     tree_removal_probability = 0.7,
     tree_removal_max_distance = 32 * 32,
-    autoplace = resource_autoplace.resource_autoplace_settings {
+    autoplace = resource_autoplace.resource_autoplace_settings{
         name = "ore-quartz",
         order = "b",
         base_density = mods.pystellarexpedition and 10 or 6,
@@ -47,7 +47,7 @@ ENTITY {
         random_spot_size_maximum = 4,
         regular_rq_factor_multiplier = 1,
         starting_rq_factor_multiplier = 2,
-        candidate_spot_count = 20
+        candidate_spot_count = 20,
     },
     stage_counts = {20000, 13000, 10000, 5000, 3000, 1000, 500, 100},
     stages = {
@@ -58,7 +58,7 @@ ENTITY {
             height = 128,
             frame_count = 8,
             variation_count = 8,
-            scale = 0.5
-        }
-    }
+            scale = 0.5,
+        },
+    },
 }

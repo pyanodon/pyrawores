@@ -1,4 +1,4 @@
-RECIPE {
+RECIPE{
     type = "recipe",
     name = "sl-03",
     categories = {"thickener"}, --pyFE thickener
@@ -14,10 +14,10 @@ RECIPE {
     },
     main_product = "sl-03",
     subgroup = "py-rawores-lead",
-    order = "q-1"
+    order = "q-1",
 }:add_unlock("lead-mk03")
 
-FLUID {
+FLUID{
     type = "fluid",
     name = "sl-03",
     icon = "__pyraworesgraphics__/graphics/icons/sl-03.png",
@@ -28,5 +28,5 @@ FLUID {
     max_temperature = 100,
     gas_temperature = 15,
     subgroup = "py-rawores-lead",
-    order = "c"
+    order = "c",
 }

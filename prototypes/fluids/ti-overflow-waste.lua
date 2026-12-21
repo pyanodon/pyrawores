@@ -1,4 +1,4 @@
-RECIPE {
+RECIPE{
     type = "recipe",
     name = "ti-overflow-waste",
     categories = {"flotation"},
@@ -15,11 +15,11 @@ RECIPE {
     },
     main_product = "ti-overflow-waste",
     subgroup = "py-rawores-titanium",
-    order = "q-2"
+    order = "q-2",
 }:add_unlock("titanium-mk03")
 
 
-FLUID {
+FLUID{
     type = "fluid",
     name = "ti-overflow-waste",
     icon = "__pyraworesgraphics__/graphics/icons/ti-overflow-waste.png",
@@ -30,5 +30,5 @@ FLUID {
     max_temperature = 100,
     gas_temperature = 15,
     subgroup = "py-rawores-titanium",
-    order = "c"
+    order = "c",
 }

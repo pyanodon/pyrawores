@@ -1,24 +1,24 @@
-RECIPE {
+RECIPE{
     type = "recipe",
     name = "hydrogen",
     categories = {"electrolyzer"},
     enabled = false,
     energy_required = 10,
     ingredients = {
-        {type = "fluid", name = "water", amount = 300}
+        {type = "fluid", name = "water", amount = 300},
     },
     results = {
         {type = "fluid", name = "hydrogen", amount = 200},
-        {type = "fluid", name = "oxygen",   amount = 100}
+        {type = "fluid", name = "oxygen",   amount = 100},
     },
     --main_product = "hydrogen",
     icon = "__pyraworesgraphics__/graphics/icons/water-electrolysis.png",
     icon_size = 32,
     subgroup = "py-rawores-fluids",
-    order = "aaa"
+    order = "aaa",
 }:add_unlock("electrolysis")
 
-FLUID {
+FLUID{
     type = "fluid",
     name = "hydrogen",
     icon = "__pyraworesgraphics__/graphics/icons/hydrogen.png",
@@ -29,5 +29,5 @@ FLUID {
     max_temperature = 100,
     gas_temperature = 15,
     subgroup = "py-rawores-fluids",
-    order = "c"
+    order = "c",
 }

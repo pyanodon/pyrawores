@@ -1,4 +1,4 @@
-RECIPE {
+RECIPE{
     type = "recipe",
     name = "quartz-mine",
     energy_required = 2,
@@ -9,18 +9,18 @@ RECIPE {
         {type = "item", name = "stainless-steel",        amount = 50},
         {type = "item", name = "nexelit-plate",          amount = 50},
         {type = "item", name = "aramid",                 amount = 50},
-        {type = "item", name = "advanced-circuit",       amount = 30} --add mo plates, vanadium
+        {type = "item", name = "advanced-circuit",       amount = 30}, --add mo plates, vanadium
     },
     results = {
-        {type = "item", name = "quartz-mine", amount = 1}
-    }
+        {type = "item", name = "quartz-mine", amount = 1},
+    },
 }:add_unlock("big-mines")
 
 if mods.pyhightech then
-    RECIPE("quartz-mine"):add_ingredient_unsafe {type = "item", name = "graphene-roll", amount = 5}
+    RECIPE("quartz-mine"):add_ingredient_unsafe{type = "item", name = "graphene-roll", amount = 5}
 end
 
-ITEM {
+ITEM{
     type = "item",
     name = "quartz-mine",
     icon = "__pyraworesgraphics__/graphics/icons/mega-quartz.png",
@@ -29,10 +29,10 @@ ITEM {
     subgroup = "py-rawores-mines",
     order = "a",
     place_result = "quartz-mine",
-    stack_size = 10
+    stack_size = 10,
 }
 
-ENTITY {
+ENTITY{
     type = "mining-drill",
     name = "quartz-mine",
     icon = "__pyraworesgraphics__/graphics/icons/mega-quartz.png",
@@ -52,7 +52,7 @@ ENTITY {
         volume = 200,
         pipe_connections = {
             {flow_direction = "input-output", position = {-6.0, -3}, direction = defines.direction.west},
-        }
+        },
     },
     module_slots = 1,
     allowed_effects = {"consumption", "speed", "productivity"},
@@ -71,7 +71,7 @@ ENTITY {
         effectivity = 1,
         fuel_inventory_size = 1,
         emissions_per_minute = {
-            pollution = 0.06
+            pollution = 0.06,
         },
     },
     energy_usage = "2500kW",
@@ -80,7 +80,7 @@ ENTITY {
     radius_visualisation_picture = {
         filename = "__base__/graphics/entity/electric-mining-drill/electric-mining-drill-radius-visualization.png",
         width = 12,
-        height = 12
+        height = 12,
     },
     circuit_connector = circuit_connector_definitions["quartz-mine"],
     circuit_wire_max_distance = _G.default_circuit_wire_max_distance,
@@ -95,7 +95,7 @@ ENTITY {
                     frame_count = 100,
                     animation_speed = 0.3,
                     shift = util.by_pixel(-177, -12),
-                    allow_reducing_frames = true
+                    allow_reducing_frames = true,
                 },
                 {
                     filename = "__pyraworesgraphics__/graphics/entity/big-mines/quartz-mine/h2.png",
@@ -105,7 +105,7 @@ ENTITY {
                     frame_count = 100,
                     animation_speed = 0.3,
                     shift = util.by_pixel(-113, -12),
-                    allow_reducing_frames = true
+                    allow_reducing_frames = true,
                 },
                 {
                     filename = "__pyraworesgraphics__/graphics/entity/big-mines/quartz-mine/h3.png",
@@ -115,7 +115,7 @@ ENTITY {
                     frame_count = 100,
                     animation_speed = 0.3,
                     shift = util.by_pixel(-49, -12),
-                    allow_reducing_frames = true
+                    allow_reducing_frames = true,
                 },
                 {
                     filename = "__pyraworesgraphics__/graphics/entity/big-mines/quartz-mine/h4.png",
@@ -125,7 +125,7 @@ ENTITY {
                     frame_count = 100,
                     animation_speed = 0.3,
                     shift = util.by_pixel(15, -12),
-                    allow_reducing_frames = true
+                    allow_reducing_frames = true,
                 },
                 {
                     filename = "__pyraworesgraphics__/graphics/entity/big-mines/quartz-mine/h5.png",
@@ -135,7 +135,7 @@ ENTITY {
                     frame_count = 100,
                     animation_speed = 0.3,
                     shift = util.by_pixel(79, -12),
-                    allow_reducing_frames = true
+                    allow_reducing_frames = true,
                 },
                 {
                     filename = "__pyraworesgraphics__/graphics/entity/big-mines/quartz-mine/h6.png",
@@ -145,7 +145,7 @@ ENTITY {
                     frame_count = 100,
                     animation_speed = 0.3,
                     shift = util.by_pixel(143, -12),
-                    allow_reducing_frames = true
+                    allow_reducing_frames = true,
                 },
                 {
                     filename = "__pyraworesgraphics__/graphics/entity/big-mines/quartz-mine/h7.png",
@@ -155,14 +155,14 @@ ENTITY {
                     frame_count = 100,
                     animation_speed = 0.3,
                     shift = util.by_pixel(195, -12),
-                    allow_reducing_frames = true
+                    allow_reducing_frames = true,
                 },
-            }
+            },
         },
     },
     impact_category = "metal-large",
     working_sound = {
         sound = {filename = "__pyraworesgraphics__/sounds/quartz-mine.ogg", volume = 2.5},
         idle_sound = {filename = "__pyraworesgraphics__/sounds/quartz-mine.ogg", volume = 0.3},
-    }
+    },
 }

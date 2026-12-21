@@ -1,4 +1,4 @@
-RECIPE {
+RECIPE{
     type = "recipe",
     name = "coal-mine",
     energy_required = 2,
@@ -9,18 +9,18 @@ RECIPE {
         {type = "item", name = "stainless-steel",        amount = 50},
         {type = "item", name = "nexelit-plate",          amount = 50},
         {type = "item", name = "aramid",                 amount = 40},
-        {type = "item", name = "advanced-circuit",       amount = 30} --add mo plates, vanadium
+        {type = "item", name = "advanced-circuit",       amount = 30}, --add mo plates, vanadium
     },
     results = {
-        {type = "item", name = "coal-mine", amount = 1}
-    }
+        {type = "item", name = "coal-mine", amount = 1},
+    },
 }:add_unlock("big-mines")
 
 if mods.pyhightech then
-    RECIPE("coal-mine"):add_ingredient_unsafe {type = "item", name = "graphene-roll", amount = 5}
+    RECIPE("coal-mine"):add_ingredient_unsafe{type = "item", name = "graphene-roll", amount = 5}
 end
 
-ITEM {
+ITEM{
     type = "item",
     name = "coal-mine",
     icon = "__pyraworesgraphics__/graphics/icons/mega-coal.png",
@@ -29,10 +29,10 @@ ITEM {
     subgroup = "py-rawores-mines",
     order = "a",
     place_result = "coal-mine",
-    stack_size = 10
+    stack_size = 10,
 }
 
-ENTITY {
+ENTITY{
     type = "mining-drill",
     name = "coal-mine",
     icon = "__pyraworesgraphics__/graphics/icons/mega-coal.png",
@@ -52,7 +52,7 @@ ENTITY {
         volume = 200,
         pipe_connections = {
             {flow_direction = "input-output", position = {5.0, 0}, direction = defines.direction.east},
-        }
+        },
     },
     module_slots = 1,
     allowed_effects = {"consumption", "speed", "productivity"},
@@ -63,7 +63,7 @@ ENTITY {
         effectivity = 1,
         fuel_inventory_size = 1,
         emissions_per_minute = {
-            pollution = 0.06
+            pollution = 0.06,
         },
         smoke = {
             {
@@ -75,7 +75,7 @@ ENTITY {
                 frequency = 90,
                 starting_vertical_speed = 0.08,
                 vertical_speed_slowdown = 1,
-                starting_frame_deviation = 60
+                starting_frame_deviation = 60,
             },
         },
         light_flicker = {
@@ -106,7 +106,7 @@ ENTITY {
                     width = 96,
                     height = 402,
                     animation_speed = 0.3,
-                    shift = util.by_pixel(-128, -20)
+                    shift = util.by_pixel(-128, -20),
                 },
                 {
                     filename = "__pyraworesgraphics__/graphics/entity/big-mines/coal-mine/h2.png",
@@ -116,7 +116,7 @@ ENTITY {
                     width = 96,
                     height = 402,
                     animation_speed = 0.3,
-                    shift = util.by_pixel(-32, -20)
+                    shift = util.by_pixel(-32, -20),
                 },
                 {
                     filename = "__pyraworesgraphics__/graphics/entity/big-mines/coal-mine/h3.png",
@@ -126,7 +126,7 @@ ENTITY {
                     width = 96,
                     height = 402,
                     animation_speed = 0.3,
-                    shift = util.by_pixel(64, -20)
+                    shift = util.by_pixel(64, -20),
                 },
                 {
                     filename = "__pyraworesgraphics__/graphics/entity/big-mines/coal-mine/h4.png",
@@ -136,14 +136,14 @@ ENTITY {
                     width = 64,
                     height = 402,
                     animation_speed = 0.3,
-                    shift = util.by_pixel(144, -20)
+                    shift = util.by_pixel(144, -20),
                 },
-            }
+            },
         },
     },
     impact_category = "metal-large",
     working_sound = {
         sound = {filename = "__pyraworesgraphics__/sounds/coal-mine.ogg", volume = 0.8},
         idle_sound = {filename = "__pyraworesgraphics__/sounds/coal-mine.ogg", volume = 0.3},
-    }
+    },
 }

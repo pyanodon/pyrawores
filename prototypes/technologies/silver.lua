@@ -1,4 +1,4 @@
-TECHNOLOGY {
+TECHNOLOGY{
     type = "technology",
     name = "silver-mk01",
     icon = "__pyraworesgraphics__/graphics/technology/silver-1.png",
@@ -12,11 +12,11 @@ TECHNOLOGY {
             {"automation-science-pack", 1},
             {"logistic-science-pack",   1},
         },
-        time = 45
-    }
+        time = 45,
+    },
 }
 
-TECHNOLOGY {
+TECHNOLOGY{
     type = "technology",
     name = "silver-mk02",
     icon = "__pyraworesgraphics__/graphics/technology/silver-2.png",
@@ -31,11 +31,11 @@ TECHNOLOGY {
             {"logistic-science-pack",   1},
             {"chemical-science-pack",   1},
         },
-        time = 60
-    }
+        time = 60,
+    },
 }
 
-TECHNOLOGY {
+TECHNOLOGY{
     type = "technology",
     name = "silver-mk03",
     icon = "__pyraworesgraphics__/graphics/technology/silver-3.png",
@@ -51,11 +51,11 @@ TECHNOLOGY {
             {"chemical-science-pack",   1},
             {"production-science-pack", 1},
         },
-        time = 60
-    }
+        time = 60,
+    },
 }
 
-TECHNOLOGY {
+TECHNOLOGY{
     type = "technology",
     name = "silver-mk04",
     icon = "__pyraworesgraphics__/graphics/technology/silver-4.png",
@@ -73,11 +73,11 @@ TECHNOLOGY {
             {"production-science-pack", 1},
             {"utility-science-pack",    1},
         },
-        time = 60
-    }
+        time = 60,
+    },
 }
 
-TECHNOLOGY {
+TECHNOLOGY{
     type = "technology",
     name = "silver-mk05",
     icon = "__pyraworesgraphics__/graphics/technology/silver-5.png",
@@ -96,6 +96,6 @@ TECHNOLOGY {
             {"utility-science-pack",    1},
             {"space-science-pack",      1},
         },
-        time = 60
-    }
+        time = 60,
+    },
 }

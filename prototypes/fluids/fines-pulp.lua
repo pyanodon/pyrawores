@@ -1,4 +1,4 @@
-RECIPE {
+RECIPE{
     type = "recipe",
     name = "fines-pulp",
     categories = {"jig"},
@@ -15,11 +15,11 @@ RECIPE {
     },
     main_product = "fines-pulp",
     subgroup = "py-rawores-coal",
-    order = "q-2"
+    order = "q-2",
 }:add_unlock("coal-mk03")
 
 
-FLUID {
+FLUID{
     type = "fluid",
     name = "fines-pulp",
     icon = "__pyraworesgraphics__/graphics/icons/fines-pulp.png",
@@ -30,5 +30,5 @@ FLUID {
     max_temperature = 100,
     gas_temperature = 15,
     subgroup = "py-rawores-coal",
-    order = "c"
+    order = "c",
 }

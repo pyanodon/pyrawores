@@ -1,4 +1,4 @@
-RECIPE {
+RECIPE{
     type = "recipe",
     name = "uranium-mine",
     energy_required = 2,
@@ -9,18 +9,18 @@ RECIPE {
         {type = "item", name = "stainless-steel",        amount = 50},
         {type = "item", name = "nexelit-plate",          amount = 50},
         {type = "item", name = "aramid",                 amount = 50},
-        {type = "item", name = "advanced-circuit",       amount = 30} --add mo plates, vanadium
+        {type = "item", name = "advanced-circuit",       amount = 30}, --add mo plates, vanadium
     },
     results = {
-        {type = "item", name = "uranium-mine", amount = 1}
-    }
+        {type = "item", name = "uranium-mine", amount = 1},
+    },
 }:add_unlock("big-mines")
 
 if mods.pyhightech then
-    RECIPE("uranium-mine"):add_ingredient_unsafe {type = "item", name = "graphene-roll", amount = 5}
+    RECIPE("uranium-mine"):add_ingredient_unsafe{type = "item", name = "graphene-roll", amount = 5}
 end
 
-ITEM {
+ITEM{
     type = "item",
     name = "uranium-mine",
     icon = "__pyraworesgraphics__/graphics/icons/mega-uranium.png",
@@ -29,10 +29,10 @@ ITEM {
     subgroup = "py-rawores-mines",
     order = "a",
     place_result = "uranium-mine",
-    stack_size = 10
+    stack_size = 10,
 }
 
-ENTITY {
+ENTITY{
     type = "mining-drill",
     name = "uranium-mine",
     icon = "__pyraworesgraphics__/graphics/icons/mega-uranium.png",
@@ -52,7 +52,7 @@ ENTITY {
         volume = 200,
         pipe_connections = {
             {flow_direction = "input-output", position = {5.0, 0}, direction = defines.direction.east},
-        }
+        },
     },
     module_slots = 1,
     allowed_effects = {"consumption", "speed", "productivity"},
@@ -71,7 +71,7 @@ ENTITY {
         effectivity = 1,
         fuel_inventory_size = 1,
         emissions_per_minute = {
-            pollution = 0.06
+            pollution = 0.06,
         },
 
     },
@@ -81,7 +81,7 @@ ENTITY {
     radius_visualisation_picture = {
         filename = "__base__/graphics/entity/electric-mining-drill/electric-mining-drill-radius-visualization.png",
         width = 12,
-        height = 12
+        height = 12,
     },
     circuit_connector = circuit_connector_definitions["uranium-mine"],
     circuit_wire_max_distance = _G.default_circuit_wire_max_distance,
@@ -96,7 +96,7 @@ ENTITY {
                     frame_count = 50,
                     animation_speed = 0.2,
                     shift = util.by_pixel(-80, -22),
-                    allow_reducing_frames = true
+                    allow_reducing_frames = true,
                 },
                 {
                     filename = "__pyraworesgraphics__/graphics/entity/big-mines/uranium-mine/right.png",
@@ -106,7 +106,7 @@ ENTITY {
                     frame_count = 50,
                     animation_speed = 0.2,
                     shift = util.by_pixel(96, -22),
-                    allow_reducing_frames = true
+                    allow_reducing_frames = true,
                 },
                 --SHADOWS
                 {
@@ -118,7 +118,7 @@ ENTITY {
                     animation_speed = 0.2,
                     draw_as_shadow = true,
                     shift = util.by_pixel(-80, -4),
-                    allow_reducing_frames = true
+                    allow_reducing_frames = true,
                 },
                 {
                     filename = "__pyraworesgraphics__/graphics/entity/big-mines/uranium-mine/shadow-right.png",
@@ -129,14 +129,14 @@ ENTITY {
                     animation_speed = 0.2,
                     draw_as_shadow = true,
                     shift = util.by_pixel(112, -4),
-                    allow_reducing_frames = true
+                    allow_reducing_frames = true,
                 },
-            }
+            },
         },
     },
     impact_category = "metal-large",
     working_sound = {
         sound = {filename = "__pyraworesgraphics__/sounds/uranium-mine.ogg", volume = 1},
         idle_sound = {filename = "__pyraworesgraphics__/sounds/uranium-mine.ogg", volume = 0.3},
-    }
+    },
 }

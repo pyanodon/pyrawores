@@ -1,4 +1,4 @@
-RECIPE {
+RECIPE{
     type = "recipe",
     name = "prepared-nickel-pulp",
     categories = {"hydrocyclone"}, --pyfe hydrocyclone
@@ -6,18 +6,18 @@ RECIPE {
     energy_required = 3,
     ingredients = {
         {type = "fluid", name = "sulfuric-acid",  amount = 100},
-        {type = "item",  name = "grade-4-nickel", amount = 1}
+        {type = "item",  name = "grade-4-nickel", amount = 1},
     },
     results = {
         {type = "fluid", name = "prepared-nickel-pulp", amount = 50},
-        {type = "fluid", name = "tailings",             amount = 100}
+        {type = "fluid", name = "tailings",             amount = 100},
     },
     main_product = "prepared-nickel-pulp",
     subgroup = "py-rawores-nickel",
-    order = "q-2"
+    order = "q-2",
 }:add_unlock("nickel-mk03")
 
-FLUID {
+FLUID{
     type = "fluid",
     name = "prepared-nickel-pulp",
     icon = "__pyraworesgraphics__/graphics/icons/prepared-nickel-pulp.png",
@@ -28,5 +28,5 @@ FLUID {
     max_temperature = 100,
     gas_temperature = 15,
     subgroup = "py-rawores-nickel",
-    order = "c"
+    order = "c",
 }
